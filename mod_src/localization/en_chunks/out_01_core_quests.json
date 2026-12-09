@@ -1,0 +1,1114 @@
+{
+  "items": [
+    {
+      "id": "cq_001",
+      "kind": "spriggit",
+      "es": "Archivo Descifrado: Legado de Constelación",
+      "en": "Decrypted File: Constellation's Legacy"
+    },
+    {
+      "id": "cq_002",
+      "kind": "spriggit",
+      "es": "REGISTRO CIFRADO DE CONSTELACIÓN — DIRECTIVA BARRETT / STROUD (CAPAS 01–03)\n\nSi has llegado a descifrar este bloque completo en Andraphon, el protocolo de contingencia ha funcionado exactamente como diseñamos Barrett y yo antes de su última misión en Vectera.\n\nLa subrutina \"Protocolo Pionero\" alojada en el núcleo de Vasco no era únicamente un asistente técnico para nuevos capitanes. Su objetivo estratégico era entrenar al titular de la nave Frontera en la fundación de puestos autónomos, el establecimiento de rutas logísticas intra-sistema, la consolidación de enlaces interestelares alimentados por helio-3, la asignación de tripulación y la defensa automatizada de perímetros.\n\nCon Nodo Alfa (Jemison), la línea Kurtz-Zamka y la estación fronteriza de Andraphon operativas bajo la red de Constelación, la organización conserva capacidad industrial y energética propia incluso si Nueva Atlántida quedase aislada.\n\nComo autorización final del Protocolo Pionero, el enlace comercial cifrado de tu Transceptor queda ampliado permanentemente a nivel de suministro táctico, habilitando el abastecimiento por radio de munición y suministros médicos con reposición cada 24 horas UT.\n\n-- Walter Stroud & Barrett, Archivo de Contingencia de La Logia.\n",
+      "en": "CONSTELLATION ENCRYPTED LOG — BARRETT / STROUD DIRECTIVE (LAYERS 01–03)\n\nIf you have managed to decrypt this entire block on Andraphon, the contingency protocol worked exactly as Barrett and I designed it before his final mission on Vectera.\n\nThe \"Pioneer Protocol\" subroutine housed inside Vasco's core was never meant to be merely a technical assistant for new captains. Its strategic objective was to train the captain of the Frontier in founding autonomous outposts, establishing intra-system logistics routes, consolidating inter-system links powered by Helium-3, assigning crew, and automating perimeter defense.\n\nWith Alpha Node (Jemison), the Kurtz-Zamka line, and the frontier station on Andraphon operational under Constellation's network, the organization retains independent industrial and energy capacity even if New Atlantis were ever cut off.\n\nAs the final authorization of the Pioneer Protocol, your Transceiver's encrypted trade link is permanently upgraded to tactical supply tier, enabling radio procurement of ammunition and medical supplies restocked every 24 hours UT.\n\n-- Walter Stroud & Barrett, The Lodge Contingency Archive.\n"
+    },
+    {
+      "id": "cq_003",
+      "kind": "spriggit",
+      "es": "Transceptor de Constelación",
+      "en": "Constellation Transceiver"
+    },
+    {
+      "id": "cq_004",
+      "kind": "spriggit",
+      "es": "Enlace de campo con Vasco (Ayuda o Favoritos [Y] -> Cruceta). Consulta el paso actual, inventario + bodega de la nave y recetas de puestos.",
+      "en": "Field link to Vasco (Aid or Favorites [Y] -> D-Pad). Check the current step, inventory + ship cargo hold, and outpost recipes."
+    },
+    {
+      "id": "cq_005",
+      "kind": "spriggit",
+      "es": "Protocolo Pionero",
+      "en": "Pioneer Protocol"
+    },
+    {
+      "id": "cq_006",
+      "kind": "spriggit",
+      "es": "Enlace con Vasco",
+      "en": "Vasco Link"
+    },
+    {
+      "id": "cq_007",
+      "kind": "spriggit",
+      "es": "Abre el transceptor de Constelación para consultar el protocolo actual de Vasco, materiales y recetas.",
+      "en": "Opens the Constellation Transceiver to check Vasco's current protocol, materials, and recipes."
+    },
+    {
+      "id": "cq_008",
+      "kind": "spriggit",
+      "es": "Academia Pionero: Cualificación Científica",
+      "en": "Pioneer Academy: Scientific Qualification"
+    },
+    {
+      "id": "cq_009",
+      "kind": "spriggit",
+      "es": "Práctica 1 (Sondeo y Geología en Gagarin). Viaja al planeta Gagarin (Alfa Centauri), escanea 6 muestras de flora (5 especies con Adhesivo y Fibra), fauna (8 especies) o vetas minerales con [LB], y extrae 10 minerales (Plomo, Cloro o Agua) con el cortador.",
+      "en": "Practice 1 (Surveying & Geology on Gagarin). Travel to the planet Gagarin (Alpha Centauri), scan 6 flora (5 species with Adhesive and Fiber), fauna (8 species), or mineral vein samples with [LB], and extract 10 minerals (Lead, Chlorine, or Water) with the Cutter."
+    },
+    {
+      "id": "cq_010",
+      "kind": "spriggit",
+      "es": "Práctica 2 (Astrodinámica y Escaneo). Salta al sistema Sol y escanea 3 cuerpos desde órbita (ej. Luna, Marte y Titán). Después salta a Narion y escanea 2 cuerpos (ej. Andraphon y Kreet) con [LB].",
+      "en": "Practice 2 (Astrodynamics & Scanning). Grav jump to the Sol system and scan 3 bodies from orbit (e.g., Luna, Mars, and Titan). Then jump to Narion and scan 2 bodies (e.g., Andraphon and Kreet) with [LB]."
+    },
+    {
+      "id": "cq_011",
+      "kind": "spriggit",
+      "es": "Práctica 3 (Talleres de La Logia). Baja al sótano de La Logia: crea 2 modificaciones en la Mesa de trabajo de armas y 1 mejora de traje espacial o compuesto farmacéutico.",
+      "en": "Practice 3 (The Lodge Workshops). Head down to The Lodge basement: craft 2 mods at the Weapon Workbench and 1 spacesuit upgrade or pharmaceutical compound."
+    },
+    {
+      "id": "cq_012",
+      "kind": "spriggit",
+      "es": "Práctica 4 (Producción en serie). Usa el Hierro de Zamka y el Aluminio de Kurtz en la Mesa industrial de La Logia (o tu puesto) para fabricar 20 Marcos dinámicos (20 Fe + 20 Al).",
+      "en": "Practice 4 (Mass Production). Use Zamka's Iron and Kurtz's Aluminum at the Industrial Workbench in The Lodge (or your outpost) to craft 20 Adaptive Frames (20 Fe + 20 Al)."
+    },
+    {
+      "id": "cq_013",
+      "kind": "spriggit",
+      "es": "Práctica 5 (Encargos de campo). Completa encargos científicos con destino asignado (Cheyenne, Titán y Taller de La Logia) hasta reunir 8 puntos previos en Ciencia + 1 punto para Ingeniería de puestos.",
+      "en": "Practice 5 (Field Assignments). Complete scientific assignments with designated destinations (Cheyenne, Titan, and The Lodge Workshop) until you gather 8 prior points in Science + 1 point for Outpost Engineering."
+    },
+    {
+      "id": "cq_014",
+      "kind": "spriggit",
+      "es": "Cualificación científica completada: has desbloqueado Ingeniería de puestos (Rango 1). Vasco ha reanudado el Acto II para investigar Construcción 1.",
+      "en": "Scientific qualification complete: you have unlocked Outpost Engineering (Rank 1). Vasco has resumed Act II to research Outpost Construction 1."
+    },
+    {
+      "id": "cq_015",
+      "kind": "spriggit",
+      "es": "(Práctica 1 - Gagarin) Aterriza en Gagarin (Alfa Centauri) y escanea 6 muestras de flora, fauna o vetas [LB] / [F]",
+      "en": "(Practice 1 - Gagarin) Land on Gagarin (Alpha Centauri) and scan 6 flora, fauna, or mineral vein samples [LB] / [F]"
+    },
+    {
+      "id": "cq_016",
+      "kind": "spriggit",
+      "es": "(Práctica 1 - Gagarin) Recolecta 10 minerales con el cortador en Gagarin (Plomo, Cloro o Agua)",
+      "en": "(Practice 1 - Gagarin) Harvest 10 minerals with the Cutter on Gagarin (Lead, Chlorine, or Water)"
+    },
+    {
+      "id": "cq_017",
+      "kind": "spriggit",
+      "es": "(Práctica 2 - Sistema Sol) Salta a Sol y escanea desde órbita 3 cuerpos (ej. Luna, Marte y Titán) [LB]",
+      "en": "(Practice 2 - Sol System) Jump to Sol and scan 3 bodies from orbit (e.g., Luna, Mars, and Titan) [LB]"
+    },
+    {
+      "id": "cq_018",
+      "kind": "spriggit",
+      "es": "(Práctica 2 - Sistema Narion) Salta a Narion y escanea desde órbita 2 cuerpos (ej. Kreet y Andraphon) [LB]",
+      "en": "(Practice 2 - Narion System) Jump to Narion and scan 2 bodies from orbit (e.g., Kreet and Andraphon) [LB]"
+    },
+    {
+      "id": "cq_019",
+      "kind": "spriggit",
+      "es": "(Práctica 3 - Eon en Mesa de armas) Instala Cargador táctico (1 Pb + 1 Sellador) y Compensador (1 Al + 1 Ni) en La Logia",
+      "en": "(Practice 3 - Eon at Weapon Workbench) Install Tactical Magazine (1 Pb + 1 Sealant) and Compensator (1 Al + 1 Ni) at The Lodge"
+    },
+    {
+      "id": "cq_020",
+      "kind": "spriggit",
+      "es": "(Práctica 3 - Farmacia en La Logia) Elabora 1x Vendas en Laboratorio farmacéutico (1 Fibra + 1 Sellador) o mejora un traje",
+      "en": "(Practice 3 - Pharma at The Lodge) Craft 1x Bandages at the Pharmaceutical Lab (1 Fiber + 1 Sealant) or upgrade a spacesuit"
+    },
+    {
+      "id": "cq_021",
+      "kind": "spriggit",
+      "es": "(Subtarea materiales Taller) Compra Plomo/Aluminio/Níquel/Fibra/Sellador a Amoli en Jemison Mercantile (Espaciopuerto)",
+      "en": "(Subtask Workshop Materials) Buy Lead/Aluminum/Nickel/Fiber/Sealant from Amoli at Jemison Mercantile (Spaceport)"
+    },
+    {
+      "id": "cq_022",
+      "kind": "spriggit",
+      "es": "(Subtarea materiales Taller) O compra los materiales faltantes a Wen en Centro de distribución de las CU (Distrito Comercial)",
+      "en": "(Subtask Workshop Materials) Or buy missing materials from Wen at UC Distribution (Commercial District)"
+    },
+    {
+      "id": "cq_023",
+      "kind": "spriggit",
+      "es": "(Práctica 4 - Mesa industrial) Fabrica 20 Marcos dinámicos (20 Hierro + 20 Aluminio) en La Logia o tu puesto",
+      "en": "(Practice 4 - Industrial Workbench) Craft 20 Adaptive Frames (20 Iron + 20 Aluminum) at The Lodge or your outpost"
+    },
+    {
+      "id": "cq_024",
+      "kind": "spriggit",
+      "es": "(Subtarea materiales Lote) Consigue Hierro/Aluminio en Zamka/Kurtz o cómpralos a Amoli (Espaciopuerto)",
+      "en": "(Subtask Batch Materials) Gather Iron/Aluminum on Zamka/Kurtz or buy them from Amoli (Spaceport)"
+    },
+    {
+      "id": "cq_025",
+      "kind": "spriggit",
+      "es": "(Subtarea materiales Lote) O compra Hierro/Aluminio a Wen en Centro de distribución de las CU (Distrito Comercial)",
+      "en": "(Subtask Batch Materials) Or buy Iron/Aluminum from Wen at UC Distribution (Commercial District)"
+    },
+    {
+      "id": "cq_026",
+      "kind": "spriggit",
+      "es": "Desbloquea 'Ingeniería de puestos' (Rango 1) en Menú -> Habilidades -> Ciencia (8 pts previos + 1)",
+      "en": "Unlock 'Outpost Engineering' (Rank 1) in Menu -> Skills -> Science (8 prior pts + 1)"
+    },
+    {
+      "id": "cq_027",
+      "kind": "spriggit",
+      "es": "(Encargo A - Sistema Cheyenne) Salta a Cheyenne y escanea desde órbita 3 cuerpos (ej. Akila, Montara Luna y Codos) [LB]",
+      "en": "(Assignment A - Cheyenne System) Jump to Cheyenne and scan 3 bodies from orbit (e.g., Akila, Montara Luna, and Codos) [LB]"
+    },
+    {
+      "id": "cq_028",
+      "kind": "spriggit",
+      "es": "(Encargo B - Luna Titán) Aterriza en Titán (Sistema Sol, Nueva Finca) y extrae 10 minerales (Titanio, Tungsteno, Plomo o Agua) o escanea 4 vetas",
+      "en": "(Assignment B - Moon Titan) Land on Titan (Sol System, New Homestead) and extract 10 minerals (Titanium, Tungsten, Lead, or Water) or scan 4 veins"
+    },
+    {
+      "id": "cq_029",
+      "kind": "spriggit",
+      "es": "(Encargo C - Taller de La Logia) Fabrica un lote de 15 Marcos dinámicos (15 Fe + 15 Al) o 15 mejoras en La Logia",
+      "en": "(Assignment C - The Lodge Workshop) Craft a batch of 15 Adaptive Frames (15 Fe + 15 Al) or 15 upgrades at The Lodge"
+    },
+    {
+      "id": "cq_030",
+      "kind": "spriggit",
+      "es": "El secreto de Vasco: Capa 02",
+      "en": "Vasco's Secret: Layer 02"
+    },
+    {
+      "id": "cq_031",
+      "kind": "spriggit",
+      "es": "Habla con Vasco o usa el Transceptor cuando desees iniciar la Capa 02 (La Línea de Suministro).",
+      "en": "Speak with Vasco or use the Transceiver when you are ready to begin Layer 02 (The Supply Line)."
+    },
+    {
+      "id": "cq_032",
+      "kind": "spriggit",
+      "es": "Abre el Mapa Estelar, haz zoom sobre Jemison y viaja a la órbita de su luna Kurtz.",
+      "en": "Open the Star Map, zoom in on Jemison, and travel to the orbit of its moon Kurtz."
+    },
+    {
+      "id": "cq_033",
+      "kind": "spriggit",
+      "es": "Escanea Kurtz [LB], selecciona una franja de Aluminio (Al) y aterriza [X].",
+      "en": "Scan Kurtz [LB], select an Aluminum (Al) strip, and land [X]."
+    },
+    {
+      "id": "cq_034",
+      "kind": "spriggit",
+      "es": "Sal de la nave en Kurtz, busca una veta de Aluminio [LB] y funda el puesto [X -> A].",
+      "en": "Exit the ship on Kurtz, locate an Aluminum vein [LB], and place the Outpost Beacon [X -> A]."
+    },
+    {
+      "id": "cq_035",
+      "kind": "spriggit",
+      "es": "En Kurtz, monta Extractor: aluminio, Matriz solar y Almacén: sólido enlazado.",
+      "en": "On Kurtz, build an Extractor - Aluminum, a Solar Array, and a linked Storage - Solid."
+    },
+    {
+      "id": "cq_036",
+      "kind": "spriggit",
+      "es": "Construye un Enlace de cargamento (Varios, sin Helio-3) en Kurtz y conecta el Almacén: sólido a Enlace carg. saliente.",
+      "en": "Build a Cargo Link (Miscellaneous, no Helium-3) on Kurtz and link Storage - Solid to the Outgoing container."
+    },
+    {
+      "id": "cq_037",
+      "kind": "spriggit",
+      "es": "Viaja a la luna Zamka (planeta Olivas), escanea con [LB] y aterriza en Hierro (Fe).",
+      "en": "Travel to the moon Zamka (planet Olivas), scan with [LB], and land on Iron (Fe)."
+    },
+    {
+      "id": "cq_038",
+      "kind": "spriggit",
+      "es": "Sal de la nave en Zamka, busca una veta de Hierro [LB] y planta la segunda baliza [X -> A].",
+      "en": "Exit the ship on Zamka, locate an Iron vein [LB], and place the second Outpost Beacon [X -> A]."
+    },
+    {
+      "id": "cq_039",
+      "kind": "spriggit",
+      "es": "En Zamka, monta Extractor: hierro, Almacén: sólido enlazado y el segundo Enlace de cargamento.",
+      "en": "On Zamka, build an Extractor - Iron, a linked Storage - Solid, and the second Cargo Link."
+    },
+    {
+      "id": "cq_040",
+      "kind": "spriggit",
+      "es": "Usa la consola del Enlace de cargamento en Zamka para conectar la ruta con Kurtz.",
+      "en": "Use the Cargo Link control console on Zamka to connect the route with Kurtz."
+    },
+    {
+      "id": "cq_041",
+      "kind": "spriggit",
+      "es": "Paso 1 en Zamka: coloca un Fabricante simple configurado en Marco dinámico (Constructores -> Constructor: básico).",
+      "en": "Step 1 on Zamka: place a Simple Fabricator set to Adaptive Frame (Builders -> Simple Fabricator)."
+    },
+    {
+      "id": "cq_042",
+      "kind": "spriggit",
+      "es": "Paso 2 en Zamka: coloca un Almacén: pequeño (Capacidad) junto al Fabricante simple.",
+      "en": "Step 2 on Zamka: place a Storage - Warehouse (Small) (Storage) next to the Simple Fabricator."
+    },
+    {
+      "id": "cq_043",
+      "kind": "spriggit",
+      "es": "Paso 3 en Zamka: conecta Almacén sólido (Fe) y Caja entrante (Al) al Fabricante simple, y su salida al Almacén: pequeño.",
+      "en": "Step 3 on Zamka: link Storage - Solid (Fe) and the Incoming container (Al) to the Simple Fabricator, and its output to Storage - Warehouse (Small)."
+    },
+    {
+      "id": "cq_044",
+      "kind": "spriggit",
+      "es": "Espera a que llegue Aluminio de Kurtz y el Fabricante simple produzca el primer Marco dinámico en Almacén: pequeño.",
+      "en": "Wait for Aluminum to arrive from Kurtz and for the Simple Fabricator to produce the first Adaptive Frame into Storage - Warehouse (Small)."
+    },
+    {
+      "id": "cq_045",
+      "kind": "spriggit",
+      "es": "Capa 02 (La Línea de Suministro) certificada. Recompensa Protocolo de Vasco II desbloqueada.",
+      "en": "Layer 02 (The Supply Line) certified. Vasco Protocol II reward unlocked."
+    },
+    {
+      "id": "cq_046",
+      "kind": "spriggit",
+      "es": "Viaja en el Mapa Estelar a la órbita de la luna Kurtz (Jemison) [X]",
+      "en": "Travel via the Star Map to the orbit of moon Kurtz (Jemison) [X]"
+    },
+    {
+      "id": "cq_047",
+      "kind": "spriggit",
+      "es": "Escanea Kurtz [LB] y aterriza en una zona con Aluminio (Al) [A -> X]",
+      "en": "Scan Kurtz [LB] and land in an Aluminum (Al) area [A -> X]"
+    },
+    {
+      "id": "cq_048",
+      "kind": "spriggit",
+      "es": "Sal de la nave, busca veta de Aluminio [LB] y planta la Baliza en Kurtz [X -> A]",
+      "en": "Exit the ship, find an Aluminum vein [LB], and place the Outpost Beacon on Kurtz [X -> A]"
+    },
+    {
+      "id": "cq_049",
+      "kind": "spriggit",
+      "es": "En Kurtz, monta Extractor: aluminio + Matriz solar + Almacén: sólido enlazado",
+      "en": "On Kurtz, build Extractor - Aluminum + Solar Array + linked Storage - Solid"
+    },
+    {
+      "id": "cq_050",
+      "kind": "spriggit",
+      "es": "Construye 'Enlace de cargamento' (Varios, 2.º de la lista) y enlaza Almacén: sólido -> Enlace carg. saliente",
+      "en": "Build 'Cargo Link' (Miscellaneous, 2nd in list) and link Storage - Solid -> Outgoing container"
+    },
+    {
+      "id": "cq_051",
+      "kind": "spriggit",
+      "es": "Viaja a Zamka (Olivas), escanea [LB] y aterriza en Hierro (Fe) [A -> X]",
+      "en": "Travel to Zamka (Olivas), scan [LB], and land on Iron (Fe) [A -> X]"
+    },
+    {
+      "id": "cq_052",
+      "kind": "spriggit",
+      "es": "Sal de la nave, busca veta de Hierro [LB] y planta la Baliza en Zamka [X -> A]",
+      "en": "Exit the ship, find an Iron vein [LB], and place the Outpost Beacon on Zamka [X -> A]"
+    },
+    {
+      "id": "cq_053",
+      "kind": "spriggit",
+      "es": "En Zamka, monta Extractor: hierro + Almacén: sólido enlazado + segundo Enlace de cargamento",
+      "en": "On Zamka, build Extractor - Iron + linked Storage - Solid + second Cargo Link"
+    },
+    {
+      "id": "cq_054",
+      "kind": "spriggit",
+      "es": "Abre la consola del Enlace de cargamento en Zamka [A] y conecta la ruta con Kurtz",
+      "en": "Open the Cargo Link console on Zamka [A] and connect the route with Kurtz"
+    },
+    {
+      "id": "cq_055",
+      "kind": "spriggit",
+      "es": "En Zamka, coloca un Fabricante simple (Constructores -> Constructor: básico) configurado en Marco dinámico",
+      "en": "On Zamka, place a Simple Fabricator (Builders -> Simple Fabricator) set to Adaptive Frame"
+    },
+    {
+      "id": "cq_056",
+      "kind": "spriggit",
+      "es": "En Zamka, coloca un Almacén: pequeño (Capacidad) junto al Fabricante simple",
+      "en": "On Zamka, place a Storage - Warehouse (Small) (Storage) next to the Simple Fabricator"
+    },
+    {
+      "id": "cq_057",
+      "kind": "spriggit",
+      "es": "Enlaza [B -> RT -> A]: 1) Almacén sólido (Fe) -> Fabricante, 2) Caja entrante (Al) -> Fabricante, 3) Fabricante -> Almacén pequeño",
+      "en": "Link [B -> RT -> A]: 1) Storage - Solid (Fe) -> Fabricator, 2) Incoming container (Al) -> Fabricator, 3) Fabricator -> Storage - Warehouse"
+    },
+    {
+      "id": "cq_058",
+      "kind": "spriggit",
+      "es": "Espera o revisa el Almacén: pequeño hasta producir el primer Marco dinámico",
+      "en": "Wait or check Storage - Warehouse (Small) until the first Adaptive Frame is produced"
+    },
+    {
+      "id": "cq_059",
+      "kind": "spriggit",
+      "es": "El secreto de Vasco — Capa 03: Red Interestelar",
+      "en": "Vasco's Secret — Layer 03: Inter-System Network"
+    },
+    {
+      "id": "cq_060",
+      "kind": "spriggit",
+      "es": "Completa la Capa 02 para descifrar el protocolo final de Vasco.",
+      "en": "Complete Layer 02 to decrypt Vasco's final protocol."
+    },
+    {
+      "id": "cq_061",
+      "kind": "spriggit",
+      "es": "Salto hacia el sistema Narion (planeta Sumati) hasta entrar en órbita de Andraphon.",
+      "en": "Jump to the Narion system (planet Sumati) and enter orbit around Andraphon."
+    },
+    {
+      "id": "cq_062",
+      "kind": "spriggit",
+      "es": "Escanea Andraphon desde órbita con [LB] y aterriza en una zona verde con Helio-3 (He-3).",
+      "en": "Scan Andraphon from orbit with [LB] and land in a green zone with Helium-3 (He-3)."
+    },
+    {
+      "id": "cq_063",
+      "kind": "spriggit",
+      "es": "Localiza una veta de Helio-3 con el escáner manual [LB] y planta la baliza del puesto [X] -> [A].",
+      "en": "Locate a Helium-3 vein with the Hand Scanner [LB] and place the Outpost Beacon [X] -> [A]."
+    },
+    {
+      "id": "cq_064",
+      "kind": "spriggit",
+      "es": "Paso 1: Construye un Extractor: helio-3 en el puesto de Andraphon.",
+      "en": "Step 1: Build an Extractor - Helium-3 at the Andraphon outpost."
+    },
+    {
+      "id": "cq_065",
+      "kind": "spriggit",
+      "es": "Paso 2: Garantiza energía suficiente (>= 5), coloca un Almacenamiento de gas y enlaza el Extractor: helio-3 hacia ese Almacenamiento de gas.",
+      "en": "Step 2: Ensure sufficient power (>= 5), place a Storage - Gas container, and link the Extractor - Helium-3 to that Storage - Gas."
+    },
+    {
+      "id": "cq_066",
+      "kind": "spriggit",
+      "es": "Paso 3: Coloca un Enlace de cargamento: intersistema en Andraphon (pestaña Varios).",
+      "en": "Step 3: Place a Cargo Link - Inter-System on Andraphon (Miscellaneous tab)."
+    },
+    {
+      "id": "cq_067",
+      "kind": "spriggit",
+      "es": "Paso 4: Enlaza el Almacenamiento de gas con Helio-3 hacia el depósito de combustible lateral de la plataforma intersistema.",
+      "en": "Step 4: Link the Storage - Gas containing Helium-3 to the side fuel tank of the Inter-System platform."
+    },
+    {
+      "id": "cq_068",
+      "kind": "spriggit",
+      "es": "Paso 5: Viaja a tu puesto de Zamka (Alfa Centauri), coloca otro Enlace de cargamento: intersistema y conéctalo con Andraphon en su consola.",
+      "en": "Step 5: Travel to your Zamka outpost (Alpha Centauri), place another Cargo Link - Inter-System, and connect it to Andraphon via its console."
+    },
+    {
+      "id": "cq_069",
+      "kind": "spriggit",
+      "es": "Paso 6: Regresa a Andraphon y construye un Puesto de tripulación (pestaña Varios).",
+      "en": "Step 6: Return to Andraphon and build a Crew Station (Miscellaneous tab)."
+    },
+    {
+      "id": "cq_070",
+      "kind": "spriggit",
+      "es": "Paso 7: Asigna al menos 1 tripulante al puesto de Andraphon desde el menú de Nave -> [Y] Tripulación.",
+      "en": "Step 7: Assign at least 1 crew member to the Andraphon outpost from the Ship menu -> [Y] Crew."
+    },
+    {
+      "id": "cq_071",
+      "kind": "spriggit",
+      "es": "Paso 8: Alcanza Ingeniería de puestos Rango 2 e investiga Defensa de los puestos 1 en el Laboratorio.",
+      "en": "Step 8: Reach Outpost Engineering Rank 2 and research Outpost Defense 1 at the Research Lab."
+    },
+    {
+      "id": "cq_072",
+      "kind": "spriggit",
+      "es": "Paso 9: Coloca 2 Torretas Mk I con energía suficiente y 1 Minibot de seguridad en Andraphon.",
+      "en": "Step 9: Place 2 powered Mk I Turrets and 1 Security Mini Bot on Andraphon."
+    },
+    {
+      "id": "cq_073",
+      "kind": "spriggit",
+      "es": "¡Alerta en el perímetro! Defiende Andraphon frente a la incursión de la Flota Carmesí.",
+      "en": "Perimeter alert! Defend Andraphon against the Crimson Fleet raid."
+    },
+    {
+      "id": "cq_074",
+      "kind": "spriggit",
+      "es": "Incursión neutralizada. Escucha el archivo final descifrado de Vasco.",
+      "en": "Raid neutralized. Listen to Vasco's final decrypted log."
+    },
+    {
+      "id": "cq_075",
+      "kind": "spriggit",
+      "es": "Red Interestelar completa. Has descifrado el secreto final de Barrett y Walter Stroud en Vasco.",
+      "en": "Inter-System Network complete. You have decrypted Barrett and Walter Stroud's final secret inside Vasco."
+    },
+    {
+      "id": "cq_076",
+      "kind": "spriggit",
+      "es": "Viaja a la órbita de Andraphon (Planeta Sumati, Sistema Narion)",
+      "en": "Travel to the orbit of Andraphon (Planet Sumati, Narion System)"
+    },
+    {
+      "id": "cq_077",
+      "kind": "spriggit",
+      "es": "Escanea Andraphon [LB] y aterriza en una zona con Helio-3 (He-3)",
+      "en": "Scan Andraphon [LB] and land in an area with Helium-3 (He-3)"
+    },
+    {
+      "id": "cq_078",
+      "kind": "spriggit",
+      "es": "Busca una veta de Helio-3 [LB] y planta la baliza del puesto [X] -> [A]",
+      "en": "Find a Helium-3 vein [LB] and place the Outpost Beacon [X] -> [A]"
+    },
+    {
+      "id": "cq_079",
+      "kind": "spriggit",
+      "es": "Andraphon (1/4): Coloca un Extractor: helio-3 sobre la veta",
+      "en": "Andraphon (1/4): Place an Extractor - Helium-3 on the vein"
+    },
+    {
+      "id": "cq_080",
+      "kind": "spriggit",
+      "es": "Andraphon (2/4): Pon energía + Almacenamiento de gas y enlaza el Extractor al Almacenamiento",
+      "en": "Andraphon (2/4): Add power + Storage - Gas and link the Extractor to Storage - Gas"
+    },
+    {
+      "id": "cq_081",
+      "kind": "spriggit",
+      "es": "Andraphon (3/4): Coloca un Enlace de cargamento: intersistema (Varios)",
+      "en": "Andraphon (3/4): Place a Cargo Link - Inter-System (Miscellaneous)"
+    },
+    {
+      "id": "cq_082",
+      "kind": "spriggit",
+      "es": "Andraphon (4/4): Enlaza el Almacenamiento de gas al depósito de combustible",
+      "en": "Andraphon (4/4): Link Storage - Gas to the fuel tank"
+    },
+    {
+      "id": "cq_083",
+      "kind": "spriggit",
+      "es": "Zamka: Coloca otro Enlace: intersistema y conéctalo con Andraphon en su consola",
+      "en": "Zamka: Place another Cargo Link - Inter-System and connect it to Andraphon via its console"
+    },
+    {
+      "id": "cq_084",
+      "kind": "spriggit",
+      "es": "Andraphon: Construye un Puesto de tripulación (pestaña Varios)",
+      "en": "Andraphon: Build a Crew Station (Miscellaneous tab)"
+    },
+    {
+      "id": "cq_085",
+      "kind": "spriggit",
+      "es": "Menú -> Nave -> [Y] Tripulación: Asigna al menos 1 tripulante a Andraphon",
+      "en": "Menu -> Ship -> [Y] Crew: Assign at least 1 crew member to Andraphon"
+    },
+    {
+      "id": "cq_086",
+      "kind": "spriggit",
+      "es": "(Opcional) Contrata un especialista en The Viewport (Espaciopuerto de Nueva Atlántida)",
+      "en": "(Optional) Hire a specialist at The Viewport (New Atlantis Spaceport)"
+    },
+    {
+      "id": "cq_087",
+      "kind": "spriggit",
+      "es": "Desbloquea Ingeniería de puestos Rango 2 e investiga Defensa de los puestos 1",
+      "en": "Unlock Outpost Engineering Rank 2 and research Outpost Defense 1"
+    },
+    {
+      "id": "cq_088",
+      "kind": "spriggit",
+      "es": "Andraphon: Coloca 2 Torretas Mk I con energía y 1 Minibot de seguridad",
+      "en": "Andraphon: Place 2 powered Mk I Turrets and 1 Security Mini Bot"
+    },
+    {
+      "id": "cq_089",
+      "kind": "spriggit",
+      "es": "¡Defiende Andraphon! Elimina a los piratas de la Flota Carmesí",
+      "en": "Defend Andraphon! Eliminate the Crimson Fleet pirates"
+    },
+    {
+      "id": "cq_090",
+      "kind": "spriggit",
+      "es": "Escucha el archivo final descifrado por Vasco",
+      "en": "Listen to the final log decrypted by Vasco"
+    },
+    {
+      "id": "cq_091",
+      "kind": "spriggit",
+      "es": "Tripulación de Vasco: Reclutamiento",
+      "en": "Vasco's Crew: Recruitment"
+    },
+    {
+      "id": "cq_092",
+      "kind": "spriggit",
+      "es": "Fase 1: Contrata al menos 1 tripulante en un bar (como Viewport en el Espaciopuerto de Nueva Atlántida) o recluta gratis a un compañero en La Logia. Si quieres probar la asignación doble (puesto + nave), contrata 2.",
+      "en": "Phase 1: Hire at least 1 crew member at a bar (such as The Viewport at New Atlantis Spaceport) or recruit a companion for free at The Lodge. If you want to test dual assignment (outpost + ship), hire 2."
+    },
+    {
+      "id": "cq_093",
+      "kind": "spriggit",
+      "es": "Fase 2: Abre [Menú] -> Nave -> [Y] Tripulación y asigna al menos 1 tripulante al puesto de Andraphon (y opcionalmente otro a tu nave).",
+      "en": "Phase 2: Open [Menu] -> Ship -> [Y] Crew and assign at least 1 crew member to the Andraphon outpost (and optionally another to your ship)."
+    },
+    {
+      "id": "cq_094",
+      "kind": "spriggit",
+      "es": "Reclutamiento y asignación completados. Subrama cerrada (+1.500 créditos y +250 EXP).",
+      "en": "Recruitment and assignment complete. Sub-branch closed (+1,500 credits and +250 XP)."
+    },
+    {
+      "id": "cq_095",
+      "kind": "spriggit",
+      "es": "Recluta al menos 1 tripulante en el bar Viewport (Nueva Atlántida) o cualquier bar",
+      "en": "Recruit at least 1 crew member at The Viewport (New Atlantis) or any bar"
+    },
+    {
+      "id": "cq_096",
+      "kind": "spriggit",
+      "es": "(Opcional) Recluta gratis a compañeros de Constelación en La Logia",
+      "en": "(Optional) Recruit Constellation companions for free at The Lodge"
+    },
+    {
+      "id": "cq_097",
+      "kind": "spriggit",
+      "es": "(Opcional) Recluta un segundo tripulante para probar a asignarlo a tu nave",
+      "en": "(Optional) Recruit a second crew member to test assigning them to your ship"
+    },
+    {
+      "id": "cq_098",
+      "kind": "spriggit",
+      "es": "Abre [Menú] -> Nave -> [Y] Tripulación y asigna al menos 1 tripulante al puesto de Andraphon",
+      "en": "Open [Menu] -> Ship -> [Y] Crew and assign at least 1 crew member to the Andraphon outpost"
+    },
+    {
+      "id": "cq_099",
+      "kind": "spriggit",
+      "es": "(Opcional) Asigna otro tripulante a tu Nave desde la misma pantalla de Tripulación",
+      "en": "(Optional) Assign another crew member to your Ship from the same Crew screen"
+    },
+    {
+      "id": "cq_100",
+      "kind": "spriggit",
+      "es": "El secreto de Vasco: Capa 01",
+      "en": "Vasco's Secret: Layer 01"
+    },
+    {
+      "id": "cq_101",
+      "kind": "spriggit",
+      "es": "Habla con Vasco en La Logia para descifrar la directiva Protocolo Pionero.",
+      "en": "Speak with Vasco at The Lodge to decrypt the Pioneer Protocol directive."
+    },
+    {
+      "id": "cq_102",
+      "kind": "spriggit",
+      "es": "Sube a tu nave en el Espaciopuerto y despega hacia la órbita de Jemison.",
+      "en": "Board your ship at the Spaceport and take off into Jemison's orbit."
+    },
+    {
+      "id": "cq_103",
+      "kind": "spriggit",
+      "es": "Escanea Jemison desde órbita pulsando [LB] en el Mapa Estelar.",
+      "en": "Scan Jemison from orbit by pressing [LB] on the Star Map."
+    },
+    {
+      "id": "cq_104",
+      "kind": "spriggit",
+      "es": "Elige una zona con Plomo (Pb) fuera de Nueva Atlántida y aterriza.",
+      "en": "Choose an area with Lead (Pb) outside New Atlantis and land."
+    },
+    {
+      "id": "cq_105",
+      "kind": "spriggit",
+      "es": "Sal de la nave, busca una veta de Plomo con el escáner [LB] y planta la baliza [X] -> [A].",
+      "en": "Exit the ship, find a Lead vein with the Hand Scanner [LB], and place the Outpost Beacon [X] -> [A]."
+    },
+    {
+      "id": "cq_106",
+      "kind": "spriggit",
+      "es": "Construye un Extractor de Plomo sobre la veta (5 Fe, 4 Al, 2 W).",
+      "en": "Build an Extractor - Lead on the vein (5 Fe, 4 Al, 2 W)."
+    },
+    {
+      "id": "cq_107",
+      "kind": "spriggit",
+      "es": "Construye un Panel Solar en Energía para alimentar el extractor (4 Al, 3 Cu, 2 Be).",
+      "en": "Build a Solar Array under Power to supply the extractor (4 Al, 3 Cu, 2 Be)."
+    },
+    {
+      "id": "cq_108",
+      "kind": "spriggit",
+      "es": "Construye un Almacén: sólido para guardar el Plomo (3 Marcos Dinámicos, 6 Fe, 5 Al).",
+      "en": "Build a Storage - Solid to store the Lead (3 Adaptive Frames, 6 Fe, 5 Al)."
+    },
+    {
+      "id": "cq_109",
+      "kind": "spriggit",
+      "es": "Conecta el Extractor al Almacén: sólido con Crear enlace de salida [B] -> [RT] -> [A].",
+      "en": "Connect the Extractor to Storage - Solid using Create Output Link [B] -> [RT] -> [A]."
+    },
+    {
+      "id": "cq_110",
+      "kind": "spriggit",
+      "es": "Coloca Esclusa + Cuarto pequeño y dentro una Mesa de trabajo industrial (15 Al, 8 Pb, 7 Sellador, 3 Fe).",
+      "en": "Place an Airlock + Small Hab and put an Industrial Workbench inside (15 Al, 8 Pb, 7 Sealant, 3 Fe)."
+    },
+    {
+      "id": "cq_111",
+      "kind": "spriggit",
+      "es": "Capa 01 (Nodo Alfa) descifrada y certificada por Vasco. Recompensa Protocolo de Vasco I desbloqueada.",
+      "en": "Layer 01 (Alpha Node) decrypted and certified by Vasco. Vasco Protocol I reward unlocked."
+    },
+    {
+      "id": "cq_112",
+      "kind": "spriggit",
+      "es": "Habla con Vasco en La Logia (Protocolo Pionero)",
+      "en": "Speak with Vasco at The Lodge (Pioneer Protocol)"
+    },
+    {
+      "id": "cq_113",
+      "kind": "spriggit",
+      "es": "Sube a tu nave y despega a la órbita de Jemison [X]",
+      "en": "Board your ship and take off to Jemison's orbit [X]"
+    },
+    {
+      "id": "cq_114",
+      "kind": "spriggit",
+      "es": "Abre el Mapa Estelar en órbita y escanea Jemison [LB]",
+      "en": "Open the Star Map in orbit and scan Jemison [LB]"
+    },
+    {
+      "id": "cq_115",
+      "kind": "spriggit",
+      "es": "Elige una zona con Plomo (Pb) en Jemison y aterriza [A -> X]",
+      "en": "Choose an area with Lead (Pb) on Jemison and land [A -> X]"
+    },
+    {
+      "id": "cq_116",
+      "kind": "spriggit",
+      "es": "Sal de la nave, busca una veta de Plomo [LB] y planta la Baliza [X -> A]",
+      "en": "Exit the ship, find a Lead vein [LB], and place the Outpost Beacon [X -> A]"
+    },
+    {
+      "id": "cq_117",
+      "kind": "spriggit",
+      "es": "Coloca un Extractor de Plomo sobre la veta (Vista aérea [Vista])",
+      "en": "Place an Extractor - Lead on the vein (Overhead View [View])"
+    },
+    {
+      "id": "cq_118",
+      "kind": "spriggit",
+      "es": "Coloca una Matriz solar en Energía [LB]/[RB]",
+      "en": "Place a Solar Array under Power [LB]/[RB]"
+    },
+    {
+      "id": "cq_119",
+      "kind": "spriggit",
+      "es": "Coloca un Almacén: sólido en Capacidad [LB]/[RB]",
+      "en": "Place a Storage - Solid under Storage [LB]/[RB]"
+    },
+    {
+      "id": "cq_120",
+      "kind": "spriggit",
+      "es": "Crea Enlace de Salida desde el Extractor al Almacén [B -> RT -> A]",
+      "en": "Create an Output Link from the Extractor to Storage - Solid [B -> RT -> A]"
+    },
+    {
+      "id": "cq_121",
+      "kind": "spriggit",
+      "es": "Coloca Esclusa + Cuarto y dentro una Mesa de trabajo industrial",
+      "en": "Place an Airlock + Hab and an Industrial Workbench inside"
+    },
+    {
+      "id": "cq_122",
+      "kind": "spriggit",
+      "es": "(Opcional) Compra piezas a Amoli en Jemison Mercantile (Espaciopuerto)",
+      "en": "(Optional) Buy parts from Amoli at Jemison Mercantile (Spaceport)"
+    },
+    {
+      "id": "cq_123",
+      "kind": "spriggit",
+      "es": "(Opcional) Compra piezas a Wen en Centro de distribución de las CU (Distrito Comercial)",
+      "en": "(Optional) Buy parts from Wen at UC Distribution (Commercial District)"
+    },
+    {
+      "id": "cq_124",
+      "kind": "spriggit",
+      "es": "Ve al Taller de La Logia y fabrica 3 Marcos dinámicos (Mesa de trabajo industrial, 1 Fe + 1 Al)",
+      "en": "Go to The Lodge Workshop and craft 3 Adaptive Frames (Industrial Workbench, 1 Fe + 1 Al)"
+    },
+    {
+      "id": "cq_125",
+      "kind": "spriggit",
+      "es": "(Opcional) Mina Aluminio (Al) en la luna Kurtz (órbita Jemison)",
+      "en": "(Optional) Mine Aluminum (Al) on the moon Kurtz (Jemison orbit)"
+    },
+    {
+      "id": "cq_126",
+      "kind": "spriggit",
+      "es": "(Opcional) Mina Hierro (Fe) en la luna Zamka (sistema Alpha Centauri)",
+      "en": "(Optional) Mine Iron (Fe) on the moon Zamka (Alpha Centauri system)"
+    },
+    {
+      "id": "cq_127",
+      "kind": "spriggit",
+      "es": "Academia Pionero II: Hábitat y Rango 2",
+      "en": "Pioneer Academy II: Habitat & Rank 2"
+    },
+    {
+      "id": "cq_128",
+      "kind": "spriggit",
+      "es": "Fase 1 (Desafío Rango 2): Construye 5 módulos diferentes de la pestaña Estructuras en Andraphon (Esclusa, Pasillo y Módulos habitacionales). Puedes pedir el kit de materiales por radio desde el Transceptor.",
+      "en": "Phase 1 (Rank 2 Challenge): Build 5 different modules from the Structures tab on Andraphon (Airlock, Hallway, and Habs). You can request the materials kit over radio from the Transceiver."
+    },
+    {
+      "id": "cq_129",
+      "kind": "spriggit",
+      "es": "Fase 2 (Rango 2): Desbloquea Ingeniería de puestos Rango 2 en Menú -> Habilidades -> Ciencia con 1 punto de habilidad. Completa los encargos rotativos de experiencia si necesitas subir de nivel.",
+      "en": "Phase 2 (Rank 2): Unlock Outpost Engineering Rank 2 in Menu -> Skills -> Science with 1 skill point. Complete the rotating XP assignments if you need to level up."
+    },
+    {
+      "id": "cq_130",
+      "kind": "spriggit",
+      "es": "Academia Pionero II completada: Ingeniería de puestos Rango 2 verificado (+500 EXP y +1.500 créditos). Acto III reanudado.",
+      "en": "Pioneer Academy II complete: Outpost Engineering Rank 2 verified (+500 XP and +1,500 credits). Act III resumed."
+    },
+    {
+      "id": "cq_131",
+      "kind": "spriggit",
+      "es": "Andraphon (Desafío Rango 2): Construye 5 módulos distintos de la pestaña Estructuras (Esclusa, Pasillo, Módulos habitacionales)",
+      "en": "Andraphon (Rank 2 Challenge): Build 5 different modules from the Structures tab (Airlock, Hallway, Habs)"
+    },
+    {
+      "id": "cq_132",
+      "kind": "spriggit",
+      "es": "(Consejo) Abre el Transceptor para pedir por radio el kit de materiales del hábitat (Al, Pb, Sellador) con la Galileo III",
+      "en": "(Tip) Open the Transceiver to request the habitat materials kit (Al, Pb, Sealant) over radio from the Galileo III"
+    },
+    {
+      "id": "cq_133",
+      "kind": "spriggit",
+      "es": "Andraphon (1/5): Pestaña Estructuras -> coloca un Módulo habitacional de 4 paredes en terreno llano",
+      "en": "Andraphon (1/5): Structures tab -> place a Four Wall Hab on flat ground"
+    },
+    {
+      "id": "cq_134",
+      "kind": "spriggit",
+      "es": "Andraphon (2/5): Pestaña Estructuras -> acopla una Esclusa de puesto a una pared del módulo",
+      "en": "Andraphon (2/5): Structures tab -> snap an Outpost Airlock to a hab wall"
+    },
+    {
+      "id": "cq_135",
+      "kind": "spriggit",
+      "es": "Andraphon (3/5): Pestaña Estructuras -> acopla un Pasillo a otro lateral del módulo",
+      "en": "Andraphon (3/5): Structures tab -> snap a Hallway to another side of the hab"
+    },
+    {
+      "id": "cq_136",
+      "kind": "spriggit",
+      "es": "Andraphon (4/5): Pestaña Estructuras -> acopla un Módulo habitacional científico al pasillo",
+      "en": "Andraphon (4/5): Structures tab -> snap a Science Hab to the hallway"
+    },
+    {
+      "id": "cq_137",
+      "kind": "spriggit",
+      "es": "Andraphon (5/5): Pestaña Estructuras -> coloca una 5.ª estructura distinta (Redondo, Hidropónico, Hexagonal o Torre)",
+      "en": "Andraphon (5/5): Structures tab -> place a 5th distinct structure (Round, Hydroponic, Hex, or Watchtower)"
+    },
+    {
+      "id": "cq_138",
+      "kind": "spriggit",
+      "es": "Desbloquea 'Ingeniería de puestos' (Rango 2) en Menú -> Habilidades -> Ciencia (1 punto de habilidad)",
+      "en": "Unlock 'Outpost Engineering' (Rank 2) in Menu -> Skills -> Science (1 skill point)"
+    },
+    {
+      "id": "cq_139",
+      "kind": "spriggit",
+      "es": "(Encargo EXP 1/3) Fabrica 10 componentes en una Mesa de trabajo industrial o modifica equipo en un taller",
+      "en": "(XP Assignment 1/3) Craft 10 components at an Industrial Workbench or mod gear at a workbench"
+    },
+    {
+      "id": "cq_140",
+      "kind": "spriggit",
+      "es": "(Encargo EXP 2/3) Escanea 4 cuerpos celestes o muestras de flora/fauna/minerales con [LB]",
+      "en": "(XP Assignment 2/3) Scan 4 celestial bodies or flora/fauna/mineral samples with [LB]"
+    },
+    {
+      "id": "cq_141",
+      "kind": "spriggit",
+      "es": "(Encargo EXP 3/3) Extrae 12 recursos con el cortador o derrota 3 enemigos / naves hostiles",
+      "en": "(XP Assignment 3/3) Extract 12 resources with the Cutter or defeat 3 enemies / hostile ships"
+    },
+    {
+      "id": "cq_142",
+      "kind": "spriggit",
+      "es": "(Truco +10 % EXP) Coloca una Cama dentro de tu hábitat en Andraphon y duerme 1 hora para obtener 'Bien descansado'",
+      "en": "(Tip +10% XP) Place a Bed inside your habitat on Andraphon and sleep 1 hour to gain 'Well Rested'"
+    },
+    {
+      "id": "cq_143",
+      "kind": "spriggit",
+      "es": "Investigación de Vasco: Tecnología de Puestos",
+      "en": "Vasco's Research: Outpost Technology"
+    },
+    {
+      "id": "cq_144",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado la construcción porque falta un requisito tecnológico. Si aún no tienes Ingeniería de puestos (Rango 1), desbloquéala en Menú -> Habilidades -> Ciencia (requiere 8 puntos previos en Ciencia). Después usa el Laboratorio de investigación (La Logia o tu nave) y completa Desarrollo de puestos -> Construcción 1.",
+      "en": "Vasco has paused construction due to a missing technology requirement. If you do not yet have Outpost Engineering (Rank 1), unlock it in Menu -> Skills -> Science (requires 8 prior points in Science). Then use the Research Lab (The Lodge or your ship) and complete Outpost Development -> Outpost Construction 1."
+    },
+    {
+      "id": "cq_145",
+      "kind": "spriggit",
+      "es": "Desbloquea 'Ingeniería de puestos' (Rango 1) en Menú -> Habilidades -> Ciencia (requiere 8 puntos previos en Ciencia)",
+      "en": "Unlock 'Outpost Engineering' (Rank 1) in Menu -> Skills -> Science (requires 8 prior points in Science)"
+    },
+    {
+      "id": "cq_146",
+      "kind": "spriggit",
+      "es": "Ve al Laboratorio de investigación (sótano de La Logia o tu nave) y completa Desarrollo de puestos -> Construcción 1",
+      "en": "Go to the Research Lab (The Lodge basement or your ship) and complete Outpost Development -> Outpost Construction 1"
+    },
+    {
+      "id": "cq_147",
+      "kind": "spriggit",
+      "es": "Desbloquea 'Ingeniería de puestos' (Rango 2) en Menú -> Habilidades -> Ciencia (desafío: 5 módulos distintos en puestos + 1 punto)",
+      "en": "Unlock 'Outpost Engineering' (Rank 2) in Menu -> Skills -> Science (challenge: 5 different outpost modules + 1 point)"
+    },
+    {
+      "id": "cq_148",
+      "kind": "spriggit",
+      "es": "Usa un Laboratorio de investigación (constrúyelo en Andraphon, pestaña Fabricación: 4 Al, 2 Cu, 2 Be; o usa tu nave / La Logia) y completa Desarrollo de puestos -> Defensa de los puestos 1",
+      "en": "Use a Research Lab (build it on Andraphon, Crafting tab: 4 Al, 2 Cu, 2 Be; or use your ship / The Lodge) and complete Outpost Development -> Outpost Defense 1"
+    },
+    {
+      "id": "cq_149",
+      "kind": "spriggit",
+      "es": "(Si faltan materiales) Compra a Amoli en Jemison Mercantile (Espaciopuerto)",
+      "en": "(If short on materials) Buy from Amoli at Jemison Mercantile (Spaceport)"
+    },
+    {
+      "id": "cq_150",
+      "kind": "spriggit",
+      "es": "(Si faltan materiales) Compra a Wen en Centro de distribución de las CU (Distrito Comercial)",
+      "en": "(If short on materials) Buy from Wen at UC Distribution (Commercial District)"
+    },
+    {
+      "id": "cq_151",
+      "kind": "spriggit",
+      "es": "(Si faltan piezas) Fabrica en la Mesa de trabajo industrial de La Logia",
+      "en": "(If short on parts) Craft at the Industrial Workbench in The Lodge"
+    },
+    {
+      "id": "cq_152",
+      "kind": "spriggit",
+      "es": "Protocolo Naval: La Galileo de Stroud",
+      "en": "Naval Protocol: Stroud's Galileo"
+    },
+    {
+      "id": "cq_153",
+      "kind": "spriggit",
+      "es": "Fase 1: Viaja a Gagarin Landing (Alfa Centauri) para recoger la corbeta comercial Galileo III reservada por Walter Stroud.",
+      "en": "Phase 1: Travel to Gagarin Landing (Alpha Centauri) to pick up the Galileo III Corvette reserved by Walter Stroud."
+    },
+    {
+      "id": "cq_154",
+      "kind": "spriggit",
+      "es": "Fase 1: Sal a la plataforma exterior de Gagarin Landing y confirma con Vasco (o desde el Transceptor) la entrega de la Galileo III.",
+      "en": "Phase 1: Step out onto the exterior pad at Gagarin Landing and confirm delivery of the Galileo III with Vasco (or via the Transceiver)."
+    },
+    {
+      "id": "cq_155",
+      "kind": "spriggit",
+      "es": "Fase 2: Sube a tu nueva Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para realizar las prácticas guiadas de combate.",
+      "en": "Phase 2: Board your new Galileo III and travel to the uninhabited orbit of Olivas (Alpha Centauri, no UC patrols) to run guided combat drills."
+    },
+    {
+      "id": "cq_156",
+      "kind": "spriggit",
+      "es": "Práctica 1/3 en órbita: ajusta ESC al máximo y MOTG a 0, gira en la franja blanca y derriba al explorador enemigo (1 nave).",
+      "en": "Drill 1/3 in orbit: set SHD to max and GRV to 0, turn within the white speed band, and shoot down the enemy scout (1 ship)."
+    },
+    {
+      "id": "cq_157",
+      "kind": "spriggit",
+      "es": "Práctica 2/3 en órbita: fija blanco [A] y coordina escudos y casco contra dos cazas hostiles (2 naves).",
+      "en": "Drill 2/3 in orbit: lock target [A] and balance shields and hull against two hostile fighters (2 ships)."
+    },
+    {
+      "id": "cq_158",
+      "kind": "spriggit",
+      "es": "Práctica 3/3 en órbita: supera la emboscada comercial final (3 naves) usando impulsores [LS] y reparación [RS].",
+      "en": "Drill 3/3 in orbit: survive the final commercial ambush (3 ships) using thrusters [LS] and ship repair [RS]."
+    },
+    {
+      "id": "cq_159",
+      "kind": "spriggit",
+      "es": "Galileo III certificada y prácticas de combate espacial completadas. Ruta del Acto III hacia Narion / Andraphon desbloqueada.",
+      "en": "Galileo III certified and space combat drills complete. Act III route toward Narion / Andraphon unlocked."
+    },
+    {
+      "id": "cq_160",
+      "kind": "spriggit",
+      "es": "Viaja a Gagarin Landing (Alfa Centauri) para recoger la Galileo III de Walter Stroud",
+      "en": "Travel to Gagarin Landing (Alpha Centauri) to pick up Walter Stroud's Galileo III"
+    },
+    {
+      "id": "cq_161",
+      "kind": "spriggit",
+      "es": "Sal a la plataforma de Gagarin y confirma con Vasco (o el Transceptor) la entrega de la Galileo III",
+      "en": "Step onto the landing pad at Gagarin and confirm delivery of the Galileo III with Vasco (or the Transceiver)"
+    },
+    {
+      "id": "cq_162",
+      "kind": "spriggit",
+      "es": "Sube a tu nueva Galileo III y viaja a la órbita de Olivas (Alfa Centauri, sin patrullas de la CU)",
+      "en": "Board your new Galileo III and travel to the orbit of Olivas (Alpha Centauri, no UC patrols)"
+    },
+    {
+      "id": "cq_163",
+      "kind": "spriggit",
+      "es": "Práctica 1/3 (órbita de Olivas): ajusta escudos al máximo y derriba al explorador enemigo (1 nave)",
+      "en": "Drill 1/3 (Olivas orbit): set shields to max and shoot down the enemy scout (1 ship)"
+    },
+    {
+      "id": "cq_164",
+      "kind": "spriggit",
+      "es": "Práctica 2/3 (órbita de Olivas): fija blanco [A] y derriba a la pareja de cazas (2 naves)",
+      "en": "Drill 2/3 (Olivas orbit): lock target [A] and shoot down the pair of fighters (2 ships)"
+    },
+    {
+      "id": "cq_165",
+      "kind": "spriggit",
+      "es": "Práctica 3/3 (órbita de Olivas): supera la emboscada comercial final (3 naves)",
+      "en": "Drill 3/3 (Olivas orbit): survive the final commercial ambush (3 ships)"
+    },
+    {
+      "id": "cq_166",
+      "kind": "spriggit",
+      "es": "Suministros de Vasco: Aprovisionamiento",
+      "en": "Vasco's Supplies: Provisioning"
+    },
+    {
+      "id": "cq_167",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado la construcción actual porque faltan materiales. Sigue cualquiera de las opciones marcadas (comprar, fabricar o extraer) o abre el Transceptor para ver el recuento.",
+      "en": "Vasco has paused the current build because materials are missing. Follow any of the marked options (buy, craft, or extract) or open the Transceiver to view the stock count."
+    },
+    {
+      "id": "cq_168",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Kurtz: Extractor: aluminio + Matriz solar + Almacén: sólido",
+      "en": "Gather materials for Kurtz: Extractor - Aluminum + Solar Array + Storage - Solid"
+    },
+    {
+      "id": "cq_169",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Enlace de cargamento (20 Fe, 12 Al, 2 Be, 2 Cable de ingravidez)",
+      "en": "Gather materials for Cargo Link (20 Fe, 12 Al, 2 Be, 2 Zero Wire)"
+    },
+    {
+      "id": "cq_170",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Zamka: Extractor: hierro + Almacén: sólido + Enlace de cargamento",
+      "en": "Gather materials for Zamka: Extractor - Iron + Storage - Solid + Cargo Link"
+    },
+    {
+      "id": "cq_171",
+      "kind": "spriggit",
+      "es": "Reúne materiales para el Fabricante simple (8 Aluminio, 3 Cable ingravidez, 4 Tungsteno, 2 Sellador)",
+      "en": "Gather materials for the Simple Fabricator (8 Aluminum, 3 Zero Wire, 4 Tungsten, 2 Sealant)"
+    },
+    {
+      "id": "cq_172",
+      "kind": "spriggit",
+      "es": "Reúne materiales para investigar Construcción 1 (2 Cable ingravidez, 3 Marcos dinámicos, 3 Hierro, 3 Sellador) — usa el Transceptor si tienes dudas",
+      "en": "Gather materials to research Outpost Construction 1 (2 Zero Wire, 3 Adaptive Frames, 3 Iron, 3 Sealant) — use the Transceiver if unsure"
+    },
+    {
+      "id": "cq_173",
+      "kind": "spriggit",
+      "es": "Reúne materiales para el Almacén: pequeño (3 Marcos dinámicos, 6 Aluminio, 5 Titanio)",
+      "en": "Gather materials for Storage - Warehouse (Small) (3 Adaptive Frames, 6 Aluminum, 5 Titanium)"
+    },
+    {
+      "id": "cq_174",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Extractor: helio-3 en Andraphon (5 Aluminio, 4 Níquel, 3 Cobre) — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for Extractor - Helium-3 on Andraphon (5 Aluminum, 4 Nickel, 3 Copper) — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_175",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Almacenamiento de gas y energía (3 Marcos dinámicos, 6 Cobre, 5 Tungsteno) — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for Storage - Gas and power (3 Adaptive Frames, 6 Copper, 5 Tungsten) — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_176",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Enlace intersistema (20 Hierro, 12 Aluminio, 1 Repetidor, 3 Medidores) — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for Cargo Link - Inter-System (20 Iron, 12 Aluminum, 1 Comm Relay, 3 Reactive Gauges) — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_177",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Puesto de tripulación en Andraphon (5 Aluminio, 2 Hierro, 3 Níquel) — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for Crew Station on Andraphon (5 Aluminum, 2 Iron, 3 Nickel) — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_178",
+      "kind": "spriggit",
+      "es": "Reúne materiales para Defensa de los puestos 1 (30 Al, 10 Ti, 8 Cable ingr., 5 Cu, 5 F, 3 Baterías) — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for Outpost Defense 1 (30 Al, 10 Ti, 8 Zero Wire, 5 Cu, 5 F, 3 Positron Batteries) — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_179",
+      "kind": "spriggit",
+      "es": "Reúne materiales para 2 Torretas Mk I y 1 Minibot de seguridad en Andraphon — usa el Transceptor (Logística por radio)",
+      "en": "Gather materials for 2 Mk I Turrets and 1 Security Mini Bot on Andraphon — use the Transceiver (Radio Logistics)"
+    },
+    {
+      "id": "cq_180",
+      "kind": "spriggit",
+      "es": "(Opción Comprar) Amoli en Jemison Mercantile (Espaciopuerto, Nueva Atlántida)",
+      "en": "(Buy Option) Amoli at Jemison Mercantile (Spaceport, New Atlantis)"
+    },
+    {
+      "id": "cq_181",
+      "kind": "spriggit",
+      "es": "(Opción Comprar) Wen en Centro de distribución de las CU (Distrito Comercial)",
+      "en": "(Buy Option) Wen at UC Distribution (Commercial District)"
+    },
+    {
+      "id": "cq_182",
+      "kind": "spriggit",
+      "es": "(Opción Fabricar gratis) Mesa de trabajo industrial en La Logia (Cable ingravidez: 1 Ag+1 Cu | Marco dinámico: 1 Fe+1 Al)",
+      "en": "(Free Craft Option) Industrial Workbench at The Lodge (Zero Wire: 1 Ag+1 Cu | Adaptive Frame: 1 Fe+1 Al)"
+    },
+    {
+      "id": "cq_183",
+      "kind": "spriggit",
+      "es": "(Mejor opción — Sin viajar) Construye una Mesa de trabajo industrial aquí (4 Al + 3 Fe) y fabrica las piezas que faltan",
+      "en": "(Best Option — No Travel) Build an Industrial Workbench here (4 Al + 3 Fe) and craft the missing parts"
+    },
+    {
+      "id": "cq_184",
+      "kind": "spriggit",
+      "es": "(Opción Extraer) Mina o extrae Aluminio (Al) en la luna Kurtz",
+      "en": "(Extract Option) Mine or extract Aluminum (Al) on the moon Kurtz"
+    },
+    {
+      "id": "cq_185",
+      "kind": "spriggit",
+      "es": "(Opción Extraer) Mina o extrae Hierro (Fe) o Cobre (Cu) en la luna Zamka",
+      "en": "(Extract Option) Mine or extract Iron (Fe) or Copper (Cu) on the moon Zamka"
+    }
+  ]
+}

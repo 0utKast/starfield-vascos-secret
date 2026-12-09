@@ -1,0 +1,9 @@
+FormKey: 000F27:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopRank2AndraphonGuide
+FormVersion: 582
+Quest: 000828:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000F57:ElSecretoDeVasco.esm

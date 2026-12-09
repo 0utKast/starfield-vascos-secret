@@ -1,0 +1,21 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=169582
+title=Act I: Awakening at The Lodge & Node Alpha (Jemison)
+[CHAPTER]
+TIMEBASE=1/1000
+START=169582
+END=352161
+title=Act II: The Forge of Kurtz & Zamka
+[CHAPTER]
+TIMEBASE=1/1000
+START=352161
+END=540783
+title=Act III: The Helium-3 Corridor (Narion)
+[CHAPTER]
+TIMEBASE=1/1000
+START=540783
+END=721194
+title=Act IV: Siege in Narion & Constellation's Legacy

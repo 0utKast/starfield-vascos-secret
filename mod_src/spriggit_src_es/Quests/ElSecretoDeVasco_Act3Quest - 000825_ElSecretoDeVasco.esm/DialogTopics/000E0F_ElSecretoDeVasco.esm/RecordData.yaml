@@ -1,0 +1,9 @@
+FormKey: 000E0F:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoA3IncursionSuperada
+FormVersion: 582
+Quest: 000825:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000E5F:ElSecretoDeVasco.esm

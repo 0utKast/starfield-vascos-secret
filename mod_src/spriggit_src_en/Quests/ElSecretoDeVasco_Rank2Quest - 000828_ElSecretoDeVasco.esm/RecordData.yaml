@@ -1,0 +1,151 @@
+FormKey: 000828:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_Rank2Quest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_Rank2Controller
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act3Quest
+      Object: 000825:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000828:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_AndraphonOutpost
+      Object: 000828:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Pioneer Academy II: Habitat & Rank 2'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 1 (Rank 2 Challenge): Build 5 different modules from the Structures tab on Andraphon (Airlock, Hallway, and Habs). You can request the materials kit over radio from the Transceiver.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 2 (Rank 2): Unlock Outpost Engineering Rank 2 in Menu -> Skills -> Science with 1 skill point. Complete the rotating XP assignments if you need to level up.'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Pioneer Academy II complete: Outpost Engineering Rank 2 verified (+500 XP and +1,500 credits). Act III resumed.'
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (Rank 2 Challenge): Build 5 different modules from the Structures tab (Airlock, Hallway, Habs)'
+  Targets:
+  - AliasID: 1
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Tip) Open the Transceiver to request the habitat materials kit (Al, Pb, Sealant) over radio from the Galileo III
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (1/5): Structures tab -> place a Four Wall Hab on flat ground'
+  Targets:
+  - AliasID: 1
+- Index: 13
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (2/5): Structures tab -> snap an Outpost Airlock to a hab wall'
+  Targets:
+  - AliasID: 1
+- Index: 14
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (3/5): Structures tab -> snap a Hallway to another side of the hab'
+  Targets:
+  - AliasID: 1
+- Index: 15
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (4/5): Structures tab -> snap a Science Hab to the hallway'
+  Targets:
+  - AliasID: 1
+- Index: 16
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (5/5): Structures tab -> place a 5th distinct structure (Round, Hydroponic, Hex, or Watchtower)'
+  Targets:
+  - AliasID: 1
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Unlock 'Outpost Engineering' (Rank 2) in Menu -> Skills -> Science (1 skill point)
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (XP Assignment 1/3) Craft 10 components at an Industrial Workbench or mod gear at a workbench
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (XP Assignment 2/3) Scan 4 celestial bodies or flora/fauna/mineral samples with [LB]
+- Index: 23
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (XP Assignment 3/3) Extract 12 resources with the Cutter or defeat 3 enemies / hostile ships
+- Index: 24
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Tip +10% XP) Place a Bed inside your habitat on Andraphon and sleep 1 hour to gain 'Well Rested'
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_AndraphonOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null

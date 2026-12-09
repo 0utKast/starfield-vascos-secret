@@ -1,0 +1,9 @@
+FormKey: 000872:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopPlayerAterrizaje
+FormVersion: 582
+Quest: 000820:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000952:ElSecretoDeVasco.esm

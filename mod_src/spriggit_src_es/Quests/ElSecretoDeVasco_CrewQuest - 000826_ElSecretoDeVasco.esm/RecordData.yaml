@@ -1,0 +1,87 @@
+FormKey: 000826:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_CrewQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Tripulación de Vasco: Reclutamiento'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 1: Contrata al menos 1 tripulante en un bar (como Viewport en el Espaciopuerto de Nueva Atlántida) o recluta gratis a un compañero en La Logia. Si quieres probar la asignación doble (puesto + nave), contrata 2.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 2: Abre [Menú] -> Nave -> [Y] Tripulación y asigna al menos 1 tripulante al puesto de Andraphon (y opcionalmente otro a tu nave).'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Reclutamiento y asignación completados. Subrama cerrada (+1.500 créditos y +250 EXP).
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Recluta al menos 1 tripulante en el bar Viewport (Nueva Atlántida) o cualquier bar
+  Targets:
+  - AliasID: 0
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Recluta gratis a compañeros de Constelación en La Logia'
+  Targets:
+  - AliasID: 1
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Recluta un segundo tripulante para probar a asignarlo a tu nave'
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Abre [Menú] -> Nave -> [Y] Tripulación y asigna al menos 1 tripulante al puesto de Andraphon'
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Asigna otro tripulante a tu Nave desde la misma pantalla de Tripulación'
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_ViewportArea
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 01E44A:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_LodgeArea
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null

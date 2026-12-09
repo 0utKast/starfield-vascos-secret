@@ -1,0 +1,151 @@
+FormKey: 000828:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_Rank2Quest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_Rank2Controller
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act3Quest
+      Object: 000825:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000828:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_AndraphonOutpost
+      Object: 000828:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Academia Pionero II: Hábitat y Rango 2'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 1 (Desafío Rango 2): Construye 5 módulos diferentes de la pestaña Estructuras en Andraphon (Esclusa, Pasillo y Módulos habitacionales). Puedes pedir el kit de materiales por radio desde el Transceptor.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 2 (Rango 2): Desbloquea Ingeniería de puestos Rango 2 en Menú -> Habilidades -> Ciencia con 1 punto de habilidad. Completa los encargos rotativos de experiencia si necesitas subir de nivel.'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Academia Pionero II completada: Ingeniería de puestos Rango 2 verificado (+500 EXP y +1.500 créditos). Acto III reanudado.'
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (Desafío Rango 2): Construye 5 módulos distintos de la pestaña Estructuras (Esclusa, Pasillo, Módulos habitacionales)'
+  Targets:
+  - AliasID: 1
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Consejo) Abre el Transceptor para pedir por radio el kit de materiales del hábitat (Al, Pb, Sellador) con la Galileo III'
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (1/5): Pestaña Estructuras -> coloca un Módulo habitacional de 4 paredes en terreno llano'
+  Targets:
+  - AliasID: 1
+- Index: 13
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (2/5): Pestaña Estructuras -> acopla una Esclusa de puesto a una pared del módulo'
+  Targets:
+  - AliasID: 1
+- Index: 14
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (3/5): Pestaña Estructuras -> acopla un Pasillo a otro lateral del módulo'
+  Targets:
+  - AliasID: 1
+- Index: 15
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (4/5): Pestaña Estructuras -> acopla un Módulo habitacional científico al pasillo'
+  Targets:
+  - AliasID: 1
+- Index: 16
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (5/5): Pestaña Estructuras -> coloca una 5.ª estructura distinta (Redondo, Hidropónico, Hexagonal o Torre)'
+  Targets:
+  - AliasID: 1
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Desbloquea ''Ingeniería de puestos'' (Rango 2) en Menú -> Habilidades -> Ciencia (1 punto de habilidad)'
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo EXP 1/3) Fabrica 10 componentes en una Mesa de trabajo industrial o modifica equipo en un taller'
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo EXP 2/3) Escanea 4 cuerpos celestes o muestras de flora/fauna/minerales con [LB]'
+- Index: 23
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo EXP 3/3) Extrae 12 recursos con el cortador o derrota 3 enemigos / naves hostiles'
+- Index: 24
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Truco +10 % EXP) Coloca una Cama dentro de tu hábitat en Andraphon y duerme 1 hora para obtener ''Bien descansado'''
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_AndraphonOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null

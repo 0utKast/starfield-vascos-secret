@@ -1,0 +1,451 @@
+FormKey: 000825:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_Act3Quest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_Act3Controller
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act2Quest
+      Object: 000821:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SupplyQuest
+      Object: 000822:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResearchQuest
+      Object: 000823:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_VascoFollow
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_PlayerShip
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_AndraphonOutpost
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_PartnerOutpost
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_NarionMarker
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_ViewportArea
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Raider1
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Raider2
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 8
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Raider3
+      Object: 000825:ElSecretoDeVasco.esm
+      Alias: 9
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCompanions
+      Object: 2A567C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCrew
+      Object: 2A567D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQOutpostCargoLink
+      Object: 2A6C44:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerSkillsQuest
+      Object: 2C59E4:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVLockedIn
+      Object: 0963E6:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVCarryWeight
+      Object: 0002DC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVHarvesterRateMult
+      Object: 008407:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FinalArchiveNote
+      Object: 000D30:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocNarion
+      Object: 0615B0:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocAndraphon
+      Object: 01B1B1:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocAndraphonSurface
+      Object: 01B1B2:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocAndraphonOrbit
+      Object: 01B1B3:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocZamka
+      Object: 06090E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct3OfferMenu
+      Object: 000D00:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct3TransceiverMenu
+      Object: 000D02:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct3RecipeMenu
+      Object: 000D03:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct3Complete
+      Object: 000D22:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct3SupplyCheck
+      Object: 000D20:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgVascoCalled
+      Object: 000846:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoBloqueoOtro
+      Object: 000852:ElSecretoDeVasco.esm
+Name:
+  TargetLanguage: English
+  Value: 'Vasco''s Secret — Layer 03: Inter-System Network'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 99
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 0
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Complete Layer 02 to decrypt Vasco's final protocol.
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Jump to the Narion system (planet Sumati) and enter orbit around Andraphon.
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Scan Andraphon from orbit with [LB] and land in a green zone with Helium-3 (He-3).
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Locate a Helium-3 vein with the Hand Scanner [LB] and place the Outpost Beacon [X] -> [A].
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 1: Build an Extractor - Helium-3 at the Andraphon outpost.'
+- Index: 55
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 2: Ensure sufficient power (>= 5), place a Storage - Gas container, and link the Extractor - Helium-3 to that Storage - Gas.'
+- Index: 60
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 3: Place a Cargo Link - Inter-System on Andraphon (Miscellaneous tab).'
+- Index: 65
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 4: Link the Storage - Gas containing Helium-3 to the side fuel tank of the Inter-System platform.'
+- Index: 70
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 5: Travel to your Zamka outpost (Alpha Centauri), place another Cargo Link - Inter-System, and connect it to Andraphon via its console.'
+- Index: 80
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 6: Return to Andraphon and build a Crew Station (Miscellaneous tab).'
+- Index: 85
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 7: Assign at least 1 crew member to the Andraphon outpost from the Ship menu -> [Y] Crew.'
+- Index: 90
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 8: Reach Outpost Engineering Rank 2 and research Outpost Defense 1 at the Research Lab.'
+- Index: 95
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 9: Place 2 powered Mk I Turrets and 1 Security Mini Bot on Andraphon.'
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Perimeter alert! Defend Andraphon against the Crimson Fleet raid.
+- Index: 110
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Raid neutralized. Listen to Vasco's final decrypted log.
+- Index: 120
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Inter-System Network complete. You have decrypted Barrett and Walter Stroud's final secret inside Vasco.
+Objectives:
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Travel to the orbit of Andraphon (Planet Sumati, Narion System)
+  Targets:
+  - AliasID: 10
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Scan Andraphon [LB] and land in an area with Helium-3 (He-3)
+  Targets:
+  - AliasID: 10
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find a Helium-3 vein [LB] and place the Outpost Beacon [X] -> [A]
+  Targets:
+  - AliasID: 10
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (1/4): Place an Extractor - Helium-3 on the vein'
+  Targets:
+  - AliasID: 3
+- Index: 55
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (2/4): Add power + Storage - Gas and link the Extractor to Storage - Gas'
+  Targets:
+  - AliasID: 3
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (3/4): Place a Cargo Link - Inter-System (Miscellaneous)'
+  Targets:
+  - AliasID: 3
+- Index: 65
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon (4/4): Link Storage - Gas to the fuel tank'
+  Targets:
+  - AliasID: 3
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Zamka: Place another Cargo Link - Inter-System and connect it to Andraphon via its console'
+  Targets:
+  - AliasID: 4
+- Index: 80
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon: Build a Crew Station (Miscellaneous tab)'
+  Targets:
+  - AliasID: 3
+- Index: 85
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Menu -> Ship -> [Y] Crew: Assign at least 1 crew member to Andraphon'
+  Targets:
+  - AliasID: 3
+- Index: 86
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Optional) Hire a specialist at The Viewport (New Atlantis Spaceport)
+  Targets:
+  - AliasID: 6
+- Index: 90
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Unlock Outpost Engineering Rank 2 and research Outpost Defense 1
+- Index: 95
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Andraphon: Place 2 powered Mk I Turrets and 1 Security Mini Bot'
+  Targets:
+  - AliasID: 3
+- Index: 100
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Defend Andraphon! Eliminate the Crimson Fleet pirates
+  Targets:
+  - AliasID: 7
+  - AliasID: 8
+  - AliasID: 9
+- Index: 110
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Listen to the final log decrypted by Vasco
+  Targets:
+  - AliasID: 0
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_VascoFollow
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  PackageData:
+  - 000818:ElSecretoDeVasco.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_PlayerShip
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_AndraphonOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_PartnerOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 5
+  Name: Alias_NarionMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 6
+  Name: Alias_ViewportArea
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 01E44A:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 7
+  Name: Alias_Raider1
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 8
+  Name: Alias_Raider2
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 9
+  Name: Alias_Raider3
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestLocationAlias
+  ID: 10
+  Name: Alias_AndraphonLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 01B1B1:Starfield.esm

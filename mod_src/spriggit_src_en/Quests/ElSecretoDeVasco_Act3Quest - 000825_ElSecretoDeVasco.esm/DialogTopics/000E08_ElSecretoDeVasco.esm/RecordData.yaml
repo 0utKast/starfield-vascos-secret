@@ -1,0 +1,9 @@
+FormKey: 000E08:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoA3ViajeACEnlace
+FormVersion: 582
+Quest: 000825:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000E58:ElSecretoDeVasco.esm

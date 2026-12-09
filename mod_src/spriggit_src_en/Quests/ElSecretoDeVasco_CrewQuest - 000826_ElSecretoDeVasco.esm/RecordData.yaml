@@ -1,0 +1,87 @@
+FormKey: 000826:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_CrewQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Vasco''s Crew: Recruitment'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 1: Hire at least 1 crew member at a bar (such as The Viewport at New Atlantis Spaceport) or recruit a companion for free at The Lodge. If you want to test dual assignment (outpost + ship), hire 2.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 2: Open [Menu] -> Ship -> [Y] Crew and assign at least 1 crew member to the Andraphon outpost (and optionally another to your ship).'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Recruitment and assignment complete. Sub-branch closed (+1,500 credits and +250 XP).
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Recruit at least 1 crew member at The Viewport (New Atlantis) or any bar
+  Targets:
+  - AliasID: 0
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Optional) Recruit Constellation companions for free at The Lodge
+  Targets:
+  - AliasID: 1
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Optional) Recruit a second crew member to test assigning them to your ship
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open [Menu] -> Ship -> [Y] Crew and assign at least 1 crew member to the Andraphon outpost
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Optional) Assign another crew member to your Ship from the same Crew screen
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_ViewportArea
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 01E44A:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_LodgeArea
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null

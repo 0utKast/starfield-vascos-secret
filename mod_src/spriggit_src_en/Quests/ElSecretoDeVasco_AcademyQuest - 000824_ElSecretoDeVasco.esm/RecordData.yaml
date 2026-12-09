@@ -1,0 +1,289 @@
+FormKey: 000824:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_AcademyQuest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_AcademyController
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act2Quest
+      Object: 000821:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000824:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LodgeBench
+      Object: 000824:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAdaptiveFrame
+      Object: 246B6A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResZeroWire
+      Object: 246B65:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Pioneer Academy: Scientific Qualification'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 98
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Practice 1 (Surveying & Geology on Gagarin). Travel to the planet Gagarin (Alpha Centauri), scan 6 flora (5 species with Adhesive and Fiber), fauna (8 species), or mineral vein samples with [LB], and extract 10 minerals (Lead, Chlorine, or Water) with the Cutter.
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Practice 2 (Astrodynamics & Scanning). Grav jump to the Sol system and scan 3 bodies from orbit (e.g., Luna, Mars, and Titan). Then jump to Narion and scan 2 bodies (e.g., Andraphon and Kreet) with [LB].
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Practice 3 (The Lodge Workshops). Head down to The Lodge basement: craft 2 mods at the Weapon Workbench and 1 spacesuit upgrade or pharmaceutical compound.'
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Practice 4 (Mass Production). Use Zamka's Iron and Kurtz's Aluminum at the Industrial Workbench in The Lodge (or your outpost) to craft 20 Adaptive Frames (20 Fe + 20 Al).
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Practice 5 (Field Assignments). Complete scientific assignments with designated destinations (Cheyenne, Titan, and The Lodge Workshop) until you gather 8 prior points in Science + 1 point for Outpost Engineering.
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Scientific qualification complete: you have unlocked Outpost Engineering (Rank 1). Vasco has resumed Act II to research Outpost Construction 1.'
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 1 - Gagarin) Land on Gagarin (Alpha Centauri) and scan 6 flora, fauna, or mineral vein samples [LB] / [F]
+  Targets:
+  - AliasID: 2
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 1 - Gagarin) Harvest 10 minerals with the Cutter on Gagarin (Lead, Chlorine, or Water)
+  Targets:
+  - AliasID: 2
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 2 - Sol System) Jump to Sol and scan 3 bodies from orbit (e.g., Luna, Mars, and Titan) [LB]
+  Targets:
+  - AliasID: 3
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 2 - Narion System) Jump to Narion and scan 2 bodies from orbit (e.g., Kreet and Andraphon) [LB]
+  Targets:
+  - AliasID: 4
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 3 - Eon at Weapon Workbench) Install Tactical Magazine (1 Pb + 1 Sealant) and Compensator (1 Al + 1 Ni) at The Lodge
+  Targets:
+  - AliasID: 5
+- Index: 31
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 3 - Pharma at The Lodge) Craft 1x Bandages at the Pharmaceutical Lab (1 Fiber + 1 Sealant) or upgrade a spacesuit
+  Targets:
+  - AliasID: 6
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Subtask Workshop Materials) Buy Lead/Aluminum/Nickel/Fiber/Sealant from Amoli at Jemison Mercantile (Spaceport)
+  Targets:
+  - AliasID: 9
+- Index: 36
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Subtask Workshop Materials) Or buy missing materials from Wen at UC Distribution (Commercial District)
+  Targets:
+  - AliasID: 10
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Practice 4 - Industrial Workbench) Craft 20 Adaptive Frames (20 Iron + 20 Aluminum) at The Lodge or your outpost
+  Targets:
+  - AliasID: 1
+- Index: 45
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Subtask Batch Materials) Gather Iron/Aluminum on Zamka/Kurtz or buy them from Amoli (Spaceport)
+  Targets:
+  - AliasID: 9
+- Index: 46
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Subtask Batch Materials) Or buy Iron/Aluminum from Wen at UC Distribution (Commercial District)
+  Targets:
+  - AliasID: 10
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Unlock 'Outpost Engineering' (Rank 1) in Menu -> Skills -> Science (8 prior pts + 1)
+- Index: 51
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Assignment A - Cheyenne System) Jump to Cheyenne and scan 3 bodies from orbit (e.g., Akila, Montara Luna, and Codos) [LB]
+  Targets:
+  - AliasID: 7
+- Index: 52
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Assignment B - Moon Titan) Land on Titan (Sol System, New Homestead) and extract 10 minerals (Titanium, Tungsten, Lead, or Water) or scan 4 veins
+  Targets:
+  - AliasID: 8
+- Index: 53
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Assignment C - The Lodge Workshop) Craft a batch of 15 Adaptive Frames (15 Fe + 15 Al) or 15 upgrades at The Lodge
+  Targets:
+  - AliasID: 1
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_GagarinMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 1A1C3E:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_MarsMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 24E1D7:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_KreetMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 13D2E4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 5
+  Name: Alias_LodgeWeaponBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 6
+  Name: Alias_LodgeArmorBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 11B754:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 7
+  Name: Alias_AkilaMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 2BACFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 8
+  Name: Alias_TitanMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 2957BE:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 9
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 10
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null

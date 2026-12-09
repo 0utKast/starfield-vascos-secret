@@ -1,0 +1,9 @@
+FormKey: 000A7C:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoLinkErrZamkaOut
+FormVersion: 582
+Quest: 000821:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000B3A:ElSecretoDeVasco.esm

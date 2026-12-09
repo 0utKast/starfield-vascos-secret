@@ -1,0 +1,9 @@
+FormKey: 000C3A:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopAcadLodgeP4Mats
+FormVersion: 582
+Quest: 000824:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000C5A:ElSecretoDeVasco.esm

@@ -1,0 +1,431 @@
+{
+  "items": [
+    {
+      "id": "respA_001",
+      "kind": "spriggit",
+      "es": "Capitán, para investigar Construcción uno antes debemos cubrir el requisito Ingeniería de puestos en rango uno. Pauso temporalmente el proyecto en Zamka e inicio la subrama Academia Pionero: cuatro prácticas guiadas con destinos reales en Alfa Centauri, Sol, Narion y los talleres de La Logia. En cuanto desbloquee Ingeniería de puestos en su perfil, volveremos automáticamente a la línea de producción.",
+      "context": "000C51:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Captain, before we can research Outpost Construction 1, we must first meet the Rank 1 Outpost Engineering requirement. I am temporarily pausing the Zamka project and initiating the Pioneer Academy branch: four guided exercises with live destinations in Alpha Centauri, Sol, Narion, and The Lodge workshops. As soon as you unlock Outpost Engineering in your profile, we will automatically return to the production line."
+    },
+    {
+      "id": "respA_002",
+      "kind": "spriggit",
+      "es": "Práctica uno: Sondeo y Geología en Gagarin, dentro del propio sistema Alfa Centauri. He marcado el planeta en su mapa estelar. Tiene atmósfera respirable, cinco especies de flora con adhesivo y fibra, ocho de fauna y vetas de plomo, cloro y agua. Aterrice, escanee seis muestras con el escáner manual y extraiga diez minerales con el cortador.",
+      "context": "000C52:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Exercise one: Surveying and Geology on Gagarin, right here in the Alpha Centauri system. I have marked the planet on your Star Map. It has a breathable atmosphere, five flora species yielding Adhesive and Fiber, eight fauna species, and veins of Lead, Chlorine, and Water. Land on the surface, scan six samples with your Hand Scanner, and extract ten minerals with your Cutter."
+    },
+    {
+      "id": "respA_003",
+      "kind": "spriggit",
+      "es": "Práctica uno superada en Gagarin, Capitán. Transfiero experiencia y créditos a su cuenta. Pasamos a la práctica dos: Astrodinámica y Escaneo orbital. Primero salte al sistema Sol y escanee desde órbita tres cuerpos, por ejemplo la Luna, Marte y Titán. Después salte a Narion y escanee dos más, como Andraphon y Kreet.",
+      "context": "000C53:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Exercise one complete on Gagarin, Captain. Transferring experience and credits to your account. Moving on to exercise two: Astrodynamics and Orbital Scanning. First, jump to the Sol system and scan three celestial bodies from orbit, such as Luna, Mars, and Titan. Then jump to Narion and scan two more, like Andraphon and Kreet."
+    },
+    {
+      "id": "respA_004",
+      "kind": "spriggit",
+      "es": "Cartografía de Sol y Narion completada. Regrese ahora al taller en el sótano de La Logia, donde lo esperaré para guiarle paso a paso: instalaremos un cargador táctico y un compensador en una pistola Eon, y elaboraremos unas vendas en el laboratorio farmacéutico. Si falta algún material, activaré las tiendas de Nueva Atlántida.",
+      "context": "000C54:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Cartography of Sol and Narion complete. Please return to the workshop in the basement of The Lodge, where I will be waiting to guide you step by step. We will install a Tactical Magazine and a Compensator on an Eon pistol, and craft Bandages at the Pharmaceutical Lab. If any materials are missing, I will mark the shops in New Atlantis."
+    },
+    {
+      "id": "respA_005",
+      "kind": "spriggit",
+      "es": "Excelente trabajo en los talleres de Constelación, Capitán. Llegamos a la práctica cuatro: producción industrial en serie. Acuda a la mesa de trabajo industrial marcada en el sótano de La Logia, o a la de su puesto, y fabrique veinte marcos dinámicos usando el hierro de Zamka y el aluminio de Kurtz.",
+      "context": "000C55:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Excellent work in Constellation's workshops, Captain. We have reached exercise four: mass industrial production. Proceed to the marked Industrial Workbench in the basement of The Lodge, or the one at your outpost, and craft twenty Adaptive Frames using the Iron from Zamka and the Aluminum from Kurtz."
+    },
+    {
+      "id": "respA_006",
+      "kind": "spriggit",
+      "es": "Ha completado las cuatro prácticas troncales de la Academia. Si ya dispone de puntos suficientes, abra Habilidades, pestaña Ciencia, y active Ingeniería de puestos en la tercera fila con ocho puntos previos en la rama. Si aún necesita experiencia, he activado encargos con destino marcado empezando por la cartografía orbital de Akila y Cheyenne.",
+      "context": "000C56:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "You have completed all four core Academy exercises. If you already have enough points, open Skills, go to the Science tab, and unlock Outpost Engineering in the third tier once you have eight prior points invested in that tree. If you still need experience, I have activated marked assignments starting with the orbital survey of Akila and Cheyenne."
+    },
+    {
+      "id": "respA_007",
+      "kind": "spriggit",
+      "es": "Encargo científico completado, Capitán. Bonificación de experiencia y créditos transferida. He actualizado el siguiente destino marcado entre el sistema Cheyenne, la luna minera Titán en el sistema Sol y el taller industrial de La Logia.",
+      "context": "000C57:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Scientific assignment complete, Captain. Experience and credit bonus transferred. I have updated your next marked destination among the Cheyenne system, the mining moon Titan in the Sol system, and the industrial workshop at The Lodge."
+    },
+    {
+      "id": "respA_008",
+      "kind": "spriggit",
+      "es": "Bienvenido al taller del sótano de La Logia, Capitán. Vamos a instalar un cargador táctico y un compensador en su pistola Eon y a elaborar unas vendas en el laboratorio farmacéutico. Sin embargo, detecto que faltan algunos materiales entre su inventario y la bodega de la nave. He activado subtareas marcando a Amoli en Jemison Mercantile y a Wen en el Centro de distribución para comprarlos rápidamente.",
+      "context": "000C58:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Welcome to the basement workshop at The Lodge, Captain. We are going to install a Tactical Magazine and a Compensator on your Eon pistol and craft Bandages at the Pharmaceutical Lab. However, I detect that some materials are missing between your inventory and the ship's cargo hold. I have activated subtasks marking Amoli at Jemison Mercantile and Wen at the UC Distribution Center so you can purchase them quickly."
+    },
+    {
+      "id": "respA_009",
+      "kind": "spriggit",
+      "es": "Bienvenido al taller del sótano de La Logia, Capitán. He verificado su inventario y la bodega de la nave: dispone de todos los materiales necesarios. Acérquese primero a la mesa de trabajo de armas para instalar un cargador táctico y un compensador en su pistola Eon, y después elabore unas vendas en el laboratorio farmacéutico con fibra y sellador.",
+      "context": "000C59:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Welcome to the basement workshop at The Lodge, Captain. I have verified your inventory and the ship's cargo hold: you have all the required materials. First, approach the Weapon Workbench to install a Tactical Magazine and a Compensator on your Eon pistol, and then craft Bandages at the Pharmaceutical Lab using Fiber and Sealant."
+    },
+    {
+      "id": "respA_010",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Para completar el lote de veinte marcos dinámicos en la mesa industrial necesita más hierro y aluminio entre su inventario y la bodega de la nave. He marcado como subtarea a Amoli y a Wen en Nueva Atlántida por si desea comprarlos, aunque también puede recogerlos en sus extractores de Zamka y Kurtz.",
+      "context": "000C5A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. To complete the batch of twenty Adaptive Frames at the Industrial Workbench, you need more Iron and Aluminum between your inventory and the ship's cargo hold. I have marked Amoli and Wen in New Atlantis as a subtask in case you wish to buy them, though you can also collect them from your extractors on Zamka and Kurtz."
+    },
+    {
+      "id": "respA_011",
+      "kind": "spriggit",
+      "es": "Capa Dos del Protocolo Pionero desbloqueada: La Línea de Suministro. El objetivo es fabricar marcos dinámicos de forma totalmente automática en el sistema Alpha Centauri.",
+      "context": "000B11:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Layer Two of the Pioneer Protocol unlocked: The Supply Line. The objective is to manufacture Adaptive Frames fully automatically within the Alpha Centauri system."
+    },
+    {
+      "id": "respA_012",
+      "kind": "spriggit",
+      "es": "Ninguna luna cercana reúne hierro y aluminio juntos. Extraeremos aluminio en Kurtz, lo enviaremos por enlace de carga hasta Zamka donde hay hierro, y allí un fabricador producirá los marcos sin intervención manual.",
+      "context": "000B12:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "No nearby moon contains both Iron and Aluminum together. We will extract Aluminum on Kurtz, ship it via Cargo Link to Zamka where Iron is available, and have a fabricator there produce the frames without manual intervention."
+    },
+    {
+      "id": "respA_013",
+      "kind": "spriggit",
+      "es": "Primer paso: aprender a desplazarse entre planetas y lunas. Suba a la nave, abra el mapa estelar, haga zoom sobre Jemison para ver su luna Kurtz, fíjela como destino y pulse X para viajar a su órbita.",
+      "context": "000B13:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "First step: learning to navigate between planets and moons. Board your ship, open the Star Map, zoom in on Jemison to view its moon Kurtz, set it as your destination, and press X to travel to its orbit."
+    },
+    {
+      "id": "respA_014",
+      "kind": "spriggit",
+      "es": "Órbita de Kurtz alcanzada. Abra el mapa estelar, pulse L B para escanear los depósitos minerales, seleccione con A una franja de aluminio y pulse X para aterrizar.",
+      "context": "000B14:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Kurtz orbit reached. Open the Star Map, press LB to scan the mineral deposits, select an Aluminum vein with A, and press X to land."
+    },
+    {
+      "id": "respA_015",
+      "kind": "spriggit",
+      "es": "Aterrizaje en Kurtz confirmado. Notará que aquí la gravedad es muy baja. Salga de la nave, active el escáner con L B, busque una veta de aluminio y plante la baliza del puesto con X y A.",
+      "context": "000B15:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Landing on Kurtz confirmed. You will notice the gravity here is very low. Exit your ship, activate your Hand Scanner with LB, locate an Aluminum vein, and place the Outpost Beacon with X and A."
+    },
+    {
+      "id": "respA_016",
+      "kind": "spriggit",
+      "es": "Baliza de Kurtz operativa. Ahora repita el circuito básico de extracción: coloque un extractor de aluminio, un panel solar y un almacén sólido, y cree el enlace de salida del extractor al almacén con B, R T y A.",
+      "context": "000B16:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Kurtz beacon operational. Now repeat the basic extraction circuit: place an Aluminum Extractor, a Solar Array, and a Storage - Solid container, then create an Output Link from the extractor to the storage container using B, RT, and A."
+    },
+    {
+      "id": "respA_017",
+      "kind": "spriggit",
+      "es": "Aluminio almacenado. Ahora aprenderá la pieza clave de la logística galáctica: el Enlace de cargamento. En la pestaña Varios elija el segundo elemento, llamado simplemente Enlace de cargamento, que mueve recursos gratis dentro del mismo sistema. No lo confunda con Enlace de cargamento intersistema al final de la lista, que requiere helio tres.",
+      "context": "000B17:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Aluminum stored. Now you will learn the cornerstone of galactic logistics: the Cargo Link. Under the Misc tab, select the second item, simply called Cargo Link, which moves resources free of charge within the same system. Do not confuse it with Cargo Link - Inter-System at the end of the list, which requires Helium-3."
+    },
+    {
+      "id": "respA_018",
+      "kind": "spriggit",
+      "es": "El Enlace de cargamento cuesta veinte de hierro, doce de aluminio, dos de berilio y dos de cable de ingravidez. Fíjese bien en sus dos contenedores: la caja roja es el enlace saliente, para enviar recursos fuera de esta luna, y la caja verde es el enlace entrante, donde llegan envíos de otros puestos. En Starfield el botón siempre se llama Crear enlace de salida y siempre empieza donde está el material hacia donde viaja. Aquí en Kurtz, pulse B para modificar, apunte a su almacén sólido de aluminio con R T y conéctelo a la caja roja saliente con A. Yo verificaré que el enlace quede bien.",
+      "context": "000B18:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "The Cargo Link costs twenty Iron, twelve Aluminum, two Beryllium, and two Zero Wire. Pay close attention to its two containers: the red box is the Outgoing container, for shipping resources off this moon, and the green box is the Incoming container, where deliveries from other outposts arrive. In Starfield, the prompt is always called Create Output Link, and it always starts where the material is and points to where it travels. Here on Kurtz, press B to modify, aim at your Aluminum Storage - Solid container with RT, and connect it to the red Outgoing container with A. I will verify that the link is properly established."
+    },
+    {
+      "id": "respA_019",
+      "kind": "spriggit",
+      "es": "Nodo exportador de Kurtz listo. Ahora abra el mapa estelar, aléjese al sistema Alpha Centauri, seleccione el planeta Olivas y viaje hasta su luna Zamka, donde abunda el hierro.",
+      "context": "000B19:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Kurtz export node ready. Now open the Star Map, zoom out to the Alpha Centauri system, select the planet Olivas, and travel to its moon Zamka, where Iron is abundant."
+    },
+    {
+      "id": "respA_020",
+      "kind": "spriggit",
+      "es": "Órbita de Zamka alcanzada. Pulse L B en el mapa estelar para escanear sus recursos, elija con A una zona con hierro y pulse X para aterrizar.",
+      "context": "000B1A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Zamka orbit reached. Press LB on the Star Map to scan its resources, select an Iron-rich zone with A, and press X to land."
+    },
+    {
+      "id": "respA_021",
+      "kind": "spriggit",
+      "es": "Aterrizaje en Zamka confirmado. Salga de la nave, busque una veta de hierro con el escáner L B y funde nuestro segundo puesto con X y A.",
+      "context": "000B1B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Landing on Zamka confirmed. Exit your ship, locate an Iron vein with your Hand Scanner using LB, and establish our second outpost with X and A."
+    },
+    {
+      "id": "respA_022",
+      "kind": "spriggit",
+      "es": "Puesto de Zamka fundado. Monte el extractor de hierro, energía suficiente y un almacén sólido enlazado, y construya aquí el segundo Enlace de cargamento desde la pestaña Varios.",
+      "context": "000B1C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Zamka outpost established. Set up an Iron Extractor, sufficient power, and a linked Storage - Solid container, then build the second Cargo Link here from the Misc tab."
+    },
+    {
+      "id": "respA_023",
+      "kind": "spriggit",
+      "es": "Segundo enlace de carga listo. Acérquese ahora a su consola de control, pulse A, seleccione el puesto de Kurtz y active la ruta. Una lanzadera empezará a traer aluminio de Kurtz a la caja entrante de Zamka.",
+      "context": "000B1D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Second Cargo Link ready. Now approach its control console, press A, select the Kurtz outpost, and activate the route. A cargo ship will begin delivering Aluminum from Kurtz to Zamka's Incoming container."
+    },
+    {
+      "id": "respA_024",
+      "kind": "spriggit",
+      "es": "Ya tenemos la ruta con Kurtz y la investigación Construcción uno listas, así que vamos a montar la fábrica automática paso a paso. Empezaremos por el Fabricante simple: he comprobado que tiene todos los materiales. Entre en modo construcción con X, vaya a la pestaña Constructores, elija Constructor básico y coloque un Fabricante simple de Marco dinámico cerca de sus almacenes, asegurándose de tener energía.",
+      "context": "000B1E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "We now have both the Kurtz route and Outpost Construction 1 research complete, so let us assemble the automated factory step by step. We will start with the Simple Fabricator. I have confirmed you have all the materials. Enter build mode with X, go to the Builders tab, select the basic builder, and place a Simple Fabricator set to Adaptive Frame near your storage containers, making sure you have power."
+    },
+    {
+      "id": "respA_025",
+      "kind": "spriggit",
+      "es": "Fabricante simple colocado. Segundo paso: las piezas fabricadas como los marcos dinámicos no caben en un almacén de sólidos, necesitan un almacén de mercancías. He verificado que dispone de los materiales. Dentro del menú de construcción, cambie a la pestaña Capacidad y coloque un Almacén pequeño justo al lado del fabricante.",
+      "context": "000B1F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Simple Fabricator placed. Step two: manufactured components like Adaptive Frames do not fit in a Storage - Solid container; they require a Storage - Warehouse. I have verified you have the required materials. Inside the build menu, switch to the Storage tab and place a small Storage - Warehouse right next to the fabricator."
+    },
+    {
+      "id": "respA_026",
+      "kind": "spriggit",
+      "es": "Cadena conectada. En cuanto la lanzadera descargue aluminio de Kurtz, el fabricante simple ensamblará marcos dinámicos automáticamente hacia su almacén pequeño. Espere unos instantes o revise el almacén para certificar el primer lote.",
+      "context": "000B20:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Chain connected. As soon as the cargo ship unloads Aluminum from Kurtz, the Simple Fabricator will automatically assemble Adaptive Frames into your Storage - Warehouse. Wait a few moments or check the warehouse to confirm the first batch."
+    },
+    {
+      "id": "respA_027",
+      "kind": "spriggit",
+      "es": "Producción automatizada verificada, Capitán. La Capa Dos del Protocolo Pionero ha quedado descifrada. Transfiero nueve mil créditos, mil puntos de experiencia y el registro Protocolo de Vasco Dos a su perfil operativo.",
+      "context": "000B21:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Automated production verified, Captain. Layer Two of the Pioneer Protocol has been decrypted. Transferring nine thousand credits, one thousand experience points, and the Vasco Protocol Two log to your operational profile."
+    },
+    {
+      "id": "respA_028",
+      "kind": "spriggit",
+      "es": "Ya domina la logística dentro de un sistema estelar. La Capa Tres abrirá el comercio interestelar con combustible helio tres, estación de tripulación y defensa frente a piratas. Quedo relevado del enlace exclusivo y disponible cuando quiera continuar.",
+      "context": "000B22:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "You have now mastered intra-system logistics. Layer Three will open interstellar trade using Helium-3 fuel, a Crew Station, and defenses against pirates. I am standing down from dedicated link duty and remain available whenever you wish to continue."
+    },
+    {
+      "id": "respA_029",
+      "kind": "spriggit",
+      "es": "Para hierro y aluminio sin extractor activo, acuda a Jemison Mercantile junto al espaciopuerto o al Centro de distribución de las CU en el distrito comercial de Nueva Atlántida. También puede excavar vetas en la luna Kurtz o en Zamka usando el cortador.",
+      "context": "000B23:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "To obtain Iron and Aluminum without an active extractor, visit Jemison Mercantile near the spaceport or the UC Distribution Center in the Commercial District of New Atlantis. You can also mine veins directly on Kurtz or Zamka using your Cutter."
+    },
+    {
+      "id": "respA_030",
+      "kind": "spriggit",
+      "es": "Los marcos dinámicos y el cable de ingravidez se fabrican sin coste en la mesa de trabajo industrial de La Logia o de su puesto. Si prefiere comprarlos, los venden Amoli en Jemison Mercantile, Wen en el Centro de distribución de las CU y Denis en Cydonia.",
+      "context": "000B24:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Adaptive Frames and Zero Wire can be crafted at no extra fee at the Industrial Workbench in The Lodge or at your outpost. If you prefer to buy them, they are sold by Amoli at Jemison Mercantile, Wen at the UC Distribution Center, and Denis in Cydonia."
+    },
+    {
+      "id": "respA_031",
+      "kind": "spriggit",
+      "es": "Para cobre, plata, níquel, cobalto o tungsteno, consulte primero el inventario de Jemison Mercantile, el Centro de distribución de las CU y Midtown Minerals en Akila. En las lunas de Alpha Centauri abundan depósitos listos para extraer.",
+      "context": "000B25:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "For Copper, Silver, Nickel, Cobalt, or Tungsten, check the inventory at Jemison Mercantile, the UC Distribution Center, and Midtown Minerals in Akila City first. The moons of Alpha Centauri also hold abundant deposits ready for extraction."
+    },
+    {
+      "id": "respA_032",
+      "kind": "spriggit",
+      "es": "El titanio, el sellador y los polímeros suelen aparecer en el Centro de distribución de las CU, en el Emporio Comercial de Neon o en Midtown Minerals. También puede obtener sellador y fibra analizando flora y fauna locales con el escáner.",
+      "context": "000B26:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Titanium, Sealant, and Polymer are commonly stocked at the UC Distribution Center, The Emporium in Neon, or Midtown Minerals. You can also gather Sealant and Fiber by scanning local flora and fauna with your Hand Scanner."
+    },
+    {
+      "id": "respA_033",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. He revisado su inventario, la bodega de la nave y los almacenes del puesto, y faltan materiales para esta construcción. Pauso temporalmente el objetivo actual y activo la misión de aprovisionamiento con opciones para comprar, fabricar en mesa industrial o extraer.",
+      "context": "000B27:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. I have checked your inventory, the ship's cargo hold, and the outpost storage containers, and materials are missing for this build. I am temporarily pausing the current objective and activating the supply mission with options to purchase, craft at an Industrial Workbench, or extract."
+    },
+    {
+      "id": "respA_034",
+      "kind": "spriggit",
+      "es": "Materiales completos, Capitán. Ya dispone de todos los recursos necesarios. Cierro la guía de aprovisionamiento y reactivo el objetivo de construcción en su puesto.",
+      "context": "000B28:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Materials complete, Captain. You now have all the required resources. Closing the supply guide and reactivating the construction objective at your outpost."
+    },
+    {
+      "id": "respA_035",
+      "kind": "spriggit",
+      "es": "Inventario verificado, Capitán. Dispone de todos los materiales necesarios entre su equipo, la nave y el puesto para construir la estructura.",
+      "context": "000B29:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Inventory verified, Captain. You have all the required materials across your gear, your ship, and your outpost to build the structure."
+    },
+    {
+      "id": "respA_036",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Para que aparezcan el Fabricante simple y el Almacén pequeño en el menú de construcción, primero debemos investigar Construcción uno en un laboratorio de investigación. Pauso el objetivo del puesto y activo la misión de investigación apuntando al taller de La Logia, aunque también puede usar el laboratorio de su nave.",
+      "context": "000B2A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. Before the Simple Fabricator and small Storage - Warehouse can appear in the build menu, we must first research Outpost Construction 1 at a Research Lab. I am pausing the outpost objective and activating the research mission pointing to The Lodge workshop, though you may also use the Research Lab aboard your ship."
+    },
+    {
+      "id": "respA_037",
+      "kind": "spriggit",
+      "es": "Este es el laboratorio de investigación de Constelación. Al igual que las mesas de trabajo, toma automáticamente recursos de su inventario y de la bodega de la nave. Abra Desarrollo de puestos, seleccione Construcción uno y aporte dos cables de ingravidez, tres marcos dinámicos, tres de hierro y tres de sellador.",
+      "context": "000B2B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "This is Constellation's Research Lab. Just like workbenches, it automatically draws resources from your inventory and the ship's cargo hold. Open Outpost Development, select Outpost Construction 1, and contribute two Zero Wire, three Adaptive Frames, three Iron, and three Sealant."
+    },
+    {
+      "id": "respA_038",
+      "kind": "spriggit",
+      "es": "Investigación Construcción uno completada, Capitán. Ya tiene desbloqueados el Fabricante simple en la pestaña Constructores y el Almacén pequeño en la pestaña Capacidad. Verifico ahora si dispone de los materiales para construirlos en Zamka.",
+      "context": "000B2C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Construction 1 research complete, Captain. You have now unlocked the Simple Fabricator under the Builders tab and the small Storage - Warehouse under the Storage tab. I am now checking whether you have the materials to build them on Zamka."
+    },
+    {
+      "id": "respA_039",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Antes de investigar Construcción uno en el laboratorio, el sistema exige la habilidad Ingeniería de puestos en rango uno, que aún no figura en su perfil. Pauso el objetivo del puesto para explicarle cómo funcionan las habilidades: cada vez que sube de nivel obtiene un punto de habilidad para invertir en cinco ramas, desde Principiante hasta Maestro. Para desbloquear cada fila inferior debe acumular puntos previos en esa misma rama, y para subir una habilidad a rangos superiores primero hay que completar su desafío.",
+      "context": "000B2D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. Before researching Outpost Construction 1 at the lab, the system requires Rank 1 of the Outpost Engineering skill, which is not yet present in your profile. I am pausing the outpost objective to explain how skills work: each time you level up, you earn a skill point to invest across five trees, from Novice up to Master. To unlock each lower tier, you must invest prior points in that same tree, and to advance a skill to higher ranks, you must first complete its challenge."
+    },
+    {
+      "id": "respA_040",
+      "kind": "spriggit",
+      "es": "Ingeniería de puestos se encuentra en la pestaña Ciencia, en la tercera fila, nivel Experto. Necesita tener ocho puntos previos invertidos en Ciencia y un punto adicional para activarla. Le recomiendo invertir en habilidades muy útiles para nuestros puestos como Geología, Sondeo, Métodos de investigación, Astrodinámica o Escaneo. Si necesita subir niveles rápido, puede fabricar lotes de marcos dinámicos en la mesa industrial con el hierro y aluminio de nuestras lunas, o escanear planetas completos. En cuanto desbloquee Ingeniería de puestos reanudaremos la investigación.",
+      "context": "000B2E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Engineering is located in the Science tab, on the third row, Expert tier. You need eight prior points invested in Science plus one additional point to unlock it. I recommend investing in skills that are highly useful for our outposts, such as Geology, Surveying, Research Methods, Astrodynamics, or Scanning. If you need to level up quickly, you can craft batches of Adaptive Frames at the Industrial Workbench using Iron and Aluminum from our moons, or fully survey planets. As soon as you unlock Outpost Engineering, we will resume the research."
+    },
+    {
+      "id": "respA_041",
+      "kind": "spriggit",
+      "es": "Habilidad Ingeniería de puestos verificada en su perfil, Capitán. Excelente progreso. Ahora ya puede acceder a Desarrollo de puestos en el laboratorio de investigación. Actualizo el marcador hacia La Logia para completar Construcción uno.",
+      "context": "000B2F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Engineering skill verified in your profile, Captain. Excellent progress. You can now access Outpost Development at the Research Lab. Updating your waypoint to The Lodge to complete Outpost Construction 1."
+    },
+    {
+      "id": "respA_042",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Antes de ir al laboratorio de investigación, he comprobado su equipo y la bodega de la nave y faltan materiales para Construcción uno: necesita dos cables de ingravidez, tres marcos dinámicos, tres de hierro y tres de sellador. A estas alturas ya sabe cómo conseguirlos, fabricarlos o comprarlos. Pauso el paso del laboratorio y activo la submisión de aprovisionamiento hasta que los reúna; si tiene cualquier duda, consulte el transceptor de Constelación.",
+      "context": "000B30:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. Before heading to the Research Lab, I checked your gear and the ship's cargo hold, and materials are missing for Outpost Construction 1: you need two Zero Wire, three Adaptive Frames, three Iron, and three Sealant. By now you know how to gather, craft, or buy them. I am pausing the lab step and activating the supply submission until you collect them; if you have any questions, consult the Constellation Transceiver."
+    },
+    {
+      "id": "respA_043",
+      "kind": "spriggit",
+      "es": "Vamos allá, Vasco. Enséñame a viajar a esas lunas y montar nuestra primera línea de suministro automática.",
+      "context": "000B51:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "Let's do it, Vasco. Show me how to travel to those moons and set up our first automated supply line."
+    },
+    {
+      "id": "respA_044",
+      "kind": "spriggit",
+      "es": "Ver llegar la nave de carga y salir los marcos dinámicos solos es otra historia. ¿Qué desbloquea ahora la Capa Dos, Vasco?",
+      "context": "000B52:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "Watching the cargo ship arrive and the Adaptive Frames roll out on their own is something else. What does Layer Two unlock now, Vasco?"
+    },
+    {
+      "id": "respA_045",
+      "kind": "spriggit",
+      "es": "Excelente, Capitán. Ya dispone de todos los materiales necesarios para Construcción uno entre su equipo y la bodega de la nave. Cierro la submisión de aprovisionamiento y reactivo el marcador del laboratorio de investigación en La Logia para completar el proyecto.",
+      "context": "000B31:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Excellent, Captain. You now have all the required materials for Outpost Construction 1 between your gear and the ship's cargo hold. Closing the supply submission and reactivating the Research Lab waypoint at The Lodge to complete the project."
+    },
+    {
+      "id": "respA_046",
+      "kind": "spriggit",
+      "es": "Almacén pequeño listo. Último paso: vamos a conectar tres enlaces en la dirección exacta usando B, R T en el origen y A en el destino. Atención a la caja del enlace de cargamento: en Zamka no toque la caja roja saliente ni lance el enlace desde el fabricante hacia la plataforma, o enviará sus marcos de vuelta a Kurtz. Haga estos tres enlaces: primero, almacén sólido de hierro con R T hacia el fabricante simple; segundo, empiece en la caja verde de enlace entrante, donde llega el aluminio de Kurtz, pulse R T para crear enlace de salida y apunte al fabricante simple; y tercero, fabricante simple hacia el almacén pequeño. Yo comprobaré cada conexión en tiempo real.",
+      "context": "000B32:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Small Storage - Warehouse ready. Final step: we will connect three links in the exact direction using B, RT on the source, and A on the destination. Pay close attention to the Cargo Link boxes: on Zamka, do not touch the red Outgoing container or route a link from the fabricator back to the pad, or you will ship your frames back to Kurtz. Create these three links: first, Iron Storage - Solid with RT to the Simple Fabricator; second, start at the green Incoming container, where Kurtz's Aluminum arrives, press RT to Create Output Link, and aim at the Simple Fabricator; and third, Simple Fabricator to the small Storage - Warehouse. I will verify each connection in real time."
+    },
+    {
+      "id": "respA_047",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. He detectado un déficit eléctrico en el puesto: al menos una máquina, como el extractor o el fabricante simple, se ha quedado sin energía. A diferencia de otros sistemas, aquí no suena ninguna alarma; simplemente la máquina deja de producir en silencio. Entre en modo construcción con X, revise en la esquina inferior izquierda la energía total frente a la energía necesaria y coloque más matrices solares, turbinas eólicas o un generador hasta igualar o superar la demanda.",
+      "context": "000B33:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. I have detected a power deficit at the outpost: at least one machine, such as the extractor or the Simple Fabricator, has lost power. Unlike other systems, no alarm sounds here; the machine simply stops producing in silence. Enter build mode with X, check Total Power versus Needed Power in the bottom-left corner, and place additional Solar Arrays, Wind Turbines, or a generator until supply meets or exceeds demand."
+    },
+    {
+      "id": "respA_048",
+      "kind": "spriggit",
+      "es": "Suministro eléctrico estabilizado, Capitán. Todas las máquinas del puesto tienen ya energía suficiente y han reanudado la producción.",
+      "context": "000B34:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Power supply stabilized, Captain. All machines at the outpost now have sufficient power and have resumed production."
+    },
+    {
+      "id": "respA_049",
+      "kind": "spriggit",
+      "es": "Un momento, Capitán. Mis sensores confirman que ya tiene todos los ingredientes necesarios para fabricar aquí mismo las piezas que faltan. No necesita viajar a Nueva Atlántida ni a La Logia: coloque una mesa de trabajo industrial desde la pestaña Artesanía en este mismo puesto si aún no tiene una, y fabrique las piezas sobre la marcha.",
+      "context": "000B35:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "One moment, Captain. My sensors confirm that you already have all the raw ingredients needed to craft the missing parts right here. There is no need to travel to New Atlantis or The Lodge: place an Industrial Workbench from the Crafting tab at this very outpost if you do not already have one, and craft the components on the spot."
+    },
+    {
+      "id": "respA_050",
+      "kind": "spriggit",
+      "es": "Capitán, mi análisis de la línea de producción de Zamka ha detectado una anomalía que impide fabricar marcos dinámicos. Revise el informe de diagnóstico en pantalla para ver la causa exacta y la solución recomendada.",
+      "context": "000B36:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Captain, my analysis of the Zamka production line has detected an anomaly preventing Adaptive Frame manufacturing. Check the diagnostic report on screen to see the exact cause and the recommended solution."
+    },
+    {
+      "id": "respA_051",
+      "kind": "spriggit",
+      "es": "Asistencia completada, Capitán. He revisado las máquinas dañadas, corregido los enlaces de salida de Zamka y desbloqueado los contenedores. Compruebe ahora el terminal del fabricante simple para confirmar la receta de marco dinámico y observe si comienza la producción.",
+      "context": "000B37:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Assistance complete, Captain. I have inspected the damaged machines, corrected Zamka's Output Links, and cleared the containers. Now check the Simple Fabricator terminal to confirm the Adaptive Frame recipe and verify whether production begins."
+    },
+    {
+      "id": "respA_052",
+      "kind": "spriggit",
+      "es": "Alto, Capitán. Ha conectado su almacén hacia la caja verde entrante de Kurtz. Para enviar aluminio hacia Zamka debe usar la caja roja saliente. Borre esa línea en modo modificar y conecte el almacén sólido con R T hacia la caja roja saliente.",
+      "context": "000B38:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Hold on, Captain. You connected your storage container to Kurtz's green Incoming container. To ship Aluminum to Zamka, you must use the red Outgoing container. Delete that line in modify mode and connect the Storage - Solid container with RT to the red Outgoing container."
+    },
+    {
+      "id": "respA_053",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Ese enlace ha quedado en dirección invertida. Recuerde que Crear enlace de salida siempre empieza en el contenedor donde está el material y apunta hacia donde debe viajar. Borre esa línea y vuelva a lanzarla desde el origen hacia el destino.",
+      "context": "000B39:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Attention, Captain. That link is routed in reverse. Remember that Create Output Link always starts at the container holding the material and points toward where it needs to travel. Delete that line and run it again from source to destination."
+    },
+    {
+      "id": "respA_054",
+      "kind": "spriggit",
+      "es": "Cuidado, Capitán. Ha usado la caja roja saliente del enlace de cargamento de Zamka. En esta luna la caja roja no se conecta, o la nave se llevará sus marcos dinámicos de vuelta a Kurtz. Borre esa línea y empiece en la caja verde de enlace entrante con R T hacia el fabricante simple.",
+      "context": "000B3A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Careful, Captain. You used the red Outgoing container on Zamka's Cargo Link. On this moon, the red box must not be connected, or the ship will carry your Adaptive Frames back to Kurtz. Delete that line and start from the green Incoming container with RT to the Simple Fabricator."
+    },
+    {
+      "id": "respA_055",
+      "kind": "spriggit",
+      "es": "Capa tres del protocolo desbloqueada, Capitán. El archivo de Barrett indica que nuestra red en Alfa Centauri está lista para dar el salto interestelar. Nuestro objetivo es Andraphon, luna de Sumati en el sistema Narion. Allí extraeremos helio tres para alimentar un enlace intersistema, asignaremos tripulación real y montaremos defensas activas contra la Flota Carmesí. ¿Desea iniciar la Capa tres ahora?",
+      "context": "000E50:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Layer Three of the protocol unlocked, Captain. Barrett's archive indicates that our Alpha Centauri network is ready to make the interstellar leap. Our target is Andraphon, moon of Sumati in the Narion system. There we will extract Helium-3 to fuel an inter-system link, assign actual crew, and set up active defenses against the Crimson Fleet. Do you wish to begin Layer Three now?"
+    },
+    {
+      "id": "respA_056",
+      "kind": "spriggit",
+      "es": "Es hora de conectar nuestra red entre sistemas, Vasco. Pon rumbo al sistema Narion y empecemos.",
+      "context": "000E51:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "It's time to connect our network across systems, Vasco. Set a course for the Narion system and let's get started."
+    },
+    {
+      "id": "respA_057",
+      "kind": "spriggit",
+      "es": "Hemos entrado en órbita de Andraphon, Capitán. Presione LB para escanear la luna desde el mapa planetario, localice un depósito de helio tres en color verde y aterrice dentro de esa zona.",
+      "context": "000E52:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "We have entered Andraphon orbit, Captain. Press LB to scan the moon from the planet map, locate a green Helium-3 deposit, and land within that zone."
+    },
+    {
+      "id": "respA_058",
+      "kind": "spriggit",
+      "es": "Aterrizaje confirmado en Andraphon. Salga de la nave, active el escáner manual con LB, busque una veta subterránea de helio tres y pulse X para plantar la baliza del puesto.",
+      "context": "000E53:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Landing confirmed on Andraphon. Exit your ship, activate your Hand Scanner with LB, locate an underground Helium-3 vein, and press X to place the Outpost Beacon."
+    },
+    {
+      "id": "respA_059",
+      "kind": "spriggit",
+      "es": "Baliza establecida en Andraphon. Paso uno: entre en modo construcción con X, vaya a la pestaña Extractores y coloque un extractor de helio tres sobre la veta.",
+      "context": "000E54:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Beacon established on Andraphon. Step one: enter build mode with X, go to the Extractors tab, and place a Helium-3 Extractor over the vein."
+    },
+    {
+      "id": "respA_060",
+      "kind": "spriggit",
+      "es": "Extractor de helio tres instalado. Paso dos: asegure al menos cinco unidades de energía, abra la pestaña Capacidad, coloque un Almacenamiento de gas y cree un enlace de salida desde el extractor hacia ese almacén.",
+      "context": "000E55:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Helium-3 Extractor installed. Step two: ensure at least five units of power, open the Storage tab, place a Storage - Gas container, and create an Output Link from the extractor to that storage container."
+    },
+    {
+      "id": "respA_061",
+      "kind": "spriggit",
+      "es": "Gas almacenándose correctamente. Paso tres: entre en construcción, abra la pestaña Varios y coloque un enlace de cargamento intersistema. Recuerde que es la plataforma con depósito lateral de helio tres.",
+      "context": "000E56:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Gas storing properly. Step three: enter build mode, open the Misc tab, and place a Cargo Link - Inter-System. Remember, it is the pad with the side Helium-3 tank."
+    }
+  ]
+}

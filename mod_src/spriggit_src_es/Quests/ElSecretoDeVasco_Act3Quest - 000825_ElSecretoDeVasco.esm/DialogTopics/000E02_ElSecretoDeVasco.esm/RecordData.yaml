@@ -1,0 +1,9 @@
+FormKey: 000E02:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoA3NarionOrbita
+FormVersion: 582
+Quest: 000825:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000E52:ElSecretoDeVasco.esm

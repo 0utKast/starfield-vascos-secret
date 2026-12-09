@@ -1,0 +1,83 @@
+{
+  "audition_text": "Capitán. Tras concluir la entrega en La Logia se ha desbloqueado una directiva encriptada en mi núcleo de memoria. Para descifrar el primer nivel de producción y comercio galáctico debemos levantar un puesto operativo en Jemison.",
+  "candidates": [
+    {
+      "id": "01_sobrio_formal",
+      "name": "SF_Vasco_SobrioFormal_ES",
+      "desktop_wav": "C:\\Users\\educa\\Desktop\\Voces_ElSecretoDeVasco\\01_Vasco_Sobrio_Formal.wav",
+      "voice_description": "Adult Castilian Spanish male voice from Spain, sober, formal and calm scientific expedition robot baritone, unhurried even cadence, polite and methodical delivery, crystal-clear studio diction, warm restrained poise, zero theatrical exaggeration.",
+      "audition_text": "Capitán. Tras concluir la entrega en La Logia se ha desbloqueado una directiva encriptada en mi núcleo de memoria. Para descifrar el primer nivel de producción y comercio galáctico debemos levantar un puesto operativo en Jemison.",
+      "selected_generated_voice_id": "OPzClmRqXI61uJsVO3Gg",
+      "selected_duration_secs": 12.437,
+      "all_previews": [
+        {
+          "generated_voice_id": "OPzClmRqXI61uJsVO3Gg",
+          "duration_secs": 12.437,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "S4dpMfR3by4Bdf2H95eO",
+          "duration_secs": 11.4705,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "holmZO5ubXhPVfXOaUNu",
+          "duration_secs": 11.4705,
+          "media_type": "audio/mpeg"
+        }
+      ]
+    },
+    {
+      "id": "02_analitico_seco",
+      "name": "SF_Vasco_AnaliticoSeco_ES",
+      "desktop_wav": "C:\\Users\\educa\\Desktop\\Voces_ElSecretoDeVasco\\02_Vasco_Analitico_Seco.wav",
+      "voice_description": "Adult Castilian Spanish male voice from Spain, medium-deep register, analytical, logical and slightly dry engineering AI assistant, measured pauses between clauses, sharp articulation, subtle deadpan wit, clean neutral studio recording.",
+      "audition_text": "Capitán. Tras concluir la entrega en La Logia se ha desbloqueado una directiva encriptada en mi núcleo de memoria. Para descifrar el primer nivel de producción y comercio galáctico debemos levantar un puesto operativo en Jemison.",
+      "selected_generated_voice_id": "prnkruyBuKVEUfhCPf7y",
+      "selected_duration_secs": 10.4516875,
+      "all_previews": [
+        {
+          "generated_voice_id": "prnkruyBuKVEUfhCPf7y",
+          "duration_secs": 10.4516875,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "LQH08If4Bwi2fGZrvDVq",
+          "duration_secs": 11.31375,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "yJS0t2x3RQgArMLEm0kB",
+          "duration_secs": 9.877,
+          "media_type": "audio/mpeg"
+        }
+      ]
+    },
+    {
+      "id": "03_sintetico_limpio",
+      "name": "SF_Vasco_SinteticoLimpio_ES",
+      "desktop_wav": "C:\\Users\\educa\\Desktop\\Voces_ElSecretoDeVasco\\03_Vasco_Sintetico_Limpio.wav",
+      "voice_description": "Adult Castilian Spanish male voice from Spain with a subtle clean synthetic timbre of an onboard ship robotics unit, calm respectful and calculated tone, steady pitch, ultra-clear pronunciation of technical terms, smooth studio audio without harshness.",
+      "audition_text": "Capitán. Tras concluir la entrega en La Logia se ha desbloqueado una directiva encriptada en mi núcleo de memoria. Para descifrar el primer nivel de producción y comercio galáctico debemos levantar un puesto operativo en Jemison.",
+      "selected_generated_voice_id": "A4w7pFVRzXDQm4vfaQxN",
+      "selected_duration_secs": 10.6868125,
+      "all_previews": [
+        {
+          "generated_voice_id": "A4w7pFVRzXDQm4vfaQxN",
+          "duration_secs": 10.6868125,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "Xp9bpRgc2ndhxWCXaivV",
+          "duration_secs": 11.392125,
+          "media_type": "audio/mpeg"
+        },
+        {
+          "generated_voice_id": "wLFfaIc3Xwmd2SoUUXsU",
+          "duration_secs": 10.8435625,
+          "media_type": "audio/mpeg"
+        }
+      ]
+    }
+  ]
+}

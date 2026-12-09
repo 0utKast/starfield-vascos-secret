@@ -1,0 +1,15 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Starfield
+  Version: 0.41.0
+ModKey: ElSecretoDeVasco.esm
+GameRelease: Starfield
+ModHeader:
+  Flags:
+  - Master
+  - Light
+  FormVersion: 582
+  Author: 0utKast
+  Description: Vasco's Secret (Act I, Act II & Act III) - Guided campaign covering outpost production, cargo links, crew management, defenses, and an interstellar network with Vasco, original EN voices, and imperative progression.
+  MasterReferences:
+  - Master: Starfield.esm
+  Branch: Main

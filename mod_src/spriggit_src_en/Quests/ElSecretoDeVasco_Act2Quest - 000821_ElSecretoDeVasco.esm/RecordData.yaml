@@ -1,0 +1,500 @@
+FormKey: 000821:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_Act2Quest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_Act2Controller
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act1Quest
+      Object: 000820:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000821:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_PlayerShip
+      Object: 000821:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_VascoFollow
+      Object: 000821:ElSecretoDeVasco.esm
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_KurtzOutpost
+      Object: 000821:ElSecretoDeVasco.esm
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_ZamkaOutpost
+      Object: 000821:ElSecretoDeVasco.esm
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CrewVascoQuest
+      Object: 256F51:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCompanions
+      Object: 2A567C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCrew
+      Object: 2A567D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQOutpostCargoLink
+      Object: 2A6C44:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVLockedIn
+      Object: 0963E6:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVCarryWeight
+      Object: 0002DC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVHarvesterRateMult
+      Object: 008407:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResIron
+      Object: 00556E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAluminum
+      Object: 00557D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResBeryllium
+      Object: 0057D9:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResTungsten
+      Object: 00556B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResSealant
+      Object: 0055CC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAdaptiveFrame
+      Object: 246B6A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResZeroWire
+      Object: 246B65:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResTitanium
+      Object: 00556D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocKurtz
+      Object: 06090B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocKurtzSurface
+      Object: 06090C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocKurtzOrbit
+      Object: 06090D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocZamka
+      Object: 06090E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocZamkaSurface
+      Object: 06090F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocZamkaOrbit
+      Object: 060910:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2Intro
+      Object: 000A51:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2Plan
+      Object: 000A52:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ViajeKurtz
+      Object: 000A53:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2KurtzOrbita
+      Object: 000A54:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2KurtzAterrizado
+      Object: 000A55:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2KurtzExtraccion
+      Object: 000A56:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2CargoLinkIntro
+      Object: 000A57:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2CargoLinkCajas
+      Object: 000A58:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ViajeZamka
+      Object: 000A59:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ZamkaOrbita
+      Object: 000A5A:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ZamkaAterrizado
+      Object: 000A5B:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ZamkaBase
+      Object: 000A5C:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ConectarRuta
+      Object: 000A5D:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2FabricadorIntro
+      Object: 000A5E:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2FabricadorEnlaces
+      Object: 000A5F:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2ProduccionEspera
+      Object: 000A60:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2CompletadoA
+      Object: 000A61:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoA2AdelantoA3
+      Object: 000A62:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerA2Acepta
+      Object: 000A71:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerA2Completado
+      Object: 000A72:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2OfferMenu
+      Object: 000A30:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2TransceiverMenu
+      Object: 000A32:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step20Detail
+      Object: 000A33:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step30Detail
+      Object: 000A34:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step40Detail
+      Object: 000A35:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step50Detail
+      Object: 000A36:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step60Detail
+      Object: 000A37:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step70Detail
+      Object: 000A38:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step80Detail
+      Object: 000A39:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step90Detail
+      Object: 000A3A:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step100Detail
+      Object: 000A3B:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step110Detail
+      Object: 000A3C:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Step115Detail
+      Object: 000A3D:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2Complete
+      Object: 000A3E:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2SupplyCheck
+      Object: 000A3F:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2RecipeMenu
+      Object: 000A40:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2RecipeCargoLink
+      Object: 000A41:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2RecipeBuilder
+      Object: 000A42:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2RecipeWarehouse
+      Object: 000A43:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct2RecipeExotic
+      Object: 000A44:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgOtherCompanionLocked
+      Object: 000831:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgVascoCalled
+      Object: 000846:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoBloqueoOtro
+      Object: 000852:ElSecretoDeVasco.esm
+Name:
+  TargetLanguage: English
+  Value: 'Vasco''s Secret: Layer 02'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  - RunOnce
+  Priority: 99
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Speak with Vasco or use the Transceiver when you are ready to begin Layer 02 (The Supply Line).
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Open the Star Map, zoom in on Jemison, and travel to the orbit of its moon Kurtz.
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Scan Kurtz [LB], select an Aluminum (Al) strip, and land [X].
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Exit the ship on Kurtz, locate an Aluminum vein [LB], and place the Outpost Beacon [X -> A].
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: On Kurtz, build an Extractor - Aluminum, a Solar Array, and a linked Storage - Solid.
+- Index: 60
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Build a Cargo Link (Miscellaneous, no Helium-3) on Kurtz and link Storage - Solid to the Outgoing container.
+- Index: 70
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Travel to the moon Zamka (planet Olivas), scan with [LB], and land on Iron (Fe).
+- Index: 80
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Exit the ship on Zamka, locate an Iron vein [LB], and place the second Outpost Beacon [X -> A].
+- Index: 90
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: On Zamka, build an Extractor - Iron, a linked Storage - Solid, and the second Cargo Link.
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Use the Cargo Link control console on Zamka to connect the route with Kurtz.
+- Index: 110
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 1 on Zamka: place a Simple Fabricator set to Adaptive Frame (Builders -> Simple Fabricator).'
+- Index: 112
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 2 on Zamka: place a Storage - Warehouse (Small) (Storage) next to the Simple Fabricator.'
+- Index: 114
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Step 3 on Zamka: link Storage - Solid (Fe) and the Incoming container (Al) to the Simple Fabricator, and its output to Storage - Warehouse (Small).'
+- Index: 115
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Wait for Aluminum to arrive from Kurtz and for the Simple Fabricator to produce the first Adaptive Frame into Storage - Warehouse (Small).
+- Index: 120
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Layer 02 (The Supply Line) certified. Vasco Protocol II reward unlocked.
+Objectives:
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Travel via the Star Map to the orbit of moon Kurtz (Jemison) [X]
+  Targets:
+  - AliasID: 5
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Scan Kurtz [LB] and land in an Aluminum (Al) area [A -> X]
+  Targets:
+  - AliasID: 5
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Exit the ship, find an Aluminum vein [LB], and place the Outpost Beacon on Kurtz [X -> A]
+  Targets:
+  - AliasID: 5
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: On Kurtz, build Extractor - Aluminum + Solar Array + linked Storage - Solid
+  Targets:
+  - AliasID: 3
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Build 'Cargo Link' (Miscellaneous, 2nd in list) and link Storage - Solid -> Outgoing container
+  Targets:
+  - AliasID: 3
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Travel to Zamka (Olivas), scan [LB], and land on Iron (Fe) [A -> X]
+  Targets:
+  - AliasID: 6
+- Index: 80
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Exit the ship, find an Iron vein [LB], and place the Outpost Beacon on Zamka [X -> A]
+  Targets:
+  - AliasID: 6
+- Index: 90
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: On Zamka, build Extractor - Iron + linked Storage - Solid + second Cargo Link
+  Targets:
+  - AliasID: 4
+- Index: 100
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open the Cargo Link console on Zamka [A] and connect the route with Kurtz
+  Targets:
+  - AliasID: 4
+- Index: 110
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: On Zamka, place a Simple Fabricator (Builders -> Simple Fabricator) set to Adaptive Frame
+  Targets:
+  - AliasID: 4
+- Index: 112
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: On Zamka, place a Storage - Warehouse (Small) (Storage) next to the Simple Fabricator
+  Targets:
+  - AliasID: 4
+- Index: 114
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Link [B -> RT -> A]: 1) Storage - Solid (Fe) -> Fabricator, 2) Incoming container (Al) -> Fabricator, 3) Fabricator -> Storage - Warehouse'
+  Targets:
+  - AliasID: 4
+- Index: 115
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Wait or check Storage - Warehouse (Small) until the first Adaptive Frame is produced
+  Targets:
+  - AliasID: 4
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - Essential
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_PlayerShip
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_VascoFollow
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  PackageData:
+  - 000818:ElSecretoDeVasco.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_KurtzOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_ZamkaOutpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestLocationAlias
+  ID: 5
+  Name: Alias_KurtzLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090B:Starfield.esm
+- MutagenObjectType: QuestLocationAlias
+  ID: 6
+  Name: Alias_ZamkaLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090E:Starfield.esm

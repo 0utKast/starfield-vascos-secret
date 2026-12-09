@@ -1,0 +1,9 @@
+FormKey: 000A75:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoPowerDeficit
+FormVersion: 582
+Quest: 000821:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000B33:ElSecretoDeVasco.esm

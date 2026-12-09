@@ -1,0 +1,1320 @@
+{
+  "items": [
+    {
+      "id": "msgC_001",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: ¡Marcos dinámicos enviándose a Kurtz!\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultFramesEscaped (Name)",
+      "en": "Vasco Diagnostics: Adaptive Frames being shipped to Kurtz!\n"
+    },
+    {
+      "id": "msgC_002",
+      "kind": "spriggit",
+      "es": "Desconectar fuga y reconectar con Vasco",
+      "context": "ElSecretoDeVasco_MsgProdFaultFramesEscaped (MenuButtons[0].Text)",
+      "en": "Disconnect leak and reconnect with Vasco"
+    },
+    {
+      "id": "msgC_003",
+      "kind": "spriggit",
+      "es": "El Almacén: sólido tiene 0 Hierro, pero Vasco detecta este desvío o bloqueo:\n- Hierro en caja SALIENTE del Enlace de cargamento: %.0f\n- Hierro en Contenedor de transferencia: %.0f\n- Peso ocupado por otros objetos en Almacén: sólido: %.0f\n\nSi el Hierro va a SALIENTE, la nave de carga lo manda fuera del puesto; y si el almacén está lleno de otro recurso, vacía primero ese depósito.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultIronDiverted (Description)",
+      "en": "Storage - Solid has 0 Iron, but Vasco detects this diversion or blockage:\n- Iron in Cargo Link OUTGOING container: %.0f\n- Iron in Transfer Container: %.0f\n- Weight occupied by other items in Storage - Solid: %.0f\n\nIf Iron goes to OUTGOING, the cargo ship sends it off-outpost; if the storage container is full of another resource, empty that container first.\n"
+    },
+    {
+      "id": "msgC_004",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Hierro desviado o almacén bloqueado\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultIronDiverted (Name)",
+      "en": "Vasco Diagnostics: Iron diverted or storage blocked\n"
+    },
+    {
+      "id": "msgC_005",
+      "kind": "spriggit",
+      "es": "Corregir enlaces de Zamka con Vasco",
+      "context": "ElSecretoDeVasco_MsgProdFaultIronDiverted (MenuButtons[0].Text)",
+      "en": "Fix Zamka links with Vasco"
+    },
+    {
+      "id": "msgC_006",
+      "kind": "spriggit",
+      "es": "El Extractor: hierro SÍ está extrayendo (tiene %.0f Hierro dentro), pero NO llega al Almacén: sólido (0 Fe; peso actual en almacenes sólidos: %.0f).\n\nCausa: el Enlace de Salida falta, está invertido (Almacén -> Extractor) o el Almacén: sólido está lleno de otro mineral.\nUsa la asistencia de Vasco abajo para corregir y recrear los enlaces de Zamka al instante.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultIronStuck (Description)",
+      "en": "Extractor - Iron IS extracting (%.0f Iron inside), but it is NOT reaching Storage - Solid (0 Fe; current weight in solid storage: %.0f).\n\nCause: the Output Link is missing, reversed (Storage -> Extractor), or Storage - Solid is full of another mineral.\nUse Vasco's assistance below to fix and recreate the Zamka links immediately.\n"
+    },
+    {
+      "id": "msgC_007",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Hierro atascado en el Extractor\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultIronStuck (Name)",
+      "en": "Vasco Diagnostics: Iron stuck in Extractor\n"
+    },
+    {
+      "id": "msgC_008",
+      "kind": "spriggit",
+      "es": "Telemetría remota de la ruta Kurtz -> Zamka:\n- Aluminio en caja SALIENTE de Kurtz: %.0f\n- Aluminio en caja ENTRANTE de Kurtz (error típico): %.0f\n- Aluminio a bordo de la nave de carga: %.0f\n- Aluminio en caja ENTRANTE de Zamka: %.0f\n\nSi ENTRANTE de Kurtz > 0, en Kurtz enlazaste la caja equivocada (debe ir a la caja ROJA SALIENTE).\nSi todo marca 0, viaja a Kurtz para revisar la energía, el extractor de Aluminio y el enlace Almacén: sólido -> caja ROJA SALIENTE.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultKurtzAl (Description)",
+      "en": "Remote telemetry for the Kurtz -> Zamka route:\n- Aluminum in Kurtz OUTGOING container: %.0f\n- Aluminum in Kurtz INCOMING container (common mistake): %.0f\n- Aluminum aboard the cargo ship: %.0f\n- Aluminum in Zamka INCOMING container: %.0f\n\nIf Kurtz INCOMING > 0, you linked the wrong container on Kurtz (it must go to the RED OUTGOING container).\nIf everything reads 0, travel to Kurtz to check power, the Aluminum extractor, and the Storage - Solid -> RED OUTGOING container link.\n"
+    },
+    {
+      "id": "msgC_009",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: No llega Aluminio desde Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultKurtzAl (Name)",
+      "en": "Vasco Diagnostics: No Aluminum arriving from Kurtz\n"
+    },
+    {
+      "id": "msgC_010",
+      "kind": "spriggit",
+      "es": "Hay %.0f extractor(es) colocado(s) en Zamka, pero NINGUNO es un Extractor: hierro.\n\nEs fácil colocar por error un extractor de Agua, Níquel, Cobalto, Cobre o Helio-3 si la veta es distinta.\nSOLUCIÓN: en Construcción [X] -> Extractores, elige específicamente Extractor: hierro y colócalo sobre una zona verde de veta de Hierro.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultNoIronHarv (Description)",
+      "en": "There are %.0f extractor(s) placed on Zamka, but NONE is an Extractor - Iron.\n\nIt is easy to accidentally place a Water, Nickel, Cobalt, Copper, or Helium-3 extractor if the deposit differs.\nSOLUTION: in Build [X] -> Extractors, specifically choose Extractor - Iron and place it on a green Iron deposit area.\n"
+    },
+    {
+      "id": "msgC_011",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Falta Extractor de Hierro\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultNoIronHarv (Name)",
+      "en": "Vasco Diagnostics: Missing Iron Extractor\n"
+    },
+    {
+      "id": "msgC_012",
+      "kind": "spriggit",
+      "es": "Balance eléctrico real en Zamka: %.0f generada / %.0f necesaria.\n\nLa demanda supera la generación actual, así que las máquinas de mayor consumo se apagan en silencio.\nSOLUCIÓN: entra en Construcción [X] -> Energía y añade Paneles solares o Turbinas eólicas hasta igualar o superar la energía necesaria.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultPowerDeficit (Description)",
+      "en": "Actual power balance on Zamka: %.0f generated / %.0f needed.\n\nDemand exceeds current generation, so higher-draw machines shut down silently.\nSOLUTION: open Build [X] -> Power and add Solar Arrays or Wind Turbines until generated power meets or exceeds power needed.\n"
+    },
+    {
+      "id": "msgC_013",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Falta energía en Zamka\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultPowerDeficit (Name)",
+      "en": "Vasco Diagnostics: Insufficient power on Zamka\n"
+    },
+    {
+      "id": "msgC_014",
+      "kind": "spriggit",
+      "es": "Aunque el panel marca %.0f / %.0f de energía, el motor de Starfield indica %.0f extractor(es) y %.0f fabricante(s) APAGADOS o DETENIDOS.\n\nCausas típicas en Starfield:\n1. Un Generador de combustible sin Helio-3 (suma al total del panel pero no alimenta las máquinas).\n2. Bug de red eléctrica de Starfield tras editar el puesto: añade 1 Panel solar extra o recoge en Modificar [B] y vuelve a colocar la máquina afectada.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultSilentStop (Description)",
+      "en": "Although the panel shows %.0f / %.0f power, the Starfield engine reports %.0f extractor(s) and %.0f fabricator(s) OFF or STOPPED.\n\nCommon causes in Starfield:\n1. A Fueled Generator without Helium-3 (adds to the panel total but does not power machines).\n2. Starfield power grid bug after editing the outpost: add 1 extra Solar Array or pick up and re-place the affected machine in Modify [B] mode.\n"
+    },
+    {
+      "id": "msgC_015",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Máquina detenida pese a energía OK\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultSilentStop (Name)",
+      "en": "Vasco Diagnostics: Machine stopped despite OK power\n"
+    },
+    {
+      "id": "msgC_016",
+      "kind": "spriggit",
+      "es": "Intentar reparación y reconexión con Vasco",
+      "context": "ElSecretoDeVasco_MsgProdFaultSilentStop (MenuButtons[0].Text)",
+      "en": "Attempt repair and reconnection with Vasco"
+    },
+    {
+      "id": "msgC_017",
+      "kind": "spriggit",
+      "es": "Suministros faltantes para la fase actual: %.0f unidad(es).\n\nCoste total (incl. recargo logístico del 20 por ciento): %.0f créditos.\nTus créditos disponibles: %.0f créditos.\n\nLos materiales se entregarán directamente en la bodega de tu nave.\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderConfirm (Description)",
+      "en": "Missing supplies for the current phase: %.0f unit(s).\n\nTotal cost (incl. 20 percent logistics surcharge): %.0f credits.\nYour available credits: %.0f credits.\n\nMaterials will be delivered directly to your ship's cargo hold.\n"
+    },
+    {
+      "id": "msgC_018",
+      "kind": "spriggit",
+      "es": "Confirmar pedido logístico (Galileo III)\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderConfirm (Name)",
+      "en": "Confirm logistics order (Galileo III)\n"
+    },
+    {
+      "id": "msgC_019",
+      "kind": "spriggit",
+      "es": "Confirmar y pagar",
+      "context": "ElSecretoDeVasco_MsgRadioOrderConfirm (MenuButtons[0].Text)",
+      "en": "Confirm and pay"
+    },
+    {
+      "id": "msgC_020",
+      "kind": "spriggit",
+      "es": "Cancelar",
+      "context": "ElSecretoDeVasco_MsgRadioOrderConfirm (MenuButtons[1].Text)",
+      "en": "Cancel"
+    },
+    {
+      "id": "msgC_021",
+      "kind": "spriggit",
+      "es": "Necesitas %.0f créditos para este pedido logístico y actualmente tienes %.0f créditos.\n\nPuedes abrir la tienda por radio para vender excedentes de tu bodega antes de realizar el pedido.\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderNoCredits (Description)",
+      "en": "You need %.0f credits for this logistics order and currently have %.0f credits.\n\nYou can open the radio store to sell surplus items from your cargo hold before placing the order.\n"
+    },
+    {
+      "id": "msgC_022",
+      "kind": "spriggit",
+      "es": "Créditos insuficientes\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderNoCredits (Name)",
+      "en": "Insufficient credits\n"
+    },
+    {
+      "id": "msgC_023",
+      "kind": "spriggit",
+      "es": "Ya cuentas con todos los materiales necesarios para la fase actual (o esta etapa no requiere compra de materiales).\n\nPuedes abrir igualmente la tienda por radio para comprar recursos sueltos o vender excedentes.\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderNothingNeeded (Description)",
+      "en": "You already have all required materials for the current phase (or this stage does not require purchasing materials).\n\nYou can still open the radio store to buy individual resources or sell surplus items.\n"
+    },
+    {
+      "id": "msgC_024",
+      "kind": "spriggit",
+      "es": "Sin materiales pendientes\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderNothingNeeded (Name)",
+      "en": "No pending materials\n"
+    },
+    {
+      "id": "msgC_025",
+      "kind": "spriggit",
+      "es": "Transferencia de %.0f créditos confirmada.\n\nSe han entregado %.0f unidad(es) de suministros directamente en la bodega de tu nave.\nLa fase de misión se ha reactivado automáticamente.\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderSuccess (Description)",
+      "en": "Transfer of %.0f credits confirmed.\n\n%.0f unit(s) of supplies have been delivered directly to your ship's cargo hold.\nThe quest phase has automatically resumed.\n"
+    },
+    {
+      "id": "msgC_026",
+      "kind": "spriggit",
+      "es": "Entrega completada en la Galileo III\n",
+      "context": "ElSecretoDeVasco_MsgRadioOrderSuccess (Name)",
+      "en": "Delivery completed to Galileo III\n"
+    },
+    {
+      "id": "msgC_027",
+      "kind": "spriggit",
+      "es": "Enlace comercial cifrado Stroud-Eklund (compra y venta desde cualquier planeta u órbita con entrega en la bodega de tu nave).\n\nFondos disponibles del comerciante hoy: %.0f / 11.000 cr. (límite diario; reposición cada 24 h UT).\n\n- Pedido automático: compra solo las unidades exactas que te faltan para esta fase (recargo logístico del 20 por ciento).\n- Tienda por radio — COMPRAR: abre el catálogo diario de materiales y kits de reparación.\n- Tienda por radio — VENDER: abre directamente en modo Venta (tu inventario personal y la bodega de la nave con [LB], hasta agotar los créditos diarios).\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenu (Description)",
+      "en": "Encrypted Stroud-Eklund trade link (buy and sell from any planet or orbit with delivery to your ship's cargo hold).\n\nVendor credits available today: %.0f / 11,000 cr. (daily limit; restocks every 24h UT).\n\n- Automatic order: buys only the exact units you are missing for this phase (20 percent logistics surcharge).\n- Radio store - BUY: opens the daily catalog of materials and repair kits.\n- Radio store - SELL: opens directly in Sell mode (your personal inventory and ship cargo with [LB], up to the daily credit limit).\n"
+    },
+    {
+      "id": "msgC_028",
+      "kind": "spriggit",
+      "es": "Logística Comercial por Radio — Galileo III\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenu (Name)",
+      "en": "Radio Trade Logistics - Galileo III\n"
+    },
+    {
+      "id": "msgC_029",
+      "kind": "spriggit",
+      "es": "Pedir exactamente lo que falta para esta fase",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenu (MenuButtons[0].Text)",
+      "en": "Order exact missing items for this phase"
+    },
+    {
+      "id": "msgC_030",
+      "kind": "spriggit",
+      "es": "Tienda por radio — COMPRAR materiales",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenu (MenuButtons[1].Text)",
+      "en": "Radio store - BUY materials"
+    },
+    {
+      "id": "msgC_031",
+      "kind": "spriggit",
+      "es": "Tienda por radio — VENDER (inventario / nave)",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenu (MenuButtons[2].Text)",
+      "en": "Radio store - SELL (inventory / ship)"
+    },
+    {
+      "id": "msgC_032",
+      "kind": "spriggit",
+      "es": "El enlace logístico por radio forma parte del equipamiento de la corbeta Galileo III. Recoge primero tu nave en Gagarin Landing.\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeUnavailable (Description)",
+      "en": "The radio logistics link is part of the Galileo III Corvette equipment. Claim your ship at Gagarin Landing first.\n"
+    },
+    {
+      "id": "msgC_033",
+      "kind": "spriggit",
+      "es": "Enlace comercial no disponible todavía\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeUnavailable (Name)",
+      "en": "Trade link not yet available\n"
+    },
+    {
+      "id": "msgC_034",
+      "kind": "spriggit",
+      "es": "Construye 5 módulos DIFERENTES de la pestaña 'Estructuras' (en el orden que prefieras; orden recomendado para acoplarlos bien):\n\n1. Módulo habitacional de cuatro paredes (en terreno llano)\n2. Esclusa de puesto (acóplala a una pared del módulo)\n3. Pasillo (acóplalo a otro lateral del módulo)\n4. Módulo habitacional científico (acóplalo al pasillo)\n5. Módulo habitacional redondo, hidropónico, hexagonal o Torre de vigilancia\n\nVasco confirmará en pantalla cada módulo válido (1/5 a 5/5). Los extractores, energía o almacenes NO cuentan para el desafío.\n",
+      "context": "ElSecretoDeVasco_MsgRank2AndraphonPlan (Description)",
+      "en": "Build 5 DIFFERENT modules from the 'Structures' tab (in any order; recommended order for clean snapping):\n\n1. Four Wall Hab (on flat ground)\n2. Outpost Airlock (snap to a hab wall)\n3. Hallway (snap to another side of the hab)\n4. Science Hab (snap to the hallway)\n5. Round Hab, Hydroponic Hab, Hex Hab, or Watchtower\n\nVasco will confirm each valid module on screen (1/5 to 5/5). Extractors, power, or storage do NOT count toward the challenge.\n"
+    },
+    {
+      "id": "msgC_035",
+      "kind": "spriggit",
+      "es": "Andraphon — Plan del Hábitat (5 Estructuras)\n",
+      "context": "ElSecretoDeVasco_MsgRank2AndraphonPlan (Name)",
+      "en": "Andraphon - Habitat Plan (5 Structures)\n"
+    },
+    {
+      "id": "msgC_036",
+      "kind": "spriggit",
+      "es": "Empezar a construir",
+      "context": "ElSecretoDeVasco_MsgRank2AndraphonPlan (MenuButtons[0].Text)",
+      "en": "Start building"
+    },
+    {
+      "id": "msgC_037",
+      "kind": "spriggit",
+      "es": "Pedir materiales que falten por radio (Galileo III)",
+      "context": "ElSecretoDeVasco_MsgRank2AndraphonPlan (MenuButtons[1].Text)",
+      "en": "Order missing materials by radio (Galileo III)"
+    },
+    {
+      "id": "msgC_038",
+      "kind": "spriggit",
+      "es": "1. Desafío de Ingeniería de puestos (Rango 1 -> 2):\nDebes construir 5 módulos DIFERENTES de la pestaña 'Estructuras' (extractores, energía o almacenes NO cuentan).\nEjemplos baratos desbloqueados desde el inicio:\n- Esclusa de puesto (3 Al, 2 Pb, 3 Sellador)\n- Pasillo (2 Al, 1 Pb, 2 Sellador)\n- Módulo habitacional de 4 paredes (6 Al, 4 Pb, 3 Sellador)\n- Módulo habitacional científico (6 Al, 4 Pb, 3 Sellador)\n- Módulo habitacional redondo (8 Al, 6 Pb, 4 Sellador) o hidropónico (6 Al, 4 Fe, 3 Sellador)\n\n2. Cómo subir de nivel rápido para el punto de habilidad:\n- Coloca una Cama dentro de tu hábitat y duerme 1 hora -> bono 'Bien descansado' (+10 % EXP).\n- Completa los encargos rotativos de esta subrama (+500 EXP cada uno) o misiones del Panel de misiones (The Viewport / La Logia).\n",
+      "context": "ElSecretoDeVasco_MsgRank2Guide (Description)",
+      "en": "1. Outpost Engineering Challenge (Rank 1 -> 2):\nYou must build 5 DIFFERENT modules from the 'Structures' tab (extractors, power, or storage do NOT count).\nCheap examples unlocked from the start:\n- Outpost Airlock (3 Al, 2 Pb, 3 Sealant)\n- Hallway (2 Al, 1 Pb, 2 Sealant)\n- Four Wall Hab (6 Al, 4 Pb, 3 Sealant)\n- Science Hab (6 Al, 4 Pb, 3 Sealant)\n- Round Hab (8 Al, 6 Pb, 4 Sealant) or Hydroponic Hab (6 Al, 4 Fe, 3 Sealant)\n\n2. How to level up quickly for the skill point:\n- Place a Bed inside your habitat and sleep 1 hour -> 'Well Rested' bonus (+10% XP).\n- Complete the rotating assignments in this branch (+500 XP each) or Mission Board jobs (The Viewport / The Lodge).\n"
+    },
+    {
+      "id": "msgC_039",
+      "kind": "spriggit",
+      "es": "Guía: Desafío Rango 2 + Hábitat + Bono EXP\n",
+      "context": "ElSecretoDeVasco_MsgRank2Guide (Name)",
+      "en": "Guide: Rank 2 Challenge + Habitat + XP Bonus\n"
+    },
+    {
+      "id": "msgC_040",
+      "kind": "spriggit",
+      "es": "Ya dispones de todos los materiales del kit básico de 5 estructuras (25 Aluminio, 17 Plomo, 15 Sellador y 4 Hierro) entre tu inventario, la Galileo III y Andraphon.\n",
+      "context": "ElSecretoDeVasco_MsgRank2KitAlreadyHave (Description)",
+      "en": "You already have all the materials for the basic 5-structure kit (25 Aluminum, 17 Lead, 15 Sealant, and 4 Iron) across your inventory, the Galileo III, and Andraphon.\n"
+    },
+    {
+      "id": "msgC_041",
+      "kind": "spriggit",
+      "es": "Galileo III — Kit de Hábitat Completo\n",
+      "context": "ElSecretoDeVasco_MsgRank2KitAlreadyHave (Name)",
+      "en": "Galileo III - Habitat Kit Complete\n"
+    },
+    {
+      "id": "msgC_042",
+      "kind": "spriggit",
+      "es": "Faltan %.0f unidades para el kit básico de 5 estructuras (25 Aluminio, 17 Plomo, 15 Sellador, 4 Hierro).\nCoste con envío interestelar (+20 %%): %.0f créditos (tienes %.0f cr).\n\nSe entregará directamente en la bodega de la Galileo III.\n",
+      "context": "ElSecretoDeVasco_MsgRank2KitConfirm (Description)",
+      "en": "Missing %.0f units for the basic 5-structure kit (25 Aluminum, 17 Lead, 15 Sealant, 4 Iron).\nCost with interstellar shipping (+20 %%): %.0f credits (you have %.0f cr).\n\nIt will be delivered directly to the Galileo III cargo hold.\n"
+    },
+    {
+      "id": "msgC_043",
+      "kind": "spriggit",
+      "es": "Galileo III — Pedir Kit de Hábitat (5 Estructuras)\n",
+      "context": "ElSecretoDeVasco_MsgRank2KitConfirm (Name)",
+      "en": "Galileo III - Order Habitat Kit (5 Structures)\n"
+    },
+    {
+      "id": "msgC_044",
+      "kind": "spriggit",
+      "es": "Confirmar pedido por radio",
+      "context": "ElSecretoDeVasco_MsgRank2KitConfirm (MenuButtons[0].Text)",
+      "en": "Confirm radio order"
+    },
+    {
+      "id": "msgC_045",
+      "kind": "spriggit",
+      "es": "Si ya completaste el desafío de 5 estructuras distintas en otro puesto (comprueba Menú -> Habilidades -> Ciencia -> Ingeniería de puestos), puedes saltar la fase del hábitat y pasar directamente a los encargos rotativos de experiencia.\n",
+      "context": "ElSecretoDeVasco_MsgRank2SkipConfirm (Description)",
+      "en": "If you already completed the 5-different-structures challenge at another outpost (check Menu -> Skills -> Science -> Outpost Engineering), you can skip the habitat phase and move straight to the rotating XP assignments.\n"
+    },
+    {
+      "id": "msgC_046",
+      "kind": "spriggit",
+      "es": "Saltar a Fase 2 (Prácticas de EXP)\n",
+      "context": "ElSecretoDeVasco_MsgRank2SkipConfirm (Name)",
+      "en": "Skip to Phase 2 (XP Practices)\n"
+    },
+    {
+      "id": "msgC_047",
+      "kind": "spriggit",
+      "es": "Sí, pasar a Fase 2 (EXP)",
+      "context": "ElSecretoDeVasco_MsgRank2SkipConfirm (MenuButtons[0].Text)",
+      "en": "Yes, move to Phase 2 (XP)"
+    },
+    {
+      "id": "msgC_048",
+      "kind": "spriggit",
+      "es": "Seguir en Fase 1 (Hábitat)",
+      "context": "ElSecretoDeVasco_MsgRank2SkipConfirm (MenuButtons[1].Text)",
+      "en": "Stay in Phase 1 (Habitat)"
+    },
+    {
+      "id": "msgC_049",
+      "kind": "spriggit",
+      "es": "- Fase activa (1=Hábitat 5 estructuras, 2=EXP y Rango 2): %.0f\n- Estructuras distintas detectadas en Andraphon: %.0f / 5\n- Encargo EXP actual (1=Industria, 2=Escaneo, 3=Minería/Combate): %.0f\n- Progreso del encargo actual: %.0f / %.0f\n- Nivel del personaje: %.0f (encargos EXP completados: %.0f)\n\nCuando tengas Ingeniería de puestos (Rango 2), Vasco reanudará automáticamente el Acto III.\n",
+      "context": "ElSecretoDeVasco_MsgRank2Status (Description)",
+      "en": "- Active phase (1=Habitat 5 structures, 2=XP and Rank 2): %.0f\n- Distinct structures detected on Andraphon: %.0f / 5\n- Current XP assignment (1=Industry, 2=Scanning, 3=Mining/Combat): %.0f\n- Current assignment progress: %.0f / %.0f\n- Character level: %.0f (XP assignments completed: %.0f)\n\nOnce you have Outpost Engineering (Rank 2), Vasco will automatically resume Act III.\n"
+    },
+    {
+      "id": "msgC_050",
+      "kind": "spriggit",
+      "es": "Academia Pionero II — Estado Actual\n",
+      "context": "ElSecretoDeVasco_MsgRank2Status (Name)",
+      "en": "Pioneer Academy II - Current Status\n"
+    },
+    {
+      "id": "msgC_051",
+      "kind": "spriggit",
+      "es": "Subrama guiada para desbloquear Ingeniería de puestos Rango 2 (Hábitat + EXP):\n",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (Description)",
+      "en": "Guided branch to unlock Outpost Engineering Rank 2 (Habitat + XP):\n"
+    },
+    {
+      "id": "msgC_052",
+      "kind": "spriggit",
+      "es": "Transceptor — Academia Pionero II (Rango 2)\n",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (Name)",
+      "en": "Transceiver - Pioneer Academy II (Rank 2)\n"
+    },
+    {
+      "id": "msgC_053",
+      "kind": "spriggit",
+      "es": "Ver progreso (Estructuras y encargos EXP)",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (MenuButtons[0].Text)",
+      "en": "View progress (Structures and XP assignments)"
+    },
+    {
+      "id": "msgC_054",
+      "kind": "spriggit",
+      "es": "Pedir kit de Hábitat por radio (Galileo III)",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (MenuButtons[1].Text)",
+      "en": "Order Habitat kit by radio (Galileo III)"
+    },
+    {
+      "id": "msgC_055",
+      "kind": "spriggit",
+      "es": "Guía: qué estructuras cuentan y bono +10 % EXP",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (MenuButtons[3].Text)",
+      "en": "Guide: which structures count and +10% XP bonus"
+    },
+    {
+      "id": "msgC_056",
+      "kind": "spriggit",
+      "es": "Ya completé el desafío 5/5 -> Ir a Fase 2 (EXP)",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (MenuButtons[5].Text)",
+      "en": "I already completed the 5/5 challenge -> Go to Phase 2 (XP)"
+    },
+    {
+      "id": "msgC_057",
+      "kind": "spriggit",
+      "es": "Reunir a Vasco aquí",
+      "context": "ElSecretoDeVasco_MsgRank2TransceiverMenu (MenuButtons[6].Text)",
+      "en": "Bring Vasco here"
+    },
+    {
+      "id": "msgC_058",
+      "kind": "spriggit",
+      "es": "- Aluminio (Al): Jemison Mercantile, Centro de distribución de las CU o luna Kurtz.\n- Cobre (Cu) y Berilio (Be): Jemison Mercantile (Amoli) o Centro de distribución de las CU (Wen). Si se agota el stock, espera 24-48h en un banco.\n",
+      "context": "ElSecretoDeVasco_MsgRecipeEnergia (Description)",
+      "en": "- Aluminum (Al): Jemison Mercantile, UC Distribution Center, or moon Kurtz.\n- Copper (Cu) and Beryllium (Be): Jemison Mercantile (Amoli) or UC Distribution Center (Wen). If out of stock, wait 24-48h on a bench.\n"
+    },
+    {
+      "id": "msgC_059",
+      "kind": "spriggit",
+      "es": "Matriz solar: 4 Al + 3 Cu + 2 Be\n",
+      "context": "ElSecretoDeVasco_MsgRecipeEnergia (Name)",
+      "en": "Solar Array: 4 Al + 3 Cu + 2 Be\n"
+    },
+    {
+      "id": "msgC_060",
+      "kind": "spriggit",
+      "es": "- Hierro (Fe): tiendas de Nueva Atlántida o minar en Zamka.\n- Aluminio (Al): tiendas de Nueva Atlántida o minar en Kurtz.\n- Tungsteno (W): Jemison Mercantile (Amoli) o Centro de distribución de las CU (Wen).\n",
+      "context": "ElSecretoDeVasco_MsgRecipeExtractor (Description)",
+      "en": "- Iron (Fe): New Atlantis shops or mine on Zamka.\n- Aluminum (Al): New Atlantis shops or mine on Kurtz.\n- Tungsten (W): Jemison Mercantile (Amoli) or UC Distribution Center (Wen).\n"
+    },
+    {
+      "id": "msgC_061",
+      "kind": "spriggit",
+      "es": "Extractor de Plomo: 5 Fe + 4 Al + 2 W\n",
+      "context": "ElSecretoDeVasco_MsgRecipeExtractor (Name)",
+      "en": "Extractor - Lead: 5 Fe + 4 Al + 2 W\n"
+    },
+    {
+      "id": "msgC_062",
+      "kind": "spriggit",
+      "es": "ALMACÉN: SÓLIDO necesita: 3 Marcos dinámicos + 6 Hierro + 5 Aluminio.\n\n1. FABRICAR EN EL TALLER DE LA LOGIA (gratis): 1 Hierro + 1 Aluminio cada marco.\n   Las 6 mesas del sótano (Armas, Trajes, Farmacéutica, Cocina, Investigación y Mesa de trabajo industrial detrás de la de Investigación) comparten automáticamente tu inventario y la bodega de la nave.\n2. COMPRAR: Amoli en Jemison Mercantile (Espaciopuerto) o Wen en Centro de distribución de las CU (Distrito Comercial).\n3. MINAR: Aluminio en luna Kurtz (órbita Jemison) y Hierro en luna Zamka (Alpha Centauri).\n",
+      "context": "ElSecretoDeVasco_MsgRecipeMarcos (Description)",
+      "en": "STORAGE - SOLID requires: 3 Adaptive Frames + 6 Iron + 5 Aluminum.\n\n1. CRAFT AT THE LODGE WORKSHOP (free): 1 Iron + 1 Aluminum per frame.\n   All 6 basement workbenches (Weapons, Spacesuits, Pharmaceutical, Cooking, Research Lab, and the Industrial Workbench behind the Research Lab) automatically share your inventory and ship cargo.\n2. BUY: Amoli at Jemison Mercantile (Spaceport) or Wen at UC Distribution Center (Commercial District).\n3. MINE: Aluminum on moon Kurtz (Jemison orbit) and Iron on moon Zamka (Alpha Centauri).\n"
+    },
+    {
+      "id": "msgC_063",
+      "kind": "spriggit",
+      "es": "Cómo conseguir Marcos dinámicos\n",
+      "context": "ElSecretoDeVasco_MsgRecipeMarcos (Name)",
+      "en": "How to get Adaptive Frames\n"
+    },
+    {
+      "id": "msgC_064",
+      "kind": "spriggit",
+      "es": "Elige qué material o estructura quieres revisar:\n",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (Description)",
+      "en": "Choose which material or structure you want to check:\n"
+    },
+    {
+      "id": "msgC_065",
+      "kind": "spriggit",
+      "es": "Recetas y Dónde Conseguir Piezas\n",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (Name)",
+      "en": "Recipes and Where to Get Parts\n"
+    },
+    {
+      "id": "msgC_066",
+      "kind": "spriggit",
+      "es": "Marcos dinámicos (Almacén)",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (MenuButtons[0].Text)",
+      "en": "Adaptive Frames (Storage)"
+    },
+    {
+      "id": "msgC_067",
+      "kind": "spriggit",
+      "es": "Extractor de Plomo (5 Fe, 4 Al, 2 W)",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (MenuButtons[1].Text)",
+      "en": "Extractor - Lead (5 Fe, 4 Al, 2 W)"
+    },
+    {
+      "id": "msgC_068",
+      "kind": "spriggit",
+      "es": "Matriz solar (4 Al, 3 Cu, 2 Be)",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (MenuButtons[2].Text)",
+      "en": "Solar Array (4 Al, 3 Cu, 2 Be)"
+    },
+    {
+      "id": "msgC_069",
+      "kind": "spriggit",
+      "es": "Esclusa + Cuarto + Mesa industrial",
+      "context": "ElSecretoDeVasco_MsgRecipeMenu (MenuButtons[3].Text)",
+      "en": "Airlock + Hab + Industrial Workbench"
+    },
+    {
+      "id": "msgC_070",
+      "kind": "spriggit",
+      "es": "- Esclusa: 3 Aluminio + 2 Plomo + 3 Sellador.\n- Cuarto pequeño: 8 Aluminio + 6 Plomo + 4 Sellador.\n- Mesa de trabajo industrial: 4 Aluminio + 3 Hierro.\n(Nota: el Plomo ya lo produce tu propio extractor; el Sellador lo venden Amoli y Wen).\nTruco portátil: puedes construir una Mesa de trabajo industrial (4 Al + 3 Fe) en cualquier puesto futuro para fabricar piezas sobre la marcha sin regresar a La Logia.\n",
+      "context": "ElSecretoDeVasco_MsgRecipeRefugio (Description)",
+      "en": "- Airlock: 3 Aluminum + 2 Lead + 3 Sealant.\n- Small Hab: 8 Aluminum + 6 Lead + 4 Sealant.\n- Industrial Workbench: 4 Aluminum + 3 Iron.\n(Note: Lead is already produced by your own extractor; Sealant is sold by Amoli and Wen.)\nPortable tip: you can build an Industrial Workbench (4 Al + 3 Fe) at any future outpost to craft parts on the fly without returning to The Lodge.\n"
+    },
+    {
+      "id": "msgC_071",
+      "kind": "spriggit",
+      "es": "Esclusa + Cuarto + Mesa industrial\n",
+      "context": "ElSecretoDeVasco_MsgRecipeRefugio (Name)",
+      "en": "Airlock + Hab + Industrial Workbench\n"
+    },
+    {
+      "id": "msgC_072",
+      "kind": "spriggit",
+      "es": "Claves rápidas para sobrevivir y ganar cualquier combate espacial:\n- Energía (Cruceta): pon ESC (Escudos) al MÁXIMO siempre; baja MOTG (Motor gravitacional) a 0 en combate y reparte el resto entre armas y MOT.\n- Giro óptimo: mantén el acelerador en la franja blanca central para girar mucho más rápido.\n- Romper misiles: al sonar la alerta de fijación enemiga, pulsa [LS] (Impulsores) para cortar su bloqueo.\n- Reparar casco en vuelo: pulsa [RS] para consumir 1 Pieza de nave de tu bodega.\n- Fijar blanco y Modo de objetivos: apunta y pulsa [A]; si tienes la habilidad 'Sistemas de control de objetivos' (Tecnología), pulsa [X] al bloquear para dañar escudos o motores enemigos.\n- Consejo extra: en el edificio TAMS de Nueva Atlántida (Vanguardia) tienes un simulador de vuelo gratuito para practicar sin riesgo y subir el desafío de Pilotaje.\n",
+      "context": "ElSecretoDeVasco_MsgShipCombatGuide (Description)",
+      "en": "Quick tips to survive and win any space combat:\n- Power (D-Pad): always keep SHD (Shields) at MAX; drop GRV (Grav Drive) to 0 in combat and split the rest between weapons and ENG.\n- Optimal turning: keep your throttle in the central white bar to turn much faster.\n- Break missile locks: when the enemy lock-on alert sounds, press [LS] (Boost) to break their lock.\n- Repair hull in flight: press [RS] to consume 1 Ship Part from your cargo hold.\n- Lock target and Targeting Mode: aim and press [A]; if you have the 'Targeting Control Systems' skill (Tech), press [X] while locked on to damage enemy shields or engines.\n- Extra tip: in the MAST building in New Atlantis (UC Vanguard) there is a free flight simulator to practice risk-free and level up your Piloting challenge.\n"
+    },
+    {
+      "id": "msgC_073",
+      "kind": "spriggit",
+      "es": "Guía Táctica de Combate Espacial (Vasco)\n",
+      "context": "ElSecretoDeVasco_MsgShipCombatGuide (Name)",
+      "en": "Tactical Space Combat Guide (Vasco)\n"
+    },
+    {
+      "id": "msgC_074",
+      "kind": "spriggit",
+      "es": "Vasco ha certificado tu manejo de la Galileo III en combate espacial.\n\nPreparación completada:\n- Galileo III (Clase A) con escudos +50 % y armas +35 %\n- Enlace comercial por radio activo en tu Transceptor (compra y venta con límite diario)\n- Casco y escudos al 100 % + 5 Piezas de nave repuestas\n- +500 XP y +3.000 créditos de entrenamiento\n\nYa puedes emprender la ruta hacia Andraphon (Sistema Narion).\n",
+      "context": "ElSecretoDeVasco_MsgShipComplete (Description)",
+      "en": "Vasco has certified your handling of the Galileo III in space combat.\n\nPreparation complete:\n- Galileo III (Class A) with +50% shields and +35% weapons\n- Radio trade link active in your Transceiver (buy and sell with daily limit)\n- Hull and shields at 100% + 5 Ship Parts restocked\n- +500 XP and +3,000 training credits\n\nYou can now set course for Andraphon (Narion System).\n"
+    },
+    {
+      "id": "msgC_075",
+      "kind": "spriggit",
+      "es": "Protocolo Naval Completado — Galileo III Certificada\n",
+      "context": "ElSecretoDeVasco_MsgShipComplete (Name)",
+      "en": "Naval Protocol Complete - Galileo III Certified\n"
+    },
+    {
+      "id": "msgC_076",
+      "kind": "spriggit",
+      "es": "Rumbo a Narion",
+      "context": "ElSecretoDeVasco_MsgShipComplete (MenuButtons[0].Text)",
+      "en": "Set course for Narion"
+    },
+    {
+      "id": "msgC_077",
+      "kind": "spriggit",
+      "es": "Traspaso completado en la plataforma de Gagarin Landing:\n- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n- Bodega: 10 Piezas de nave cargadas (tu Frontier sigue guardada en tu flota)\n- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\nSube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco.\n",
+      "context": "ElSecretoDeVasco_MsgShipDelivered (Description)",
+      "en": "Handover complete on the Gagarin Landing pad:\n- Active ship: Galileo III (Class A, reinforced armor and weapons)\n- Cargo hold: 10 Ship Parts loaded (your Frontier remains stored in your fleet)\n- Stroud-Eklund radio trade link activated in your Transceiver (automatic missing-item orders and daily-limit buy/sell store)\n\nBoard the Galileo III and travel to the uninhabited orbit of Olivas (Alpha Centauri, no UC patrols) to complete the 3 Vasco-guided combat drills.\n"
+    },
+    {
+      "id": "msgC_078",
+      "kind": "spriggit",
+      "es": "¡Galileo III de Stroud-Eklund operativa!\n",
+      "context": "ElSecretoDeVasco_MsgShipDelivered (Name)",
+      "en": "Stroud-Eklund Galileo III operational!\n"
+    },
+    {
+      "id": "msgC_079",
+      "kind": "spriggit",
+      "es": "Entendido (subir a la nave)",
+      "context": "ElSecretoDeVasco_MsgShipDelivered (MenuButtons[0].Text)",
+      "en": "Understood (board ship)"
+    },
+    {
+      "id": "msgC_080",
+      "kind": "spriggit",
+      "es": "Walter Stroud y Barrett dejaron reservada en Gagarin Landing una corbeta comercial blindada Galileo III (Clase A, sin requisito de Pilotaje) para las rutas interestelares.\n\nIncluye el Refuerzo Táctico de Constelación:\n- Escudos reforzados (+50 % capacidad)\n- Armamento potenciado (+35 % daño)\n- 10 Piezas de nave cargadas en bodega\n\nTu nave actual (Frontier) quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?\n",
+      "context": "ElSecretoDeVasco_MsgShipHandoverPrompt (Description)",
+      "en": "Walter Stroud and Barrett reserved an armored commercial Galileo III Corvette (Class A, no Piloting requirement) at Gagarin Landing for interstellar routes.\n\nIncludes Constellation Tactical Reinforcement:\n- Reinforced shields (+50% capacity)\n- Boosted weaponry (+35% damage)\n- 10 Ship Parts loaded in cargo\n\nYour current ship (Frontier) will remain safely stored in your fleet. Confirm delivery on the landing pad now?\n"
+    },
+    {
+      "id": "msgC_081",
+      "kind": "spriggit",
+      "es": "Hangar Stroud-Eklund (Gagarin) — Traspaso de Galileo III\n",
+      "context": "ElSecretoDeVasco_MsgShipHandoverPrompt (Name)",
+      "en": "Stroud-Eklund Hangar (Gagarin) - Galileo III Handover\n"
+    },
+    {
+      "id": "msgC_082",
+      "kind": "spriggit",
+      "es": "Recibir Galileo III en la plataforma ahora",
+      "context": "ElSecretoDeVasco_MsgShipHandoverPrompt (MenuButtons[0].Text)",
+      "en": "Receive Galileo III on the pad now"
+    },
+    {
+      "id": "msgC_083",
+      "kind": "spriggit",
+      "es": "Esperar un momento",
+      "context": "ElSecretoDeVasco_MsgShipHandoverPrompt (MenuButtons[1].Text)",
+      "en": "Wait a moment"
+    },
+    {
+      "id": "msgC_084",
+      "kind": "spriggit",
+      "es": "Las órbitas de Gagarin y Jemison están patrulladas por naves de las Colonias Unidas (CU), que intervienen en el combate y estropean las prácticas.\n\nAbre el Mapa Estelar y viaja a la órbita despoblada de Olivas (o Bondar / Zamka, en este mismo sistema Alfa Centauri, sin salto gravitacional). En cuanto llegues a una órbita despejada, Vasco iniciará la práctica automáticamente.\n",
+      "context": "ElSecretoDeVasco_MsgShipLeaveUCOrbit (Description)",
+      "en": "The orbits of Gagarin and Jemison are patrolled by United Colonies (UC) ships, which intervene in combat and disrupt the drills.\n\nOpen the Star Map and travel to the uninhabited orbit of Olivas (or Bondar / Zamka, in this same Alpha Centauri system, with no grav jump required). As soon as you reach a clear orbit, Vasco will start the drill automatically.\n"
+    },
+    {
+      "id": "msgC_085",
+      "kind": "spriggit",
+      "es": "Órbita patrullada por la CU — Viaja a Olivas\n",
+      "context": "ElSecretoDeVasco_MsgShipLeaveUCOrbit (Name)",
+      "en": "UC-Patrolled Orbit - Travel to Olivas\n"
+    },
+    {
+      "id": "msgC_086",
+      "kind": "spriggit",
+      "es": "Primero debes viajar a Gagarin Landing y recoger tu Galileo III. Después podrás completar u omitir las prácticas de combate desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgShipMustClaimFirst (Description)",
+      "en": "You must first travel to Gagarin Landing and claim your Galileo III. Afterwards you can complete or skip the combat drills from the Transceiver.\n"
+    },
+    {
+      "id": "msgC_087",
+      "kind": "spriggit",
+      "es": "Recoge primero la Galileo III\n",
+      "context": "ElSecretoDeVasco_MsgShipMustClaimFirst (Name)",
+      "en": "Claim the Galileo III first\n"
+    },
+    {
+      "id": "msgC_088",
+      "kind": "spriggit",
+      "es": "Para transferir la Galileo III en la plataforma sin incidencias, aterriza primero en Gagarin Landing (planeta Gagarin, Alfa Centauri) y sal al exterior de tu nave antes de confirmar la entrega.\n",
+      "context": "ElSecretoDeVasco_MsgShipNeedExterior (Description)",
+      "en": "To transfer the Galileo III on the landing pad smoothly, first land at Gagarin Landing (planet Gagarin, Alpha Centauri) and step outside your ship before confirming delivery.\n"
+    },
+    {
+      "id": "msgC_089",
+      "kind": "spriggit",
+      "es": "Sal a la plataforma de Gagarin Landing\n",
+      "context": "ElSecretoDeVasco_MsgShipNeedExterior (Name)",
+      "en": "Step out onto the Gagarin Landing pad\n"
+    },
+    {
+      "id": "msgC_090",
+      "kind": "spriggit",
+      "es": "Galileo III lista en órbita despejada (sin patrullas de la CU) para la práctica %.0f de 3.\n\nAntes de empezar, recuerda:\n- Cruceta: lleva ESC al máximo y deja MOTG a 0.\n- Velocidad en la franja blanca central para girar mejor.\n- Pulsa [LS] (Impulsores) si fijan un misil y [RS] si necesitas reparar el casco con Piezas de nave.\n",
+      "context": "ElSecretoDeVasco_MsgShipReadyWave (Description)",
+      "en": "Galileo III ready in clear orbit (no UC patrols) for drill %.0f of 3.\n\nBefore starting, remember:\n- D-Pad: set SHD to max and drop GRV to 0.\n- Keep throttle in the central white bar for better turning.\n- Press [LS] (Boost) if a missile locks on, and [RS] if you need to repair the hull with Ship Parts.\n"
+    },
+    {
+      "id": "msgC_091",
+      "kind": "spriggit",
+      "es": "Órbita Despejada — Práctica de Combate %.0f / 3\n",
+      "context": "ElSecretoDeVasco_MsgShipReadyWave (Name)",
+      "en": "Clear Orbit - Combat Drill %.0f / 3\n"
+    },
+    {
+      "id": "msgC_092",
+      "kind": "spriggit",
+      "es": "Iniciar práctica ahora",
+      "context": "ElSecretoDeVasco_MsgShipReadyWave (MenuButtons[0].Text)",
+      "en": "Start drill now"
+    },
+    {
+      "id": "msgC_093",
+      "kind": "spriggit",
+      "es": "Ver guía de controles",
+      "context": "ElSecretoDeVasco_MsgShipReadyWave (MenuButtons[1].Text)",
+      "en": "View controls guide"
+    },
+    {
+      "id": "msgC_094",
+      "kind": "spriggit",
+      "es": "Esperar (iniciar luego desde el Transceptor)",
+      "context": "ElSecretoDeVasco_MsgShipReadyWave (MenuButtons[2].Text)",
+      "en": "Wait (start later from the Transceiver)"
+    },
+    {
+      "id": "msgC_095",
+      "kind": "spriggit",
+      "es": "Antes de saltar a Narion debes recoger la corbeta Galileo III reservada por Walter Stroud en Alfa Centauri:\n1. Abre el Mapa Estelar y viaja a Gagarin Landing (planeta Gagarin, en Alfa Centauri).\n2. Sal de tu nave a la plataforma exterior y confirma la entrega con Vasco (o desde el Transceptor -> 'Acción: Reclamar Galileo III').\n3. Sube a la nueva Galileo III y viaja a la órbita despoblada de Olivas (o Bondar/Zamka, en Alfa Centauri, sin patrullas de la CU) para hacer las 3 prácticas de combate.\n",
+      "context": "ElSecretoDeVasco_MsgShipStepGagarin (Description)",
+      "en": "Before jumping to Narion, you must pick up the Galileo III Corvette reserved by Walter Stroud in Alpha Centauri:\n1. Open the Star Map and travel to Gagarin Landing (planet Gagarin, in Alpha Centauri).\n2. Step outside your ship onto the landing pad and confirm delivery with Vasco (or via the Transceiver -> 'Action: Claim Galileo III').\n3. Board the new Galileo III and travel to the uninhabited orbit of Olivas (or Bondar/Zamka, in Alpha Centauri, with no UC patrols) to complete the 3 combat drills.\n"
+    },
+    {
+      "id": "msgC_096",
+      "kind": "spriggit",
+      "es": "Protocolo Naval — Recoger Galileo III en Gagarin\n",
+      "context": "ElSecretoDeVasco_MsgShipStepGagarin (Name)",
+      "en": "Naval Protocol - Claim Galileo III at Gagarin\n"
+    },
+    {
+      "id": "msgC_097",
+      "kind": "spriggit",
+      "es": "Preparación previa al salto interestelar (Gagarin Landing -> Órbita):\n",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (Description)",
+      "en": "Pre-interstellar jump preparation (Gagarin Landing -> Orbit):\n"
+    },
+    {
+      "id": "msgC_098",
+      "kind": "spriggit",
+      "es": "Transceptor — Protocolo Naval (Galileo III)\n",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (Name)",
+      "en": "Transceiver - Naval Protocol (Galileo III)\n"
+    },
+    {
+      "id": "msgC_099",
+      "kind": "spriggit",
+      "es": "Ver objetivo y guía del paso actual",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (MenuButtons[0].Text)",
+      "en": "View objective and current step guide"
+    },
+    {
+      "id": "msgC_100",
+      "kind": "spriggit",
+      "es": "Acción: Reclamar Galileo III / Iniciar o reiniciar práctica",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (MenuButtons[2].Text)",
+      "en": "Action: Claim Galileo III / Start or restart drill"
+    },
+    {
+      "id": "msgC_101",
+      "kind": "spriggit",
+      "es": "Guía completa de combate espacial (controles)",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (MenuButtons[3].Text)",
+      "en": "Full space combat guide (controls)"
+    },
+    {
+      "id": "msgC_102",
+      "kind": "spriggit",
+      "es": "Omitir prácticas e ir ya a Narion (tras recibir nave)",
+      "context": "ElSecretoDeVasco_MsgShipTransceiverMenu (MenuButtons[4].Text)",
+      "en": "Skip drills and go to Narion now (after receiving ship)"
+    },
+    {
+      "id": "msgC_103",
+      "kind": "spriggit",
+      "es": "Habla con Vasco en La Logia para iniciar la directiva encriptada Protocolo Pionero.\n",
+      "context": "ElSecretoDeVasco_MsgStep10Detail (Description)",
+      "en": "Speak with Vasco at The Lodge to begin the encrypted Pioneer Protocol directive.\n"
+    },
+    {
+      "id": "msgC_104",
+      "kind": "spriggit",
+      "es": "Paso actual: La Logia\n",
+      "context": "ElSecretoDeVasco_MsgStep10Detail (Name)",
+      "en": "Current step: The Lodge\n"
+    },
+    {
+      "id": "msgC_105",
+      "kind": "spriggit",
+      "es": "Sube a tu nave en el Espaciopuerto, siéntate al mando [A] y despega [X] a la órbita de Jemison.\n(Marca el Transceptor de Constelación en Favoritos [Y] para abrirlo con la Cruceta).\n",
+      "context": "ElSecretoDeVasco_MsgStep20Detail (Description)",
+      "en": "Board your ship at the Spaceport, sit in the pilot seat [A], and take off [X] into Jemison orbit.\n(Add the Constellation Transceiver to Favorites [Y] to open it with the D-Pad).\n"
+    },
+    {
+      "id": "msgC_106",
+      "kind": "spriggit",
+      "es": "Paso actual: Despegar a órbita\n",
+      "context": "ElSecretoDeVasco_MsgStep20Detail (Name)",
+      "en": "Current step: Take off to orbit\n"
+    },
+    {
+      "id": "msgC_107",
+      "kind": "spriggit",
+      "es": "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\n",
+      "context": "ElSecretoDeVasco_MsgStep30Detail (Description)",
+      "en": "From Jemison orbit, open the Star Map and press [LB] to scan its mineral deposits.\n(On foot inside a city, the game does not show minerals or let you land in new areas).\n"
+    },
+    {
+      "id": "msgC_108",
+      "kind": "spriggit",
+      "es": "Paso actual: Escanear Jemison\n",
+      "context": "ElSecretoDeVasco_MsgStep30Detail (Name)",
+      "en": "Current step: Scan Jemison\n"
+    },
+    {
+      "id": "msgC_109",
+      "kind": "spriggit",
+      "es": "En el mapa escaneado de Jemison, selecciona con [A] una zona con PLOMO (Pb) fuera de Nueva Atlántida y pulsa [X] para aterrizar.\n",
+      "context": "ElSecretoDeVasco_MsgStep35Detail (Description)",
+      "en": "On the scanned map of Jemison, use [A] to select an area with LEAD (Pb) outside New Atlantis and press [X] to land.\n"
+    },
+    {
+      "id": "msgC_110",
+      "kind": "spriggit",
+      "es": "Paso actual: Aterrizar en Plomo\n",
+      "context": "ElSecretoDeVasco_MsgStep35Detail (Name)",
+      "en": "Current step: Land on Lead\n"
+    },
+    {
+      "id": "msgC_111",
+      "kind": "spriggit",
+      "es": "Sal de la nave, aléjate de la rampa y abre el escáner [LB].\n\nIMPORTANTE: NO hace falta buscar rocas sueltas (esas solo son para picar a mano). Los extractores usan las manchas grandes de color subterráneas del suelo.\n\nTruco infalible: pulsa [X] para llevar la baliza en la mano y camina mirando la lista de recursos disponibles arriba a la izquierda. En cuanto aparezca Plomo (Pb), pulsa [A] para fundar el puesto.\n",
+      "context": "ElSecretoDeVasco_MsgStep40Detail (Description)",
+      "en": "Exit your ship, walk away from the ramp, and open the Hand Scanner ([LB]).\n\nIMPORTANT: You do NOT need to look for loose rocks (those are only for hand mining). Extractors use the large colored underground resource patches on the ground.\n\nFoolproof tip: press [X] to hold the Outpost Beacon in hand and walk while watching the available resources list in the top left. As soon as Lead (Pb) appears, press [A] to place the outpost.\n"
+    },
+    {
+      "id": "msgC_112",
+      "kind": "spriggit",
+      "es": "Paso actual: Plantar la Baliza\n",
+      "context": "ElSecretoDeVasco_MsgStep40Detail (Name)",
+      "en": "Current step: Place the Outpost Beacon\n"
+    },
+    {
+      "id": "msgC_113",
+      "kind": "spriggit",
+      "es": "Pestaña Extractores ([LB]/[RB]) -> coloca un Extractor de Plomo sobre la veta con [A].\nCoste: 5 Hierro + 4 Aluminio + 2 Tungsteno.\nPulsa [Vista] para usar cámara aérea.\n",
+      "context": "ElSecretoDeVasco_MsgStep50Detail (Description)",
+      "en": "Extractors tab ([LB]/[RB]) -> place an Extractor - Lead on the deposit with [A].\nCost: 5 Iron + 4 Aluminum + 2 Tungsten.\nPress [View] to switch to Overhead View.\n"
+    },
+    {
+      "id": "msgC_114",
+      "kind": "spriggit",
+      "es": "Paso actual: Extractor de Plomo\n",
+      "context": "ElSecretoDeVasco_MsgStep50Detail (Name)",
+      "en": "Current step: Extractor - Lead\n"
+    },
+    {
+      "id": "msgC_115",
+      "kind": "spriggit",
+      "es": "Pestaña Energía ([LB]/[RB]) -> coloca 1 Matriz solar con [A].\nCoste: 4 Aluminio + 3 Cobre + 2 Berilio.\nAlimenta automáticamente todo el círculo sin cables.\n",
+      "context": "ElSecretoDeVasco_MsgStep60Detail (Description)",
+      "en": "Power tab ([LB]/[RB]) -> place 1 Solar Array with [A].\nCost: 4 Aluminum + 3 Copper + 2 Beryllium.\nIt automatically powers the entire outpost circle without wires.\n"
+    },
+    {
+      "id": "msgC_116",
+      "kind": "spriggit",
+      "es": "Paso actual: Matriz solar\n",
+      "context": "ElSecretoDeVasco_MsgStep60Detail (Name)",
+      "en": "Current step: Solar Array\n"
+    },
+    {
+      "id": "msgC_117",
+      "kind": "spriggit",
+      "es": "4 almacenes según estado: Sólido (minerales), Líquido (agua), Gas y Almacén: pequeño/mediano/grande (piezas fabricadas).\nEvita que el extractor se detenga al llenarse.\nPestaña Capacidad [LB]/[RB] -> Almacén: sólido [A] en terreno llano, cerca del extractor o de tu nave.\nCoste: 3 Marcos dinámicos + 6 Hierro + 5 Aluminio.\n",
+      "context": "ElSecretoDeVasco_MsgStep70Detail (Description)",
+      "en": "4 storage types by state: Solid (minerals), Liquid (water), Gas, and Warehouse - Small/Medium/Large (manufactured parts).\nPrevents the extractor from stopping when full.\nStorage tab [LB]/[RB] -> Storage - Solid [A] on flat ground, near the extractor or your ship.\nCost: 3 Adaptive Frames + 6 Iron + 5 Aluminum.\n"
+    },
+    {
+      "id": "msgC_118",
+      "kind": "spriggit",
+      "es": "Paso actual: Almacén: sólido\n",
+      "context": "ElSecretoDeVasco_MsgStep70Detail (Name)",
+      "en": "Current step: Storage - Solid\n"
+    },
+    {
+      "id": "msgC_119",
+      "kind": "spriggit",
+      "es": "Pulsa [B] (toque corto) para entrar en Modo Modificar.\nApunta al Extractor -> pulsa [RT] (Crear enlace de salida) -> apunta al Almacén: sólido -> pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgStep75Detail (Description)",
+      "en": "Press [B] (short tap) to enter Modify Mode.\nAim at the Extractor -> press [RT] (Create Output Link) -> aim at Storage - Solid -> press [A].\n"
+    },
+    {
+      "id": "msgC_120",
+      "kind": "spriggit",
+      "es": "Paso actual: Enlace de Salida\n",
+      "context": "ElSecretoDeVasco_MsgStep75Detail (Name)",
+      "en": "Current step: Output Link\n"
+    },
+    {
+      "id": "msgC_121",
+      "kind": "spriggit",
+      "es": "1. Estructuras -> coloca Esclusa (3 Al, 2 Pb, 3 Sellador) + acopla Cuarto pequeño (8 Al, 6 Pb, 4 Sellador).\n2. Entra dentro y en Artesanía pon una Mesa de trabajo industrial (4 Al, 3 Fe).\n\nTruco clave para futuras lunas: siempre que tengas los ingredientes (y 4 Al + 3 Fe para la mesa), puedes montar una Mesa industrial en cualquier puesto para fabricar Marcos dinámicos o Cables de ingravidez al instante sin viajar a Jemison.\n",
+      "context": "ElSecretoDeVasco_MsgStep80Detail (Description)",
+      "en": "1. Structures -> place Airlock (3 Al, 2 Pb, 3 Sealant) + snap Small Hab (8 Al, 6 Pb, 4 Sealant).\n2. Go inside and under Crafting place an Industrial Workbench (4 Al, 3 Fe).\n\nKey tip for future moons: whenever you have the ingredients (plus 4 Al + 3 Fe for the bench), you can build an Industrial Workbench at any outpost to craft Adaptive Frames or Zero Wire on the spot without traveling back to Jemison.\n"
+    },
+    {
+      "id": "msgC_122",
+      "kind": "spriggit",
+      "es": "Paso actual: Esclusa + Cuarto + Mesa\n",
+      "context": "ElSecretoDeVasco_MsgStep80Detail (Name)",
+      "en": "Current step: Airlock + Hab + Workbench\n"
+    },
+    {
+      "id": "msgC_123",
+      "kind": "spriggit",
+      "es": "- Plomo (Pb): %.0f   | Hierro (Fe): %.0f\n- Aluminio (Al): %.0f | Marcos Dinámicos: %.0f\n- Cobre (Cu): %.0f   | Berilio (Be): %.0f\n- Tungsteno (W): %.0f | Sellador: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgSupplyCheck (Description)",
+      "en": "- Lead (Pb): %.0f     | Iron (Fe): %.0f\n- Aluminum (Al): %.0f | Adaptive Frames: %.0f\n- Copper (Cu): %.0f   | Beryllium (Be): %.0f\n- Tungsten (W): %.0f | Sealant: %.0f\n"
+    },
+    {
+      "id": "msgC_124",
+      "kind": "spriggit",
+      "es": "Materiales (Inventario + Bodega Nave)\n",
+      "context": "ElSecretoDeVasco_MsgSupplyCheck (Name)",
+      "en": "Materials (Inventory + Ship Cargo)\n"
+    },
+    {
+      "id": "msgC_125",
+      "kind": "spriggit",
+      "es": "Enlace de campo activo (fíjalo en Favoritos [Y] -> Cruceta o tecla rápida para abrirlo en cualquier momento):\n",
+      "context": "ElSecretoDeVasco_MsgTransceiverMenu (Description)",
+      "en": "Active field link (add it to Favorites [Y] -> D-Pad or hotkey to open it anytime):\n"
+    },
+    {
+      "id": "msgC_126",
+      "kind": "spriggit",
+      "es": "Transceptor de Constelación (Vasco)\n",
+      "context": "ElSecretoDeVasco_MsgTransceiverMenu (Name)",
+      "en": "Constellation Transceiver (Vasco)\n"
+    },
+    {
+      "id": "msgC_127",
+      "kind": "spriggit",
+      "es": "Vasco ha regresado junto a tu posición.\n",
+      "context": "ElSecretoDeVasco_MsgVascoCalled (Description)",
+      "en": "Vasco has returned to your position.\n"
+    },
+    {
+      "id": "msgC_128",
+      "kind": "spriggit",
+      "es": "Vasco\n",
+      "context": "ElSecretoDeVasco_MsgVascoCalled (Name)",
+      "en": "Vasco\n"
+    },
+    {
+      "id": "msgC_129",
+      "kind": "spriggit",
+      "es": "Vasco está operando en modo exclusivo de misión para El secreto de Vasco.\nSus diálogos genéricos de Constelación están silenciados para evitar interferencias hasta completar este acto.\n",
+      "context": "ElSecretoDeVasco_MsgVascoMissionMenu (Description)",
+      "en": "Vasco is operating in dedicated quest mode for Vasco's Secret.\nHis generic Constellation dialogue is muted to prevent interference until this act is completed.\n"
+    },
+    {
+      "id": "msgC_130",
+      "kind": "spriggit",
+      "es": "Vasco — Protocolo Pionero (En misión)\n",
+      "context": "ElSecretoDeVasco_MsgVascoMissionMenu (Name)",
+      "en": "Vasco - Pioneer Protocol (On mission)\n"
+    },
+    {
+      "id": "msgC_131",
+      "kind": "spriggit",
+      "es": "Repetir instrucción actual (Voz de Vasco)",
+      "context": "ElSecretoDeVasco_MsgVascoMissionMenu (MenuButtons[0].Text)",
+      "en": "Repeat current instruction (Vasco voice)"
+    },
+    {
+      "id": "msgC_132",
+      "kind": "spriggit",
+      "es": "Abrir Transceptor (Estado, Materiales y Guías)",
+      "context": "ElSecretoDeVasco_MsgVascoMissionMenu (MenuButtons[1].Text)",
+      "en": "Open Transceiver (Status, Materials & Guides)"
+    },
+    {
+      "id": "msgC_133",
+      "kind": "spriggit",
+      "es": "Intercambiar equipo con Vasco (Inventario)",
+      "context": "ElSecretoDeVasco_MsgVascoMissionMenu (MenuButtons[2].Text)",
+      "en": "Trade gear with Vasco (Inventory)"
+    },
+    {
+      "id": "msgC_134",
+      "kind": "spriggit",
+      "es": "Se ha detectado una subrutina encriptada de Constelación en el núcleo de memoria de Vasco.\nElige cómo proceder:\n",
+      "context": "ElSecretoDeVasco_MsgVascoStartMenu (Description)",
+      "en": "An encrypted Constellation subroutine has been detected in Vasco's memory core.\nChoose how to proceed:\n"
+    },
+    {
+      "id": "msgC_135",
+      "kind": "spriggit",
+      "es": "Vasco - Protocolo Pionero (Encriptado)\n",
+      "context": "ElSecretoDeVasco_MsgVascoStartMenu (Name)",
+      "en": "Vasco - Pioneer Protocol (Encrypted)\n"
+    },
+    {
+      "id": "msgC_136",
+      "kind": "spriggit",
+      "es": "Escuchar la directiva encriptada de Vasco",
+      "context": "ElSecretoDeVasco_MsgVascoStartMenu (MenuButtons[0].Text)",
+      "en": "Listen to Vasco's encrypted directive"
+    },
+    {
+      "id": "msgC_137",
+      "kind": "spriggit",
+      "es": "Estamos en el taller del sótano de La Logia. ¿Quieres que repase cómo funcionan las mesas de trabajo y cómo fabricar los 3 Marcos Dinámicos?\n",
+      "context": "ElSecretoDeVasco_MsgVascoTallerMenu (Description)",
+      "en": "We are in The Lodge basement workshop. Would you like me to review how the workbenches work and how to craft the 3 Adaptive Frames?\n"
+    },
+    {
+      "id": "msgC_138",
+      "kind": "spriggit",
+      "es": "Vasco - Taller de Constelación\n",
+      "context": "ElSecretoDeVasco_MsgVascoTallerMenu (Name)",
+      "en": "Vasco - Constellation Workshop\n"
+    },
+    {
+      "id": "msgC_139",
+      "kind": "spriggit",
+      "es": "Explícame las mesas y los Marcos Dinámicos",
+      "context": "ElSecretoDeVasco_MsgVascoTallerMenu (MenuButtons[0].Text)",
+      "en": "Explain the workbenches and Adaptive Frames"
+    },
+    {
+      "id": "msgC_140",
+      "kind": "spriggit",
+      "es": "Ver receta y materiales actuales",
+      "context": "ElSecretoDeVasco_MsgVascoTallerMenu (MenuButtons[1].Text)",
+      "en": "View recipe and current materials"
+    },
+    {
+      "id": "pap_001",
+      "kind": "papyrus",
+      "es": "\"Vasco: Marcadores estelares de la Academia actualizados.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:406",
+      "en": "\"Vasco: Academy star markers updated.\""
+    },
+    {
+      "id": "pap_002",
+      "kind": "papyrus",
+      "es": "\"Gagarin (Geologia): \" + shownG + \" / 10 minerales\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1077",
+      "en": "\"Gagarin (Geology): \" + shownG + \" / 10 minerals\""
+    },
+    {
+      "id": "pap_003",
+      "kind": "papyrus",
+      "es": "\"Encargo Titan (Mineria): \" + iContractProg + \" / 10\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1098",
+      "en": "\"Titan Assignment (Mining): \" + iContractProg + \" / 10\""
+    },
+    {
+      "id": "pap_004",
+      "kind": "papyrus",
+      "es": "\"Vasco te entrega una pistola Eon de practicas para el taller.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1191",
+      "en": "\"Vasco gives you a practice Eon pistol for the workshop.\""
+    },
+    {
+      "id": "pap_005",
+      "kind": "papyrus",
+      "es": "\"Materiales de taller completos: regresa al sotano de La Logia.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1218",
+      "en": "\"Workshop materials complete: return to The Lodge basement.\""
+    },
+    {
+      "id": "pap_006",
+      "kind": "papyrus",
+      "es": "\"Hierro y Aluminio listos: fabrica los Marcos dinamicos en La Logia o tu puesto.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1254",
+      "en": "\"Iron and Aluminum ready: craft the Adaptive Frames at The Lodge or your outpost.\""
+    },
+    {
+      "id": "pap_007",
+      "kind": "papyrus",
+      "es": "\"Gagarin: escanea 6 muestras (flora/fauna/vetas) y mina 10 minerales.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1282",
+      "en": "\"Gagarin: scan 6 samples (flora/fauna/deposits) and mine 10 minerals.\""
+    },
+    {
+      "id": "pap_008",
+      "kind": "papyrus",
+      "es": "\"Sistema Sol: abre el Mapa Estelar y escanea 3 cuerpos (Luna, Marte, Titan) [LB].\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1286",
+      "en": "\"Sol System: open the Star Map and scan 3 bodies (Luna, Mars, Titan) [LB].\""
+    },
+    {
+      "id": "pap_009",
+      "kind": "papyrus",
+      "es": "\"Sistema Narion: escanea 2 cuerpos desde orbita (Andraphon, Kreet) [LB].\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1289",
+      "en": "\"Narion System: scan 2 bodies from orbit (Andraphon, Kreet) [LB].\""
+    },
+    {
+      "id": "pap_010",
+      "kind": "papyrus",
+      "es": "\"Sistema Cheyenne: escanea 3 cuerpos desde orbita (Akila, Montara Luna, Codos).\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1296",
+      "en": "\"Cheyenne System: scan 3 bodies from orbit (Akila, Montara Luna, Codos).\""
+    },
+    {
+      "id": "pap_011",
+      "kind": "papyrus",
+      "es": "\"Luna Titan: extrae 10 minerales (Ti, W, Pb, Agua) o escanea vetas.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1299",
+      "en": "\"Moon Titan: extract 10 minerals (Ti, W, Pb, Water) or scan deposits.\""
+    },
+    {
+      "id": "pap_012",
+      "kind": "papyrus",
+      "es": "\"Gagarin (Sondeo): \" + iScanCount + \" / 6 muestras\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1310",
+      "en": "\"Gagarin (Survey): \" + iScanCount + \" / 6 samples\""
+    },
+    {
+      "id": "pap_013",
+      "kind": "papyrus",
+      "es": "\"Vasco: La Practica 1 esta marcada en Gagarin (Alfa Centauri).\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1319",
+      "en": "\"Vasco: Practice 1 is marked on Gagarin (Alpha Centauri).\""
+    },
+    {
+      "id": "pap_014",
+      "kind": "papyrus",
+      "es": "\"Encargo Titan (Sondeo): \" + iContractProg + \" / 10\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1327",
+      "en": "\"Titan Assignment (Survey): \" + iContractProg + \" / 10\""
+    },
+    {
+      "id": "pap_015",
+      "kind": "papyrus",
+      "es": "\"Vasco: Este encargo esta marcado en la luna Titan (Sistema Sol).\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1333",
+      "en": "\"Vasco: This assignment is marked on moon Titan (Sol System).\""
+    },
+    {
+      "id": "pap_016",
+      "kind": "papyrus",
+      "es": "\"Gagarin (Geologia): \" + shown + \" / 10 minerales\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1352",
+      "en": "\"Gagarin (Geology): \" + shown + \" / 10 minerals\""
+    },
+    {
+      "id": "pap_017",
+      "kind": "papyrus",
+      "es": "\"Gagarin (Muestra organica): \" + iScanCount + \" / 6\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1361",
+      "en": "\"Gagarin (Organic sample): \" + iScanCount + \" / 6\""
+    },
+    {
+      "id": "pap_018",
+      "kind": "papyrus",
+      "es": "\"Lote industrial (Marcos dinamicos): \" + shownBatch + \" / 20\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1378",
+      "en": "\"Industrial batch (Adaptive Frames): \" + shownBatch + \" / 20\""
+    },
+    {
+      "id": "pap_019",
+      "kind": "papyrus",
+      "es": "\"Encargo Taller (La Logia): \" + iContractProg + \" / 15\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1402",
+      "en": "\"Workshop Assignment (The Lodge): \" + iContractProg + \" / 15\""
+    },
+    {
+      "id": "pap_020",
+      "kind": "papyrus",
+      "es": "\"Sistema Sol: escanea 3 cuerpos desde orbita (Luna, Marte, Titan) [LB].\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1418",
+      "en": "\"Sol System: scan 3 bodies from orbit (Luna, Mars, Titan) [LB].\""
+    },
+    {
+      "id": "pap_021",
+      "kind": "papyrus",
+      "es": "\"Sistema Cheyenne: escanea 3 cuerpos (Akila, Montara Luna, Codos) [LB].\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1425",
+      "en": "\"Cheyenne System: scan 3 bodies (Akila, Montara Luna, Codos) [LB].\""
+    },
+    {
+      "id": "pap_022",
+      "kind": "papyrus",
+      "es": "\"Sistema Sol (Escaneo orbital): \" + iSolScans + \" / 3 cuerpos\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1445",
+      "en": "\"Sol System (Orbital scan): \" + iSolScans + \" / 3 bodies\""
+    },
+    {
+      "id": "pap_023",
+      "kind": "papyrus",
+      "es": "\"Sistema Narion (Escaneo orbital): \" + iNarionScans + \" / 2 cuerpos\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1456",
+      "en": "\"Narion System (Orbital scan): \" + iNarionScans + \" / 2 bodies\""
+    },
+    {
+      "id": "pap_024",
+      "kind": "papyrus",
+      "es": "\"Vasco: Practica 2 requiere escanear 3 cuerpos en Sol y 2 en Narion.\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1467",
+      "en": "\"Vasco: Practice 2 requires scanning 3 bodies in Sol and 2 in Narion.\""
+    },
+    {
+      "id": "pap_025",
+      "kind": "papyrus",
+      "es": "\"Encargo Cheyenne (Orbital): \" + iContractProg + \" / 3\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1472",
+      "en": "\"Cheyenne Assignment (Orbital): \" + iContractProg + \" / 3\""
+    },
+    {
+      "id": "pap_026",
+      "kind": "papyrus",
+      "es": "\"Vasco: Este encargo orbital esta marcado en el sistema Cheyenne (Akila).\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1478",
+      "en": "\"Vasco: This orbital assignment is marked in the Cheyenne system (Akila).\""
+    },
+    {
+      "id": "pap_027",
+      "kind": "papyrus",
+      "es": "\"Talleres (Armas/Equipo): \" + iWeaponModCount + \" / 2\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1504",
+      "en": "\"Workbenches (Weapons/Gear): \" + iWeaponModCount + \" / 2\""
+    },
+    {
+      "id": "pap_028",
+      "kind": "papyrus",
+      "es": "\"Talleres (Traje/Farmacia): 1 / 1\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1512",
+      "en": "\"Workbenches (Spacesuit/Pharma): 1 / 1\""
+    },
+    {
+      "id": "pap_029",
+      "kind": "papyrus",
+      "es": "\"Lote industrial (Marcos dinamicos): \" + iBatchCraftCount + \" / 20\"",
+      "context": "ElSecretoDeVasco_AcademyController.psc:1552",
+      "en": "\"Industrial batch (Adaptive Frames): \" + iBatchCraftCount + \" / 20\""
+    },
+    {
+      "id": "pap_030",
+      "kind": "papyrus",
+      "es": "\"Defensas detectadas, pero falta energía en Andraphon: añade un generador para activar las torretas.\"",
+      "context": "ElSecretoDeVasco_Act3Controller.psc:815",
+      "en": "\"Defenses detected, but power is lacking on Andraphon: add a generator to activate the turrets.\""
+    },
+    {
+      "id": "pap_031",
+      "kind": "papyrus",
+      "es": "\"Sistema Narion: abre el Mapa Estelar -> planeta Sumati -> luna Andraphon.\"",
+      "context": "ElSecretoDeVasco_Act3Controller.psc:911",
+      "en": "\"Narion System: open the Star Map -> planet Sumati -> moon Andraphon.\""
+    },
+    {
+      "id": "pap_032",
+      "kind": "papyrus",
+      "es": "\"Esa estructura ya está contada (\" + PlacedStructureBases.Length + \" / 5): elige otro modelo de la pestaña Estructuras.\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:448",
+      "en": "\"That structure is already counted (\" + PlacedStructureBases.Length + \" / 5): choose another model from the Structures tab.\""
+    },
+    {
+      "id": "pap_033",
+      "kind": "papyrus",
+      "es": "\"Hábitat Andraphon (Desafío Rango 2): \" + countNow + \" / 5 estructuras distintas (+75 EXP)\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:455",
+      "en": "\"Andraphon Habitat (Rank 2 Challenge): \" + countNow + \" / 5 distinct structures (+75 XP)\""
+    },
+    {
+      "id": "pap_034",
+      "kind": "papyrus",
+      "es": "\"Consejo: te faltan materiales del kit de hábitat; abre el Transceptor para pedirlos por radio.\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:579",
+      "en": "\"Tip: you are missing habitat kit materials; open the Transceiver to order them by radio.\""
+    },
+    {
+      "id": "pap_035",
+      "kind": "papyrus",
+      "es": "\"Ese módulo no es de la pestaña 'Estructuras' (progreso: \" + countNow + \" / 5).\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:846",
+      "en": "\"That module is not from the 'Structures' tab (progress: \" + countNow + \" / 5).\""
+    },
+    {
+      "id": "pap_036",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 1/3 (Industria): \" + iContractProg + \" / 10\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:855",
+      "en": "\"XP Assignment 1/3 (Industry): \" + iContractProg + \" / 10\""
+    },
+    {
+      "id": "pap_037",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 1/3 (Taller): \" + iContractProg + \" / 10\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:869",
+      "en": "\"XP Assignment 1/3 (Workshop): \" + iContractProg + \" / 10\""
+    },
+    {
+      "id": "pap_038",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 2/3 (Escaneo): \" + iContractProg + \" / 4\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:880",
+      "en": "\"XP Assignment 2/3 (Scanning): \" + iContractProg + \" / 4\""
+    },
+    {
+      "id": "pap_039",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 2/3 (Escaneo estelar): \" + iContractProg + \" / 4\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:891",
+      "en": "\"XP Assignment 2/3 (Star scanning): \" + iContractProg + \" / 4\""
+    },
+    {
+      "id": "pap_040",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 3/3 (Extracción): \" + iContractProg + \" / 12\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:919",
+      "en": "\"XP Assignment 3/3 (Extraction): \" + iContractProg + \" / 12\""
+    },
+    {
+      "id": "pap_041",
+      "kind": "papyrus",
+      "es": "\"Encargo EXP 3/3 (Combate): \" + iContractProg + \" / 12\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:934",
+      "en": "\"XP Assignment 3/3 (Combat): \" + iContractProg + \" / 12\""
+    },
+    {
+      "id": "pap_042",
+      "kind": "papyrus",
+      "es": "\"Ya estás en la Fase 2 (encargos EXP y Rango 2).\"",
+      "context": "ElSecretoDeVasco_Rank2Controller.psc:1108",
+      "en": "\"You are already in Phase 2 (XP assignments and Rank 2).\""
+    },
+    {
+      "id": "pap_043",
+      "kind": "papyrus",
+      "es": "\"Vasco: Incidente de prácticas en órbita anulado — recompensa y alerta de la CU eliminadas.\"",
+      "context": "ElSecretoDeVasco_ShipController.psc:131",
+      "en": "\"Vasco: Orbit drill incident cleared - bounty and UC alert removed.\""
+    },
+    {
+      "id": "pap_044",
+      "kind": "papyrus",
+      "es": "\"Viaja a la órbita de Olivas (Alfa Centauri) para iniciar la práctica de combate.\"",
+      "context": "ElSecretoDeVasco_ShipController.psc:1160",
+      "en": "\"Travel to Olivas orbit (Alpha Centauri) to begin the combat drill.\""
+    },
+    {
+      "id": "msgC_120",
+      "kind": "spriggit",
+      "es": "Enlace comercial cifrado Stroud-Eklund — Nivel Pionero Completo (compra y venta desde cualquier planeta u órbita).\n\nFondos disponibles del comerciante hoy: %.0f / 11.000 cr. (límite diario; reposición cada 24 h UT).\n\n- Tienda por radio — COMPRAR: catálogo diario ampliado con materiales, kits de reparación, munición (todos los calibres) y curación (botiquines, kits de trauma y curas), con reposición cada 24 h UT.\n- Tienda por radio — VENDER: abre directamente en modo Venta (tu inventario personal y la bodega de la nave con [LB], hasta agotar los créditos diarios).\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenuUnlocked (Description)",
+      "en": "Encrypted Stroud-Eklund trade link - Full Pioneer Tier (buy and sell from any planet or orbit).\n\nVendor credits available today: %.0f / 11,000 cr. (daily limit; restocks every 24h UT).\n\n- Radio store - BUY: expanded daily catalog with materials, repair kits, ammo (all calibers), and healing supplies (med packs, trauma packs, and cures), restocked every 24h UT.\n- Radio store - SELL: opens directly in Sell mode (your personal inventory and ship cargo with [LB], up to the daily credit limit).\n"
+    },
+    {
+      "id": "msgC_121",
+      "kind": "spriggit",
+      "es": "Logística Comercial por Radio — Galileo III (Suministro Táctico)\n",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenuUnlocked (Name)",
+      "en": "Radio Trade Logistics - Galileo III (Tactical Supply)\n"
+    },
+    {
+      "id": "msgC_122",
+      "kind": "spriggit",
+      "es": "Tienda por radio — COMPRAR (recursos, munición y curación)",
+      "context": "ElSecretoDeVasco_MsgRadioTradeMenuUnlocked (MenuButtons[0].Text)",
+      "en": "Radio store - BUY (resources, ammo & healing)"
+    },
+    {
+      "id": "pap_045",
+      "kind": "papyrus",
+      "es": "\"Suministro táctico desbloqueado en el Transceptor: munición y curación disponibles.\"",
+      "context": "ElSecretoDeVasco_Act3Controller.psc:217",
+      "en": "\"Tactical supply unlocked on the Transceiver: ammo and healing now available.\""
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+FormKey: 000E09:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoA3PuestoTripulacion
+FormVersion: 582
+Quest: 000825:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000E59:ElSecretoDeVasco.esm

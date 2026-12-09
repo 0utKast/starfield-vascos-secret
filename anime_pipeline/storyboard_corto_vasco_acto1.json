@@ -1,0 +1,808 @@
+{
+  "project": "El Secreto de Vasco / Vasco's Secret — Corto Animado 4K (Acto I)",
+  "style_prefix": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography.",
+  "videos": {
+    "V1": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 10-19-47-309.mp4",
+    "V2": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 10-48-30-622.mp4",
+    "V3": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 12-36-30-397.mp4",
+    "V4": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 13-17-59-264.mp4",
+    "V5": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 13-21-45-510.mp4",
+    "V6": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 13-54-45-218.mp4",
+    "V7": "C:\\Users\\educa\\Documents\\Bandicam\\Starfield 2026-12-08 14-15-09-030.mp4"
+  },
+  "characters": [
+    {
+      "id": "char_vasco",
+      "filename": "char_vasco.png",
+      "name": "Vasco (Modelo A · Canon Busto)",
+      "source_type": "extract_flow_canon",
+      "flow_video": "03_CLIPS_FLOW/Robot_and_pilot_in_lodge_d5cb27fe.mp4",
+      "ts": 10.5,
+      "crop": [
+        0.51,
+        0.03,
+        0.99,
+        0.98
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "erase_boxes": [],
+      "gamma": 1.0,
+      "seed": 510101,
+      "char_lock": "non-humanoid industrial Model A robot Vasco, dark crimson-red rectangular sensor head, twin black antennas, single glowing amber eye, wide white boxy chest",
+      "scene_hint": "Veo-native close-up canonical bust of Vasco inside Constellation Lodge",
+      "desc": "Referencia principal de rostro/sensor/torso extraída directamente de Robot_and_pilot_in_lodge_d5cb27fe.mp4 (t=10.5s): cabezal rojo carmesí rectangular, doble antena negra, lente ámbar único y torso blanco ancho."
+    },
+    {
+      "id": "char_vasco_fullbody",
+      "filename": "char_vasco_fullbody.png",
+      "name": "Vasco (Modelo A · Cuerpo Completo)",
+      "source_type": "extract_flow_canon",
+      "flow_video": "03_CLIPS_FLOW/Robot_and_pilot_in_lodge_d5cb27fe.mp4",
+      "ts": 1.5,
+      "crop": [
+        0.51,
+        0.14,
+        0.89,
+        0.98
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "erase_boxes": [],
+      "gamma": 1.0,
+      "seed": 510107,
+      "char_lock": "full-body non-humanoid Model A robot Vasco, dark crimson rectangular head, wide white boxy chest, tall exposed mechanical legs",
+      "scene_hint": "Veo-native full-body standing proportion reference of Vasco from Lodge scene",
+      "desc": "Referencia secundaria de cuerpo entero extraída de Robot_and_pilot_in_lodge_d5cb27fe.mp4 (t=1.5s) para planos amplios de Jemison (S07, S08, S09)."
+    },
+    {
+      "id": "char_captain_mk1",
+      "filename": "char_captain_mk1.png",
+      "name": "Capitán Outkast (Traje Mk I · Acto I)",
+      "source": "V1",
+      "ts": 1103.0,
+      "crop": [
+        0.24,
+        0.14,
+        0.64,
+        0.8
+      ],
+      "anchor": [
+        0.42,
+        0.45
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.0,
+          0.4,
+          0.22
+        ],
+        [
+          0.0,
+          0.82,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.14,
+      "seed": 510102,
+      "char_lock": "space explorer wearing white round Mk I helmet, clear glass visor, dark red-striped armored spacesuit, Constellation backpack",
+      "scene_hint": "standing heroically beside Frontier landing gear under frosty twilight sky, theatrical anime character sheet",
+      "desc": "Piloto pionero en el Acto I: casco espacial blanco redondeado Mk I con visor transparente y traje oscuro con franjas rojas de Constelación."
+    },
+    {
+      "id": "char_captain_antixeno",
+      "filename": "char_captain_antixeno.png",
+      "name": "Capitán Outkast (Blindaje UC AntiXeno · Actos II–IV)",
+      "source": "V1",
+      "ts": 1512.0,
+      "crop": [
+        0.2,
+        0.16,
+        0.62,
+        0.77
+      ],
+      "anchor": [
+        0.36,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.12,
+      "seed": 510103,
+      "char_lock": "space explorer wearing crimson tactical helmet, sealed dark visor, heavy charcoal red-striped UC AntiXeno armor",
+      "scene_hint": "standing heroically on snowy Kurtz moon plains, theatrical sci-fi anime character sheet",
+      "desc": "Evolución táctica a partir del Acto II: casco blindado carmesí sellado y armadura pesada carbón con franjas rojas UC AntiXeno."
+    },
+    {
+      "id": "char_gideon",
+      "filename": "char_gideon.png",
+      "name": "Gideon Aker (Especialista de Tripulación)",
+      "source": "V6",
+      "ts": 619.0,
+      "crop": [
+        0.35,
+        0.1,
+        0.68,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.36
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.8,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.2,
+      "seed": 510104,
+      "char_lock": "clean-shaven young olive-skinned man, short dark combed hair, blue-grey utility jacket over brown collar, determined eyes",
+      "scene_hint": "warm illuminated New Atlantis Viewport bar portrait, crisp anime cel shading",
+      "desc": "Veterano especialista en armamento y navegación reclutado en The Viewport para comandar la defensa y logística de Andraphon."
+    },
+    {
+      "id": "char_galileo3",
+      "filename": "char_galileo3.png",
+      "name": "Corbeta Galileo III",
+      "source": "V5",
+      "ts": 741.0,
+      "crop": [
+        0.14,
+        0.12,
+        0.86,
+        0.86
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.86,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.18,
+      "seed": 510105,
+      "char_lock": "heavy angular white-grey and dark-slate Constellation explorer starship Galileo III, armored hull thrusters",
+      "scene_hint": "cruising among asteroid boulders in deep orbital space, crisp theatrical space anime sheet",
+      "desc": "Corbeta de aprovisionamiento blindada oculta por Walter Stroud en el hangar privado de Gagarin para el salto hacia Narion."
+    },
+    {
+      "id": "char_raider",
+      "filename": "char_raider.png",
+      "name": "Asaltante de la Flota Carmesí",
+      "source": "V7",
+      "ts": 612.0,
+      "crop": [
+        0.38,
+        0.55,
+        0.56,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "erase_boxes": [],
+      "strength": 0.46,
+      "control": 0.72,
+      "gamma": 1.48,
+      "seed": 510106,
+      "char_lock": "hostile Crimson Fleet space pirate in crimson and black horned tactical helmet, scavenged armor, laser rifle",
+      "scene_hint": "nocturnal rocky Andraphon moon perimeter laser skirmish, anime cel-shaded character sheet",
+      "desc": "Escuadrón pirata de la Flota Carmesí que rastrea el enlace de Helio-3 hasta Andraphon en el clímax del Acto IV."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "S01",
+      "batch": 1,
+      "act": "Opening · La Logia",
+      "title_es": "La subrutina silenciosa sellada antes de Vectera",
+      "source": "V1",
+      "ts": 23.0,
+      "crop": [
+        0.16,
+        0.12,
+        0.8,
+        0.75
+      ],
+      "anchor": [
+        0.5,
+        0.42
+      ],
+      "erase_boxes": [
+        [
+          0.52,
+          0.12,
+          1.0,
+          0.32
+        ],
+        [
+          0.0,
+          0.78,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.24,
+      "strength": null,
+      "control": null,
+      "seed": 520101,
+      "scene_hint": "warm mahogany Constellation Lodge hall, golden light shafts, dusty starfaring interior",
+      "ip_char": "char_vasco.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520111,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_vasco.png",
+        "char_captain_mk1.png"
+      ],
+      "gameplay_cue_es": "Plano cinematográfico de apertura (título «EL SECRETO DE VASCO» sobre La Logia).",
+      "narrator_cue_es": "Semanas antes de partir hacia Vectera, Barrett y Walter Stroud escribieron una subrutina silenciosa en mi núcleo. Debía permanecer dormida hasta que un nuevo piloto trajera el primer Artefacto vivo a La Logia.",
+      "narrator_cue_en": "Weeks before departing for Vectera, Barrett and Walter Stroud sealed a silent subroutine inside my core. It was ordered to remain dormant until a new pilot delivered the first living Artifact to The Lodge.",
+      "notes_es": "Subir S01.png + char_vasco.png + char_captain_mk1.png en Ingredients to Video. Nota: Robot_and_pilot_in_lodge_d5cb27fe.mp4 ya cumple al 100 % el canon visual de Vasco y sirve como toma válida S01a.mp4.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Use the uploaded white-helmet explorer reference image strictly for the Captain's appearance (round white Mk I helmet, clear glass visor, dark red-striped armored spacesuit, backpack). Slow atmospheric crane push-in inside the warm mahogany Constellation Lodge hall. Strictly match Vasco from the uploaded reference sheet (char_vasco: white and crimson bipedal Model A robot, rectangular optical sensor head glowing softly amber) standing beside the pilot matching char_captain_mk1. Floating dust motes drift through warm amber window shafts while Vasco turns his optic torso subtly toward camera. Warm acoustic room tone, subtle servo hum, soft clockwork ambiance. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S02",
+      "batch": 1,
+      "act": "Prólogo · La Logia",
+      "title_es": "Despertar del Protocolo Pionero y activación de sensores",
+      "source": "V1",
+      "ts": 31.0,
+      "crop": [
+        0.2,
+        0.12,
+        0.84,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.44
+      ],
+      "erase_boxes": [
+        [
+          0.52,
+          0.12,
+          1.0,
+          0.32
+        ],
+        [
+          0.0,
+          0.78,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.24,
+      "strength": null,
+      "control": null,
+      "seed": 520102,
+      "scene_hint": "Constellation library foyer, warm oak paneling, robot core awakening",
+      "ip_char": "char_vasco.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520112,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_vasco.png"
+      ],
+      "gameplay_cue_es": "V1 @ 00:25–00:36 (primer contacto y activación de la misión en La Logia).",
+      "narrator_cue_es": "Cuando cruzaste el umbral con el Artefacto, mis protocolos de contingencia despertaron. No bastaba con explorar el vacío: Nueva Atlántida necesitaba una red autónoma imposible de cortar.",
+      "narrator_cue_en": "The moment you crossed the threshold with the Artifact, my contingency routines unlocked. Exploring the void was not enough—Constellation needed an autonomous supply network no blockade could sever.",
+      "notes_es": "Subir S02.png + char_vasco.png. Mantener plano sobrio sin texto para encajar con la locución grave de Vasco.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Medium theatrical shot inside the historic Constellation library hall. Vasco's single amber optical lens brightens briefly inside his dark crimson rectangular sensor head as brass gears and servo pistons shift smoothly; slow subtle push-in around his wide white chest while shadows stretch across oak bookshelves. Soft crystalline chime, gentle mechanical servo whir, quiet library stillness. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S03",
+      "batch": 1,
+      "act": "Prólogo · La Logia",
+      "title_es": "El piloto elegido acepta el Transceptor de Constelación",
+      "source": "V1",
+      "ts": 51.0,
+      "crop": [
+        0.2,
+        0.14,
+        0.8,
+        0.75
+      ],
+      "anchor": [
+        0.46,
+        0.45
+      ],
+      "erase_boxes": [
+        [
+          0.52,
+          0.12,
+          1.0,
+          0.32
+        ],
+        [
+          0.0,
+          0.78,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.24,
+      "strength": null,
+      "control": null,
+      "seed": 520103,
+      "scene_hint": "warm Constellation study doorway briefing between white-helmet pilot and Vasco",
+      "ip_char": "char_captain_mk1.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520113,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_captain_mk1.png",
+        "char_vasco.png"
+      ],
+      "gameplay_cue_es": "V1 @ 00:40–01:02 (entrega del Transceptor encriptado y coordenadas de Nodo Alfa).",
+      "narrator_cue_es": "Evalué tu perfil al noventa y nueve coma cuatro por ciento de idoneidad y transferí a tu muñeca el Transceptor de Constelación. Cada capa del archivo se descifraría únicamente sobre el terreno.",
+      "narrator_cue_en": "I assessed your profile at ninety-nine point four percent suitability and uploaded the encrypted Constellation Transceiver. Each archive layer would decrypt only when verified in the field.",
+      "notes_es": "Subir S03.png + char_captain_mk1.png + char_vasco.png en Ingredients to Video.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Use the uploaded white-helmet explorer reference image strictly for the Captain's appearance (round white Mk I helmet, clear glass visor, dark red-striped armored spacesuit, backpack). Medium reverse dialogue framing in Constellation's warm study. The white-helmeted pioneer standing opposite Vasco gives a calm, resolute nod and shifts weight toward the doorway as Vasco tilts his crimson-red optical sensor head in acknowledgment. Natural fabric creak, muted footsteps on oak floorboards, subtle atmospheric hum. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S04",
+      "batch": 1,
+      "act": "Prólogo · Sótano Técnico",
+      "title_es": "Forja en el banco industrial del sótano de La Logia",
+      "source": "V1",
+      "ts": 541.0,
+      "crop": [
+        0.12,
+        0.08,
+        0.88,
+        0.78
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.78,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.26,
+      "strength": null,
+      "control": null,
+      "seed": 520114,
+      "scene_hint": "underground steel laboratory with illuminated industrial workbench and research console",
+      "ip_char": null,
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520124,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 13.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [],
+      "gameplay_cue_es": "V1 @ 08:45–09:08 (fabricación real de los primeros Marcos Dinámicos en el sótano).",
+      "narrator_cue_es": "Antes de despegar, bajamos al subnivel técnico de La Logia para forjar los primeros Marcos Dinámicos: el esqueleto metálico de toda colonia autónoma.",
+      "narrator_cue_en": "Before lifting off, we descended into The Lodge's sub-level to forge our initial Adaptive Frames—the steel backbone of every autonomous outpost.",
+      "notes_es": "Ingredients to Video (keyframe único): subir S04.png. Sin transiciones Start->End; en montaje entra justo después el clip real de Bandicam fabricando los marcos (o Extend si se necesita más duración).",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. Smooth slow dolly-in across The Lodge's cool steel basement engineering workshop; illuminated blue industrial workbenches and research screens flicker softly while subtle residual welding sparks and dust motes drift across the metal-grated floor. Cool ventilation hum, soft metallic bench resonance, faint electric circuit tick. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S05",
+      "batch": 1,
+      "act": "Prólogo · Despegue",
+      "title_es": "La nave Frontera ruge hacia órbita desde Nueva Atlántida",
+      "source": "V5",
+      "ts": 270.0,
+      "crop": [
+        0.08,
+        0.08,
+        0.92,
+        0.88
+      ],
+      "anchor": [
+        0.5,
+        0.48
+      ],
+      "erase_boxes": [],
+      "gamma": 1.24,
+      "strength": null,
+      "control": null,
+      "seed": 520115,
+      "scene_hint": "Constellation Frontier starship soaring upward with blazing exhaust into dark starfield",
+      "ip_char": null,
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520125,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [],
+      "gameplay_cue_es": "Intro cinemática del salto hacia la primera localización fuera de la ciudad.",
+      "narrator_cue_es": "Cerramos escotillas en la nave Frontera. Capa Uno de la directiva activa: levantar nuestra primera cabeza de puente autónoma en las llanuras salvajes de Jemison.",
+      "narrator_cue_en": "We sealed the Frontier's airlock. Directive Layer One active: establish Constellation's first autonomous foothold on the wild plains of Jemison.",
+      "notes_es": "Ingredients to Video (keyframe único): subir solo S05.png (sin Vasco dentro ni Start->End para mantener la nave 100 % limpia).",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. Epic theatrical space-anime exterior tracking shot of the Constellation Frontier explorer starship ascending steadily across deep indigo starry space on blazing white-amber thrusters, glowing exhaust plumes expanding smoothly behind the armored hull. Deep ignition rumble, roaring main thrusters fading into crisp cosmic hum. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S06",
+      "batch": 1,
+      "act": "Acto I · Órbita de Jemison",
+      "title_es": "Barrido orbital espectral sobre el horizonte de Jemison",
+      "source": "V3",
+      "ts": 850.0,
+      "crop": [
+        0.06,
+        0.06,
+        0.94,
+        0.92
+      ],
+      "anchor": [
+        0.5,
+        0.48
+      ],
+      "erase_boxes": [],
+      "gamma": 1.18,
+      "strength": null,
+      "control": null,
+      "seed": 520106,
+      "scene_hint": "glowing green emerald planet horizon in deep black starry space",
+      "ip_char": null,
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520116,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 13.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [],
+      "gameplay_cue_es": "V1 @ 07:35–08:15 (escáner planetario real localizando veta de Plomo en Jemison).",
+      "narrator_cue_es": "Desde órbita barrimos el hemisferio con el escáner espectral hasta fijar una veta superficial de Plomo lejos de la jurisdicción portuaria.",
+      "narrator_cue_en": "From orbit we swept the hemisphere with spectral sensors until locking onto a surface Lead vein far beyond New Atlantis port control.",
+      "notes_es": "Ingredients to Video (keyframe único): subir solo S06.png. Cero HUD para enlazar suavemente hacia el escáner real de Bandicam.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. Sweeping Planetes-inspired orbital camera glide over the glowing emerald crescent horizon of Jemison against pitch-black stars as a delicate luminous cyan spectral scan line sweeps slowly across the sunlit clouds and continents below. Deep orbital silence, faint telemetry sonar ping, soft planetary hum. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S07",
+      "batch": 1,
+      "act": "Acto I · Nodo Alfa",
+      "title_es": "La primera piedra: Vasco ante el extractor de Plomo en Jemison",
+      "source": "V1",
+      "ts": 428.0,
+      "crop": [
+        0.08,
+        0.08,
+        0.9,
+        0.8
+      ],
+      "anchor": [
+        0.55,
+        0.44
+      ],
+      "erase_boxes": [
+        [
+          0.22,
+          0.0,
+          0.58,
+          0.24
+        ],
+        [
+          0.0,
+          0.8,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.15,
+      "strength": null,
+      "control": null,
+      "seed": 520107,
+      "scene_hint": "sunlit dusty Jemison plains with Vasco, orange industrial extractor, and docked starship",
+      "ip_char": "char_vasco.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520117,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 15.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_vasco.png",
+        "char_vasco_fullbody.png"
+      ],
+      "gameplay_cue_es": "V1 @ 06:25–07:05 (plantado de baliza de puesto y primer extractor de Plomo).",
+      "narrator_cue_es": "Una organización interestelar no sobrevive con discursos; sobrevive con energía y extracción. Anclamos la baliza de Constelación y plantamos el primer extractor de Plomo.",
+      "narrator_cue_en": "An interstellar guild does not survive on ideals; it survives on power and extraction. We anchored the Constellation beacon and planted our first Lead extractor.",
+      "notes_es": "Subir S07.png + char_vasco.png + char_vasco_fullbody.png en Ingredients to Video.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Sunlit wide western-sci-fi anime establishing shot on the dusty temperate plains of Jemison. Strictly match Vasco from char_vasco (white and crimson bipedal Model A robot) standing watch in the foreground as a heavy orange industrial mineral extractor hammers steadily beside the docked Frontier starship in the sunlit hills behind. Gentle wind across dry alien brush swirls dust around Vasco's mechanical feet while the horizon shimmers under heat haze. Breezy alien wind, rhythmic distant piston thud, soft metallic tick. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S08",
+      "batch": 1,
+      "act": "Acto I · Ingeniería de Campo",
+      "title_es": "Matriz solar en marcha junto a Vasco en la meseta de Jemison",
+      "source": "V1",
+      "ts": 625.0,
+      "crop": [
+        0.12,
+        0.1,
+        0.86,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.44
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.76,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.16,
+      "strength": null,
+      "control": null,
+      "seed": 520118,
+      "scene_hint": "rotating industrial solar array tower beside Vasco on sunlit Jemison hill",
+      "ip_char": "char_vasco.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520128,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_vasco.png",
+        "char_vasco_fullbody.png"
+      ],
+      "gameplay_cue_es": "V1 @ 10:20–11:55 (despliegue de matriz solar y enlace real Extractor -> Almacén Sólido).",
+      "narrator_cue_es": "Sin energía ni almacenamiento continuo, un extractor colapsa en minutos. Levantamos la matriz solar y conectamos la salida directa al Almacén Sólido.",
+      "narrator_cue_en": "Without steady power and storage, an extractor chokes within minutes. We raised a Solar Array and wired the output straight into Solid Storage.",
+      "notes_es": "Ingredients to Video (keyframe único): subir S08.png + char_vasco.png + char_vasco_fullbody.png. Precede al tutorial visual real de enlace en Bandicam.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Sunlit wide NASA-punk industrial shot on Jemison plateau: Vasco stands sentry beside the towering outpost Solar Array as its panels rotate smoothly toward the sun, power conduits hum alive, and warm frontier dust drifts across the rocky ground. Rising turbine power-up hum, crisp circuit relay lock, warm alien breeze. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S09",
+      "batch": 1,
+      "act": "Acto I · Nodo Alfa Certificado",
+      "title_es": "Esclusa presurizada sellada y descifrado de la Capa 01",
+      "source": "V1",
+      "ts": 874.0,
+      "crop": [
+        0.14,
+        0.18,
+        0.84,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.44
+      ],
+      "erase_boxes": [
+        [
+          0.6,
+          0.16,
+          0.98,
+          0.31
+        ],
+        [
+          0.0,
+          0.76,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.2,
+      "strength": null,
+      "control": null,
+      "seed": 520109,
+      "scene_hint": "Vasco standing outside crimson steel pressurized outpost airlock on Jemison",
+      "ip_char": "char_vasco.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520119,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 14.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_vasco.png",
+        "char_vasco_fullbody.png"
+      ],
+      "gameplay_cue_es": "V1 @ 13:40–14:40 (instalación del hábitat, esclusa, banco de campo y diálogo Capa 01).",
+      "narrator_cue_es": "Esclusa presurizada, hábitat y banco de trabajo sellados. Nodo Alfa quedaba certificado. En ese instante, mi núcleo desbloqueó la Capa Dos: conectar dos mundos que jamás podrían coexistir en una sola roca.",
+      "narrator_cue_en": "Pressurized airlock, hab, and field workbench sealed. Node Alpha was certified—and my core immediately decrypted Layer Two: linking two worlds across Alpha Centauri.",
+      "notes_es": "Subir S09.png + char_vasco.png + char_vasco_fullbody.png en Ingredients to Video.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. CANONICAL ROBOT IDENTITY LOCK: Use the uploaded close-up robot character reference image as the STRICT canonical design of Vasco—a non-humanoid industrial Model A robot with a DARK CRIMSON-RED rectangular sensor head mounted on top, twin thin vertical black antennas, a single glowing warm-amber circular optical lens, a wide horizontal white boxy chest module, and exposed dark-gray mechanical limbs. NEVER render Vasco as a humanoid android and NEVER give him a white head. Use the uploaded wide 16:9 scene image strictly for camera framing, environment layout, and lighting. Medium theatrical shot beside the freshly sealed crimson-and-steel outpost airlock door on Jemison. Strictly match Vasco from char_vasco standing steadily by the pressurized steel bulkhead as warm sunlight catches weathered paint and an internal amber lamp flickers gently behind the thick viewport window. Subtle camera push-in while Vasco projects encrypted telemetry tones. Pressurized airlock seal hiss, quiet generator thrum, crisp encrypted decryption chime. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S10",
+      "batch": 1,
+      "act": "Clímax Acto I · Salto a Kurtz",
+      "title_es": "El Capitán ante la frontera helada de Kurtz junto a la Frontera",
+      "source": "V1",
+      "ts": 1103.0,
+      "crop": [
+        0.22,
+        0.14,
+        0.9,
+        0.8
+      ],
+      "anchor": [
+        0.44,
+        0.46
+      ],
+      "erase_boxes": [
+        [
+          0.0,
+          0.0,
+          0.25,
+          0.42
+        ],
+        [
+          0.0,
+          0.82,
+          1.0,
+          1.0
+        ]
+      ],
+      "gamma": 1.15,
+      "strength": null,
+      "control": null,
+      "seed": 520120,
+      "scene_hint": "white-helmet explorer standing proudly beside docked Frontier starship on frozen Kurtz moon",
+      "ip_char": "char_captain_mk1.png",
+      "end_source": null,
+      "end_ts": null,
+      "end_crop": null,
+      "end_anchor": [
+        0.5,
+        0.45
+      ],
+      "end_erase_boxes": [],
+      "end_seed": 520130,
+      "end_scene_hint": "",
+      "end_ip_char": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "target_edit_sec": 15.0,
+      "versions": 2,
+      "credits": 120,
+      "ingredients": [
+        "char_captain_mk1.png"
+      ],
+      "gameplay_cue_es": "V1 @ 16:40–19:10 (aterrizaje en Kurtz y primer extractor de Aluminio, puente al Acto II).",
+      "narrator_cue_es": "Ninguna luna reúne hierro y aluminio juntos. Nuestro primer salto fuera del mundo habitable nos llevó al vacío helado de Kurtz... antes de que el frío exigiera un blindaje superior.",
+      "narrator_cue_en": "No single moon holds both Iron and Aluminum together. Our first off-world leap landed on the airless frost of Kurtz—just before the frontier demanded heavier armor.",
+      "notes_es": "Ingredients to Video (keyframe único): subir S10.png + char_captain_mk1.png. Si hiciera falta más tiempo en el cierre, usar Extend de Flow sobre esta toma.",
+      "lip_sync": false,
+      "prompt": "High-budget theatrical 1990s hard-sci-fi space anime in the style of Planetes and classic NASA-punk cel animation, crisp hand-drawn black ink linework, rich cel-shading, subtle 35mm film grain, sunlit frontier atmosphere and crisp orbital starlight, 24fps fluid anime cinematography. Use the uploaded white-helmet explorer reference image strictly for the Captain's appearance (round white Mk I helmet, clear glass visor, dark red-striped armored spacesuit, backpack). Slow cinematic semi-orbital dolly around the white-helmeted Captain standing heroically on the frost-covered airless moon of Kurtz beside the massive docked Frontier landing gear beneath a jet-black starfield, subtle sunlight rimming his clear glass visor while cold lunar dust rests motionless at his boots. Dead silent airless lunar resonance, faint suit oxygen breather, low dramatic sci-fi brass swell. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    }
+  ],
+  "summary": {
+    "total_characters": 7,
+    "total_shots": 10,
+    "total_keyframes": 10,
+    "total_flow_takes": 20,
+    "total_credits": 1200,
+    "target_edit_sec": 140.0
+  }
+}

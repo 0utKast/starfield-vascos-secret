@@ -1,0 +1,9 @@
+FormKey: 000F24:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopRank2HabitatDone
+FormVersion: 582
+Quest: 000828:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000F54:ElSecretoDeVasco.esm

@@ -1,0 +1,204 @@
+FormKey: 000827:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_ShipQuest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_ShipController
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act1Quest
+      Object: 000820:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act3Quest
+      Object: 000825:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_GalileoShip
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip1
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip2
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip3
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarin
+      Object: 01AB25:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinSurface
+      Object: 01AB26:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinOrbit
+      Object: 01AB27:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinLanding
+      Object: 265018:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Naval Protocol: Stroud''s Galileo'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 60
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 1: Travel to Gagarin Landing (Alpha Centauri) to pick up the Galileo III Corvette reserved by Walter Stroud.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 1: Step out onto the exterior pad at Gagarin Landing and confirm delivery of the Galileo III with Vasco (or via the Transceiver).'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Phase 2: Board your new Galileo III and travel to the uninhabited orbit of Olivas (Alpha Centauri, no UC patrols) to run guided combat drills.'
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Drill 1/3 in orbit: set SHD to max and GRV to 0, turn within the white speed band, and shoot down the enemy scout (1 ship).'
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Drill 2/3 in orbit: lock target [A] and balance shields and hull against two hostile fighters (2 ships).'
+- Index: 60
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Drill 3/3 in orbit: survive the final commercial ambush (3 ships) using thrusters [LS] and ship repair [RS].'
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Galileo III certified and space combat drills complete. Act III route toward Narion / Andraphon unlocked.
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Travel to Gagarin Landing (Alpha Centauri) to pick up Walter Stroud's Galileo III
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Step onto the landing pad at Gagarin and confirm delivery of the Galileo III with Vasco (or the Transceiver)
+  Targets:
+  - AliasID: 0
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Board your new Galileo III and travel to the orbit of Olivas (Alpha Centauri, no UC patrols)
+  Targets:
+  - AliasID: 1
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Drill 1/3 (Olivas orbit): set shields to max and shoot down the enemy scout (1 ship)'
+  Targets:
+  - AliasID: 2
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Drill 2/3 (Olivas orbit): lock target [A] and shoot down the pair of fighters (2 ships)'
+  Targets:
+  - AliasID: 2
+  - AliasID: 3
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Drill 3/3 (Olivas orbit): survive the final commercial ambush (3 ships)'
+  Targets:
+  - AliasID: 2
+  - AliasID: 3
+  - AliasID: 4
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_GalileoShip
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_EnemyShip1
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_EnemyShip2
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_EnemyShip3
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null

@@ -1,0 +1,9 @@
+FormKey: 000A7A:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoLinkErrKurtzBox
+FormVersion: 582
+Quest: 000821:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000B38:ElSecretoDeVasco.esm

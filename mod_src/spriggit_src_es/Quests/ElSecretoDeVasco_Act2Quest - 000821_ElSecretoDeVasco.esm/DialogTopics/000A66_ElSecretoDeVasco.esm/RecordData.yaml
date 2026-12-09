@@ -1,0 +1,9 @@
+FormKey: 000A66:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoMatRaros
+FormVersion: 582
+Quest: 000821:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000B26:ElSecretoDeVasco.esm

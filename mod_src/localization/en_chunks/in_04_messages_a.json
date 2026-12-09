@@ -1,0 +1,844 @@
+{
+  "items": [
+    {
+      "id": "msgA_001",
+      "kind": "spriggit",
+      "es": "Pulsa [Vista] para activar la Cámara Aérea (muévete con sticks y cambia pestaña con [LB]/[RB]).\n",
+      "context": "ElSecretoDeVasco_HelpFlycam (Description)"
+    },
+    {
+      "id": "msgA_002",
+      "kind": "spriggit",
+      "es": "Pulsa [B] (Modificar), apunta al Extractor, pulsa [RT] (Crear enlace de salida) y [A] en el Almacén: sólido.\n",
+      "context": "ElSecretoDeVasco_HelpOutputLink (Description)"
+    },
+    {
+      "id": "msgA_003",
+      "kind": "spriggit",
+      "es": "Transceptor de Constelación en Ayuda: márcalo en Favoritos [Y] (Cruceta o tecla rápida) para leer o volver a oír a Vasco en cualquier momento.\n",
+      "context": "ElSecretoDeVasco_HelpTransceiverHotkey (Description)"
+    },
+    {
+      "id": "msgA_004",
+      "kind": "spriggit",
+      "es": "No hace falta viajar a Nueva Atlántida ni a La Logia: ya tienes los ingredientes necesarios entre tu inventario, la nave y este puesto.\n\nPiezas que faltan por fabricar:\n- Marcos dinámicos: faltan %.0f (1 Hierro + 1 Aluminio c/u)\n- Cable de ingravidez: faltan %.0f (1 Plata + 1 Cobre c/u)\n\nSOLUCIÓN RÁPIDA EN ESTE PUESTO:\n1. Si aún no tienes una, abre Construcción [X] -> pestaña Artesanía y coloca una Mesa de trabajo industrial (4 Aluminio + 3 Hierro).\n2. Usa la mesa [A] para fabricar las piezas al instante: toma automáticamente los materiales de tu nave y del puesto.\n",
+      "context": "ElSecretoDeVasco_MsgA2CraftLocalTip (Description)"
+    },
+    {
+      "id": "msgA_005",
+      "kind": "spriggit",
+      "es": "Vasco: ¡Puedes fabricarlo aquí sin viajar!\n",
+      "context": "ElSecretoDeVasco_MsgA2CraftLocalTip (Name)"
+    },
+    {
+      "id": "msgA_006",
+      "kind": "spriggit",
+      "es": "Entendido (fabricar aquí)",
+      "context": "ElSecretoDeVasco_MsgA2CraftLocalTip (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_007",
+      "kind": "spriggit",
+      "es": "Ver dónde conseguir materiales",
+      "context": "ElSecretoDeVasco_MsgA2CraftLocalTip (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_008",
+      "kind": "spriggit",
+      "es": "Cerrar",
+      "context": "ElSecretoDeVasco_MsgA2CraftLocalTip (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_009",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el objetivo actual y activado 'Suministros de Vasco' con marcadores.\n\nPara construir el Fabricante simple en Zamka - TE FALTAN (0 = cubierto):\n- Aluminio (Al): %.0f  | Cable de ingravidez: %.0f\n- Tungsteno (W): %.0f  | Sellador: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing110 (Description)"
+    },
+    {
+      "id": "msgA_010",
+      "kind": "spriggit",
+      "es": "Faltan materiales: Fabricante simple\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing110 (Name)"
+    },
+    {
+      "id": "msgA_011",
+      "kind": "spriggit",
+      "es": "Ver dónde conseguirlos",
+      "context": "ElSecretoDeVasco_MsgA2Missing110 (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_012",
+      "kind": "spriggit",
+      "es": "Activar misión de búsqueda",
+      "context": "ElSecretoDeVasco_MsgA2Missing110 (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_013",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el objetivo actual y activado 'Suministros de Vasco' con marcadores.\n\nPara construir el Almacén: pequeño (Capacidad) en Zamka - TE FALTAN (0 = cubierto):\n- Marco dinámico: %.0f | Aluminio (Al): %.0f\n- Titanio (Ti): %.0f\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing112 (Description)"
+    },
+    {
+      "id": "msgA_014",
+      "kind": "spriggit",
+      "es": "Faltan materiales: Almacén: pequeño\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing112 (Name)"
+    },
+    {
+      "id": "msgA_015",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el objetivo actual y activado 'Suministros de Vasco' con marcadores (comprar, fabricar o extraer).\n\nPara lo que aún falta por construir en Kurtz - TE FALTAN (0 = cubierto):\n- Hierro (Fe): %.0f  | Aluminio (Al): %.0f\n- Tungsteno (W): %.0f | Cobre (Cu): %.0f\n- Berilio (Be): %.0f  | Marco dinámico: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing50 (Description)"
+    },
+    {
+      "id": "msgA_016",
+      "kind": "spriggit",
+      "es": "Faltan materiales para Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing50 (Name)"
+    },
+    {
+      "id": "msgA_017",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el objetivo actual y activado 'Suministros de Vasco' con opciones para comprar, fabricar o extraer.\n\nPara 'Enlace de cargamento' (pestaña Varios, 2.º de la lista, sin Helio-3) - TIENES / NECESITAS:\n- Hierro (Fe): %.0f / 20  | Aluminio (Al): %.0f / 12\n- Berilio (Be): %.0f / 2  | Cable de ingravidez: %.0f / 2\n\nConsejo: fabrica Cable de ingravidez gratis en Mesa de trabajo industrial (1 Plata + 1 Cobre) o cómpralo a Amoli / Wen.\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing60 (Description)"
+    },
+    {
+      "id": "msgA_018",
+      "kind": "spriggit",
+      "es": "Faltan materiales: Enlace de cargamento\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing60 (Name)"
+    },
+    {
+      "id": "msgA_019",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el objetivo actual y activado 'Suministros de Vasco' con marcadores.\n\nPara lo que aún falta por construir en Zamka - TE FALTAN (0 = cubierto):\n- Hierro (Fe): %.0f  | Aluminio (Al): %.0f | Berilio (Be): %.0f\n- Tungsteno (W): %.0f | Cobre (Cu): %.0f\n- Cable ingravidez: %.0f | Marco dinámico: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing90 (Description)"
+    },
+    {
+      "id": "msgA_020",
+      "kind": "spriggit",
+      "es": "Faltan materiales para Zamka\n",
+      "context": "ElSecretoDeVasco_MsgA2Missing90 (Name)"
+    },
+    {
+      "id": "msgA_021",
+      "kind": "spriggit",
+      "es": "Vasco ha detectado que al menos una máquina del puesto (Extractor o Fabricante simple) está SIN ENERGÍA y detenida.\n\nEn Starfield no salta ninguna alarma global al faltar electricidad: la máquina nueva simplemente queda apagada en silencio.\n- Balance eléctrico detectado: %.0f generada / %.0f necesaria.\n- Dónde verlo en pantalla: entra en modo construcción [X] y mira abajo a la izquierda 'Energía total' frente a 'Energía necesaria' (o apunta a la máquina en modo Modificar [B] buscando el rayo rojo).\n\nSOLUCIÓN: abre la pestaña 'Energía' y añade más Matrices solares, Turbinas eólicas o un Generador hasta que Energía total >= Energía necesaria.\n",
+      "context": "ElSecretoDeVasco_MsgA2PowerDeficit (Description)"
+    },
+    {
+      "id": "msgA_022",
+      "kind": "spriggit",
+      "es": "¡Falta energía en el puesto!\n",
+      "context": "ElSecretoDeVasco_MsgA2PowerDeficit (Name)"
+    },
+    {
+      "id": "msgA_023",
+      "kind": "spriggit",
+      "es": "Entendido",
+      "context": "ElSecretoDeVasco_MsgA2PowerDeficit (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_024",
+      "kind": "spriggit",
+      "es": "Vasco ha pausado el paso del laboratorio y activado la submisión de aprovisionamiento hasta que reúnas los materiales en tu inventario o en la bodega de la nave.\n\nMateriales para investigar Construcción 1 (TIENES / NECESITAS):\n- Cable de ingravidez: %.0f / 2  | Marco dinámico: %.0f / 3\n- Hierro (Fe): %.0f / 3          | Sellador: %.0f / 3\n\nA estas alturas ya dominas cómo extraerlos, fabricarlos o comprarlos. Si tienes cualquier duda, consulta la guía de materiales en el Transceptor de Constelación.\n",
+      "context": "ElSecretoDeVasco_MsgA2ResearchMatsMissing (Description)"
+    },
+    {
+      "id": "msgA_025",
+      "kind": "spriggit",
+      "es": "Faltan materiales: Construcción 1\n",
+      "context": "ElSecretoDeVasco_MsgA2ResearchMatsMissing (Name)"
+    },
+    {
+      "id": "msgA_026",
+      "kind": "spriggit",
+      "es": "Consultar guía de materiales",
+      "context": "ElSecretoDeVasco_MsgA2ResearchMatsMissing (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_027",
+      "kind": "spriggit",
+      "es": "Entendido (activar submisión)",
+      "context": "ElSecretoDeVasco_MsgA2ResearchMatsMissing (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_028",
+      "kind": "spriggit",
+      "es": "Para que aparezcan 'Fabricante simple' (Constructores -> Constructor: básico) y 'Almacén: pequeño' (Capacidad), primero debes completar el proyecto 'Construcción 1' en un Laboratorio de investigación (La Logia o tu nave).\n\nVasco ha pausado la construcción y activado 'Investigación de Vasco' apuntando al taller de La Logia.\n\nMateriales para investigar Construcción 1 (TIENES / NECESITAS):\n- Cable de ingravidez: %.0f / 2  | Marco dinámico: %.0f / 3\n- Hierro (Fe): %.0f / 3          | Sellador: %.0f / 3\n",
+      "context": "ElSecretoDeVasco_MsgA2ResearchReq (Description)"
+    },
+    {
+      "id": "msgA_029",
+      "kind": "spriggit",
+      "es": "Investigación requerida: Construcción 1\n",
+      "context": "ElSecretoDeVasco_MsgA2ResearchReq (Name)"
+    },
+    {
+      "id": "msgA_030",
+      "kind": "spriggit",
+      "es": "Ir a investigar Construcción 1",
+      "context": "ElSecretoDeVasco_MsgA2ResearchReq (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_031",
+      "kind": "spriggit",
+      "es": "Para investigar 'Construcción 1' (que desbloquea Fabricante simple y Almacén: pequeño), necesitas Rango 1 de 'Ingeniería de puestos'.\n\nSISTEMA DE HABILIDADES DE STARFIELD:\n- Menú de personaje -> Habilidades ([Y] en mando): ganas 1 punto por nivel para 5 ramas (Físico, Social, Combate, Ciencia, Tecnología) en 4 filas: Principiante, Avanzado (4 pts), Experto (8 pts) y Maestro (12 pts).\n- Cada rango 2-4 exige completar antes el desafío de esa habilidad.\n\nCÓMO DESBLOQUEAR INGENIERÍA DE PUESTOS (Rango 1):\n- Pestaña CIENCIA, fila 3 (Experto): requiere 8 puntos previos invertidos en Ciencia + 1 punto para activarla.\n- Muy recomendables en Ciencia: Geología, Sondeo, Mét. de investigación, Astrodinámica, Medicina, Escaneo, Ingeniería de armas o Diseño de traje.\n- XP rápido: fabrica lotes de Marcos dinámicos en la mesa industrial con Fe+Al de Kurtz y Zamka, o escanea planetas.\n",
+      "context": "ElSecretoDeVasco_MsgA2SkillReq (Description)"
+    },
+    {
+      "id": "msgA_032",
+      "kind": "spriggit",
+      "es": "Habilidad requerida: Ingeniería de puestos\n",
+      "context": "ElSecretoDeVasco_MsgA2SkillReq (Name)"
+    },
+    {
+      "id": "msgA_033",
+      "kind": "spriggit",
+      "es": "Escuchar explicación completa de Vasco",
+      "context": "ElSecretoDeVasco_MsgA2SkillReq (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_034",
+      "kind": "spriggit",
+      "es": "Activar objetivo: Ingeniería de puestos",
+      "context": "ElSecretoDeVasco_MsgA2SkillReq (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_035",
+      "kind": "spriggit",
+      "es": "Has desbloqueado 'Ingeniería de puestos' (Rango 1). Vasco ha certificado tu cualificación científica:\n\n- Recompensa final: +500 EXP y +2.000 créditos\n- Se cierra la subrama Academia Pionero y se retoma el Acto II en el punto exacto donde lo dejamos: investigar 'Construcción 1' para fabricar en Zamka.\n",
+      "context": "ElSecretoDeVasco_MsgAcadGraduated (Description)"
+    },
+    {
+      "id": "msgA_036",
+      "kind": "spriggit",
+      "es": "¡Academia Pionero completada!\n",
+      "context": "ElSecretoDeVasco_MsgAcadGraduated (Name)"
+    },
+    {
+      "id": "msgA_037",
+      "kind": "spriggit",
+      "es": "Continuar con Acto II",
+      "context": "ElSecretoDeVasco_MsgAcadGraduated (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_038",
+      "kind": "spriggit",
+      "es": "Para investigar 'Construcción 1' (Fabricante simple y Almacén: pequeño), necesitas 'Ingeniería de puestos' (Rango 1, Ciencia fila Experto).\n\nVasco ha abierto la ruta guiada ACADEMIA PIONERO con destinos reales y marcados:\n- Práctica 1 (Gagarin, Alfa Centauri): escanea flora/fauna/vetas y mina recursos.\n- Práctica 2 (Sol y Narion): cartografía orbital en Sol y Narion.\n- Práctica 3 (Sótano de La Logia): modificaciones de armas y traje/farmacia.\n- Práctica 4 (Mesa industrial de La Logia): lote de 20 Marcos dinámicos.\n\nEn Menú -> Habilidades -> Ciencia: invierte 8 pts previos (4 en Fila 1 + 4 en Fila 2) + 1 pt en Ingeniería de puestos. Al desbloquearla retomaremos Zamka automáticamente.\n",
+      "context": "ElSecretoDeVasco_MsgAcadIntro (Description)"
+    },
+    {
+      "id": "msgA_039",
+      "kind": "spriggit",
+      "es": "Academia Pionero: Cualificación Científica\n",
+      "context": "ElSecretoDeVasco_MsgAcadIntro (Name)"
+    },
+    {
+      "id": "msgA_040",
+      "kind": "spriggit",
+      "es": "Comenzar Academia Pionero",
+      "context": "ElSecretoDeVasco_MsgAcadIntro (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_041",
+      "kind": "spriggit",
+      "es": "Subrama activa: Cualificación Científica para 'Ingeniería de puestos' (Rango 1).\nEn cuanto desbloquees esa habilidad, Vasco cerrará la Academia y reactivará el Acto II.\n",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (Description)"
+    },
+    {
+      "id": "msgA_042",
+      "kind": "spriggit",
+      "es": "Transceptor: Academia Pionero\n",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (Name)"
+    },
+    {
+      "id": "msgA_043",
+      "kind": "spriggit",
+      "es": "Ver progreso de práctica actual",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_044",
+      "kind": "spriggit",
+      "es": "Repetir explicación de Vasco",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_045",
+      "kind": "spriggit",
+      "es": "Perfil de Habilidades (Ciencia)",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_046",
+      "kind": "spriggit",
+      "es": "Dónde conseguir materiales",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (MenuButtons[3].Text)"
+    },
+    {
+      "id": "msgA_047",
+      "kind": "spriggit",
+      "es": "Llamar a Vasco aquí",
+      "context": "ElSecretoDeVasco_MsgAcadMenu (MenuButtons[4].Text)"
+    },
+    {
+      "id": "msgA_048",
+      "kind": "spriggit",
+      "es": "Inventario (equipo + bodega de nave) para las recetas de la Práctica 3:\n- Plomo (Pb, Cargador táctico): %.0f / 1\n- Aluminio (Al, Compensador): %.0f / 1\n- Níquel (Ni, Compensador): %.0f / 1\n- Fibra (Vendas): %.0f / 1\n- Sellador (Cargador + Vendas): %.0f / 2\n\nHe marcado a Amoli (Jemison Mercantile, Espaciopuerto) y a Wen (Centro de distribución CU, Distrito Comercial) como subtareas para comprarlos al instante.\n",
+      "context": "ElSecretoDeVasco_MsgAcadP3Mats (Description)"
+    },
+    {
+      "id": "msgA_049",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales para el Taller\n",
+      "context": "ElSecretoDeVasco_MsgAcadP3Mats (Name)"
+    },
+    {
+      "id": "msgA_050",
+      "kind": "spriggit",
+      "es": "Para completar los Marcos dinámicos pendientes en la Mesa industrial necesitas:\n- Hierro (Fe): %.0f / %.0f (extrae en Zamka o compra a Amoli/Wen)\n- Aluminio (Al): %.0f / %.0f (extrae en Kurtz o compra a Amoli/Wen)\n\nHe activado marcadores en Amoli (Espaciopuerto) y Wen (Distrito Comercial) por si prefieres comprarlos.\n",
+      "context": "ElSecretoDeVasco_MsgAcadP4Mats (Description)"
+    },
+    {
+      "id": "msgA_051",
+      "kind": "spriggit",
+      "es": "Vasco: Materiales para 20 Marcos dinámicos\n",
+      "context": "ElSecretoDeVasco_MsgAcadP4Mats (Name)"
+    },
+    {
+      "id": "msgA_052",
+      "kind": "spriggit",
+      "es": "Destino marcado: Planeta GAGARIN (Sistema Alfa Centauri).\n- Muestras escaneadas en Gagarin ([LB] / [F] o recolección orgánica): %.0f / 6\n- Minerales recolectados en Gagarin con el cortador: %.0f / 10\n\nDatos de campo de Gagarin:\n- Atmósfera O2 respirable y clima templado (Desembarco de Gagarin o zona salvaje).\n- Flora (5 especies, incluye Adhesivo y Fibra) y Fauna (8 especies).\n- Minerales: Plomo (Pb), Cloro (Cl), Clorosilanos y Agua (H2O).\n- Plomo: con el cortador en vetas. Cloro/Agua: pulsa [A] en fumarolas o pozos (sirven 10 de Plomo o cualquier mezcla).\nSi ya completaste el 100%% de escaneo de Gagarin antes, recolectar plantas o restos de fauna allí también suma muestras.\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg1 (Description)"
+    },
+    {
+      "id": "msgA_053",
+      "kind": "spriggit",
+      "es": "Práctica 1: Prospección en Gagarin\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg1 (Name)"
+    },
+    {
+      "id": "msgA_054",
+      "kind": "spriggit",
+      "es": "Volver",
+      "context": "ElSecretoDeVasco_MsgAcadProg1 (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_055",
+      "kind": "spriggit",
+      "es": "Ruta guiada de Astrodinámica y Escaneo (escaneo orbital [LB] en el Mapa Estelar):\n- Cuerpos escaneados en el sistema SOL (marcador en Marte): %.0f / 3\n  Destacados en Sol: Luna (Fe, He-3), Marte (Pb, Cl, Agua, Cydonia) y Titán (Ti, W).\n- Cuerpos escaneados en el sistema NARION (marcador en Kreet): %.0f / 2\n  Destacados en Narion: Andraphon (Al, Fe, He-3, Be, Eu) y Kreet (Ag, Fe, 3 flora, 3 fauna).\n\nSi ya escaneaste alguno de esos planetas antes, cualquier otro planeta o luna de Sol o Narion cuenta igualmente.\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg2 (Description)"
+    },
+    {
+      "id": "msgA_056",
+      "kind": "spriggit",
+      "es": "Práctica 2: Cartografía orbital en Sol y Narion\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg2 (Name)"
+    },
+    {
+      "id": "msgA_057",
+      "kind": "spriggit",
+      "es": "Recetas concretas (Nivel 0, sin perks previos) en el sótano de La Logia:\n- Mesa de armas (%.0f / 2) sobre tu pistola EON:\n  1) Cargador táctico (1 Plomo + 1 Sellador)\n  2) Compensador (1 Aluminio + 1 Níquel)\n- Laboratorio farmacéutico / Trajes (%.0f / 1):\n  3) Vendas (1 Fibra + 1 Sellador) o Blindaje balístico (2 Fibra + 1 Cosmético)\n\nSi te falta algún material, habla con Amoli (Jemison Mercantile) o Wen (Centro de dist. CU).\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg3 (Description)"
+    },
+    {
+      "id": "msgA_058",
+      "kind": "spriggit",
+      "es": "Práctica 3: Talleres del sótano de La Logia\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg3 (Name)"
+    },
+    {
+      "id": "msgA_059",
+      "kind": "spriggit",
+      "es": "Receta exacta en la Mesa de trabajo industrial (La Logia o tu puesto):\n- Marcos dinámicos fabricados: %.0f / 20\n\nMateriales necesarios en total: 20 Hierro (Fe) + 20 Aluminio (Al).\nPuedes traerlos de tus extractores en Zamka (Fe) y Kurtz (Al) o comprarlos a Amoli y Wen en Nueva Atlántida.\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg4 (Description)"
+    },
+    {
+      "id": "msgA_060",
+      "kind": "spriggit",
+      "es": "Práctica 4: Lote de Marcos dinámicos\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg4 (Name)"
+    },
+    {
+      "id": "msgA_061",
+      "kind": "spriggit",
+      "es": "Sigue sumando EXP hasta activar 'Ingeniería de puestos' (Rango 1, Ciencia fila 3):\n- Encargos completados: %.0f | Progreso actual: %.0f / %.0f\n\nEncargos rotativos marcados:\nA) Sistema CHEYENNE: escanea 3 cuerpos desde órbita (Akila, Montara Luna, Codos).\nB) Luna TITÁN (Sistema Sol, Nueva Finca): extrae 10 minerales (Ti, W, Pb, Agua) o escanea 4 vetas.\nC) Taller de La Logia: fabrica un lote de 15 Marcos dinámicos o mejoras.\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg5 (Description)"
+    },
+    {
+      "id": "msgA_062",
+      "kind": "spriggit",
+      "es": "Práctica 5: Encargos científicos con destino\n",
+      "context": "ElSecretoDeVasco_MsgAcadProg5 (Name)"
+    },
+    {
+      "id": "msgA_063",
+      "kind": "spriggit",
+      "es": "Estado actual de tu cualificación científica:\n- Nivel de personaje: %.0f\n- Habilidades de Ciencia Fila 1 (Principiante): %.0f / 5 desbloqueadas\n- Habilidades de Ciencia Fila 2 (Avanzado, requiere 4 pts en Ciencia): %.0f / 5 desbloqueadas\n- Ingeniería de puestos (Fila 3 Experto, requiere 8 pts en Ciencia): %.0f / 1\n\nSube habilidades recomendadas como Geología, Sondeo, Mét. de investigación, Astrodinámica o Escaneo y completa su desafío si quieres subirlas a rango 2-4.\n",
+      "context": "ElSecretoDeVasco_MsgAcadSkills (Description)"
+    },
+    {
+      "id": "msgA_064",
+      "kind": "spriggit",
+      "es": "Perfil de Habilidades: Rama Ciencia\n",
+      "context": "ElSecretoDeVasco_MsgAcadSkills (Name)"
+    },
+    {
+      "id": "msgA_065",
+      "kind": "spriggit",
+      "es": "Los sensores de Vasco han certificado tu primer puesto autosuficiente.\n\nRecompensas recibidas:\n- Perk permanente: Protocolo de Vasco I (+15 % ritmo de extracción, +25 kg capacidad de carga)\n- 4.500 créditos del fondo cifrado de Constelación y 500 XP\n\nAdelanto Capa 02: el puesto ya extrae Plomo, pero la Capa 02 te enseñará a viajar a otras lunas, conectar enlaces de carga y fabricar Marcos Dinámicos automáticamente. Vasco queda relevado del enlace exclusivo y disponible: habla con él o usa el Transceptor cuando quieras iniciar el Acto II.\n",
+      "context": "ElSecretoDeVasco_MsgAct1Complete (Description)"
+    },
+    {
+      "id": "msgA_066",
+      "kind": "spriggit",
+      "es": "Capa 01 Descifrada - Nodo Alfa\n",
+      "context": "ElSecretoDeVasco_MsgAct1Complete (Name)"
+    },
+    {
+      "id": "msgA_067",
+      "kind": "spriggit",
+      "es": "Perfecto",
+      "context": "ElSecretoDeVasco_MsgAct1Complete (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_068",
+      "kind": "spriggit",
+      "es": "Vasco ha certificado la cadena automatizada Kurtz -> Zamka -> Marcos dinámicos.\n\nRecompensas recibidas:\n- Perk permanente: Protocolo de Vasco II (+15 % ritmo de extracción en Kurtz y Zamka, +25 kg capacidad de carga)\n- 9.000 créditos del fondo cifrado y 1.000 XP\n\nAdelanto Capa 03: comercio interestelar con Helio-3, Puesto de tripulación y defensa armada del puesto. Vasco queda libre y listo cuando desees cerrar el protocolo.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Complete (Description)"
+    },
+    {
+      "id": "msgA_069",
+      "kind": "spriggit",
+      "es": "Capa 02 Descifrada - La Línea de Suministro\n",
+      "context": "ElSecretoDeVasco_MsgAct2Complete (Name)"
+    },
+    {
+      "id": "msgA_070",
+      "kind": "spriggit",
+      "es": "Excelente",
+      "context": "ElSecretoDeVasco_MsgAct2Complete (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_071",
+      "kind": "spriggit",
+      "es": "Capa 01 certificada. Vasco está disponible cuando desees descifrar la Capa 02 (La Línea de Suministro: viajes planetarios, Enlaces de cargamento entre Kurtz y Zamka, Fabricante simple y Almacén: pequeño).\n",
+      "context": "ElSecretoDeVasco_MsgAct2OfferMenu (Description)"
+    },
+    {
+      "id": "msgA_072",
+      "kind": "spriggit",
+      "es": "Vasco - Protocolo Pionero (Capa 02)\n",
+      "context": "ElSecretoDeVasco_MsgAct2OfferMenu (Name)"
+    },
+    {
+      "id": "msgA_073",
+      "kind": "spriggit",
+      "es": "Iniciar Acto II: Capa 02 (La Línea de Suministro)",
+      "context": "ElSecretoDeVasco_MsgAct2OfferMenu (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_074",
+      "kind": "spriggit",
+      "es": "Hablar con Vasco (opciones habituales)",
+      "context": "ElSecretoDeVasco_MsgAct2OfferMenu (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_075",
+      "kind": "spriggit",
+      "es": "Ahora no",
+      "context": "ElSecretoDeVasco_MsgAct2OfferMenu (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_076",
+      "kind": "spriggit",
+      "es": "Telemetría en directo de la cadena Kurtz -> Zamka:\n- Energía en Zamka: %.0f generada / %.0f necesaria\n- Máquinas dañadas o sin energía en Zamka: %.0f\n- Hierro en Extractor (0 es normal si está enlazado): %.0f\n- Hierro en Almacén: sólido (Zamka): %.0f\n- Aluminio en caja ROJA SALIENTE (Kurtz): %.0f\n- Aluminio en caja VERDE ENTRANTE (Zamka): %.0f\n- Marcos dinámicos en Almacén: pequeño (Zamka): %.0f\n- Marcos dinámicos fugados a SALIENTE / Kurtz: %.0f\n\nUsa 'Ver causa principal detectada' para ver el detalle o 'Asistencia de Vasco' para reparar y reconectar Zamka en 1 clic.\n",
+      "context": "ElSecretoDeVasco_MsgAct2ProdDiag (Description)"
+    },
+    {
+      "id": "msgA_077",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Producción (Zamka + Kurtz)\n",
+      "context": "ElSecretoDeVasco_MsgAct2ProdDiag (Name)"
+    },
+    {
+      "id": "msgA_078",
+      "kind": "spriggit",
+      "es": "Asistencia de Vasco: reparar y reconectar Zamka",
+      "context": "ElSecretoDeVasco_MsgAct2ProdDiag (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_079",
+      "kind": "spriggit",
+      "es": "Ver causa principal detectada",
+      "context": "ElSecretoDeVasco_MsgAct2ProdDiag (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_080",
+      "kind": "spriggit",
+      "es": "Coste: 8 Aluminio + 3 Cable de ingravidez + 4 Tungsteno + 2 Sellador.\n\nRequiere haber investigado 'Construcción 1', energía de tu puesto (Matriz solar / generador) y recibir Aluminio + Hierro por enlaces de entrada [B]->[RT]->[A].\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeBuilder (Description)"
+    },
+    {
+      "id": "msgA_081",
+      "kind": "spriggit",
+      "es": "Fabricante simple (Constructores -> Constructor: básico)\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeBuilder (Name)"
+    },
+    {
+      "id": "msgA_082",
+      "kind": "spriggit",
+      "es": "Coste: 20 Hierro + 12 Aluminio + 2 Berilio + 2 Cable de ingravidez.\n\nATENCIÓN: en Varios elige 'Enlace de cargamento' (el 2.º de arriba, sin combustible), NO 'Enlace de cargamento: intersistema' del final. Incluye dos cajas: Enlace carg. saliente (en Kurtz) y Enlace carg. entrante (en Zamka).\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeCargoLink (Description)"
+    },
+    {
+      "id": "msgA_083",
+      "kind": "spriggit",
+      "es": "Enlace de cargamento (Varios, el 2.º de la lista)\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeCargoLink (Name)"
+    },
+    {
+      "id": "msgA_084",
+      "kind": "spriggit",
+      "es": "- Cable de ingravidez: fabrícalo gratis en Mesa de trabajo industrial con 1 Plata (Ag) + 1 Cobre (Cu), o cómpralo a Amoli (Jemison Mercantile) / Wen (Centro de distribución de las CU).\n- Titanio (Ti) y Sellador: cómpralos a Amoli o Wen en Nueva Atlántida.\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeExotic (Description)"
+    },
+    {
+      "id": "msgA_085",
+      "kind": "spriggit",
+      "es": "Cable de ingravidez y Titanio\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeExotic (Name)"
+    },
+    {
+      "id": "msgA_086",
+      "kind": "spriggit",
+      "es": "Selecciona una estructura de la Capa 02:\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (Description)"
+    },
+    {
+      "id": "msgA_087",
+      "kind": "spriggit",
+      "es": "Recetas Clave - Capa 02\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (Name)"
+    },
+    {
+      "id": "msgA_088",
+      "kind": "spriggit",
+      "es": "Enlace de cargamento (20 Fe, 12 Al, 2 Be, 2 Cable ingrav.)",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_089",
+      "kind": "spriggit",
+      "es": "Fabricante simple (8 Al, 3 Cable ingrav., 4 W, 2 Sellador)",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_090",
+      "kind": "spriggit",
+      "es": "Almacén: pequeño (3 Marcos din., 6 Al, 5 Titanio)",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_091",
+      "kind": "spriggit",
+      "es": "Dónde conseguir Cable de ingravidez y Titanio",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeMenu (MenuButtons[3].Text)"
+    },
+    {
+      "id": "msgA_092",
+      "kind": "spriggit",
+      "es": "Coste: 3 Marcos dinámicos + 6 Aluminio + 5 Titanio.\n\nRequiere investigar 'Construcción 1'. A diferencia de Almacén: sólido (solo minerales en bruto), 'Almacén: pequeño' (o mediano/grande) guarda componentes manufacturados como los Marcos dinámicos.\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeWarehouse (Description)"
+    },
+    {
+      "id": "msgA_093",
+      "kind": "spriggit",
+      "es": "Almacén: pequeño (Capacidad -> Piezas fabricadas)\n",
+      "context": "ElSecretoDeVasco_MsgAct2RecipeWarehouse (Name)"
+    },
+    {
+      "id": "msgA_094",
+      "kind": "spriggit",
+      "es": "Acércate a la consola de control del Enlace de cargamento de Zamka, pulsa [A], selecciona el puesto de Kurtz y confirma para activar la ruta de carga.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step100Detail (Description)"
+    },
+    {
+      "id": "msgA_095",
+      "kind": "spriggit",
+      "es": "Capa 02: Emparejar Ruta Kurtz -> Zamka\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step100Detail (Name)"
+    },
+    {
+      "id": "msgA_096",
+      "kind": "spriggit",
+      "es": "Entra en modo construcción [X] en Zamka, abre la pestaña 'Constructores' -> 'Constructor: básico' y coloca un Fabricante simple.\nMateriales: 8 Aluminio, 3 Cable de ingravidez, 4 Tungsteno y 2 Sellador (recuerda tener energía suficiente).\nIMPORTANTE: tras colocarlo, sal del modo construcción, acércate al terminal del Fabricante simple, pulsa [A] y selecciona la receta 'Marco dinámico'.\n(Si no aparece en Constructores, investiga antes 'Construcción 1' en Desarrollo de puestos).\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step110Detail (Description)"
+    },
+    {
+      "id": "msgA_097",
+      "kind": "spriggit",
+      "es": "Capa 02 - Paso 1: Fabricante simple\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step110Detail (Name)"
+    },
+    {
+      "id": "msgA_098",
+      "kind": "spriggit",
+      "es": "Los marcos dinámicos son piezas fabricadas y necesitan un almacén de mercancías.\nEn modo construcción [X], ve a la pestaña 'Capacidad' y coloca un Almacén: pequeño junto al Fabricante simple.\nMateriales: 3 Marcos dinámicos, 6 Aluminio y 5 Titanio.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step112Detail (Description)"
+    },
+    {
+      "id": "msgA_099",
+      "kind": "spriggit",
+      "es": "Capa 02 - Paso 2: Almacén: pequeño\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step112Detail (Name)"
+    },
+    {
+      "id": "msgA_100",
+      "kind": "spriggit",
+      "es": "REGLA CLAVE EN ZAMKA:\nLa acción siempre se llama 'Crear enlace de salida [RT]' porque el material SALE del origen hacia el destino.\nNO enlaces nunca desde el Fabricante hacia el Enlace de cargamento ni toques la caja ROJA ('Enlace carg. saliente'), o enviarás tus Marcos dinámicos de vuelta a Kurtz.\n\nConecta estos 3 enlaces en este orden y dirección ([B] -> [RT] en origen -> [A] en destino):\n1. Almacén: sólido (Hierro) [RT] -> Fabricante simple [A].\n2. Caja VERDE 'Enlace carg. entrante' (Aluminio de Kurtz) [RT] -> Fabricante simple [A].\n   (Sí: pulsa 'Crear enlace de salida' sobre la caja VERDE entrante para que el Aluminio salga hacia el Fabricante.)\n3. Fabricante simple [RT] -> Almacén: pequeño [A].\n\nNota: mientras el Extractor tiene enlace verde hacia su almacén, su inventario siempre marca 0/10 porque vacía al instante; es normal.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step114Detail (Description)"
+    },
+    {
+      "id": "msgA_101",
+      "kind": "spriggit",
+      "es": "Capa 02 - Paso 3: Conectar los 3 enlaces\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step114Detail (Name)"
+    },
+    {
+      "id": "msgA_102",
+      "kind": "spriggit",
+      "es": "Los 3 enlaces están verificados: espera a que la caja VERDE ('entrante') entregue Aluminio de Kurtz y el Fabricante simple ensamble el primer Marco dinámico hacia el Almacén: pequeño.\nRecuerda que un extractor enlazado siempre marca 0/10 porque envía el Hierro al instante al Almacén: sólido.\nAbre el Transceptor para ver la telemetría en directo de Zamka y Kurtz.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step115Detail (Description)"
+    },
+    {
+      "id": "msgA_103",
+      "kind": "spriggit",
+      "es": "Capa 02: Producción Automática\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step115Detail (Name)"
+    },
+    {
+      "id": "msgA_104",
+      "kind": "spriggit",
+      "es": "Sube a tu nave, abre el Mapa Estelar, haz zoom sobre Jemison para ver su luna KURTZ, fíjala como destino y pulsa [X] para viajar a su órbita.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step20Detail (Description)"
+    },
+    {
+      "id": "msgA_105",
+      "kind": "spriggit",
+      "es": "Capa 02: Viajar a Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step20Detail (Name)"
+    },
+    {
+      "id": "msgA_106",
+      "kind": "spriggit",
+      "es": "Desde la órbita de Kurtz, abre el Mapa Estelar, pulsa [LB] para escanear los recursos, elige una zona de ALUMINIO (Al) con [A] y pulsa [X] para aterrizar.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step30Detail (Description)"
+    },
+    {
+      "id": "msgA_107",
+      "kind": "spriggit",
+      "es": "Capa 02: Escanear Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step30Detail (Name)"
+    },
+    {
+      "id": "msgA_108",
+      "kind": "spriggit",
+      "es": "Sal de la nave en Kurtz (baja gravedad), abre el escáner [LB] y pulsa [X] para llevar la baliza en la mano.\nRecuerda: no busques rocas sueltas; camina sobre las manchas coloreadas del suelo mirando la lista arriba a la izquierda hasta que aparezca Aluminio (Al) y pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step40Detail (Description)"
+    },
+    {
+      "id": "msgA_109",
+      "kind": "spriggit",
+      "es": "Capa 02: Baliza en Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step40Detail (Name)"
+    },
+    {
+      "id": "msgA_110",
+      "kind": "spriggit",
+      "es": "En Kurtz: coloca Extractor: aluminio (5 Fe, 4 Al, 2 W) + Matriz solar (4 Al, 3 Cu, 2 Be) + Almacén: sólido (3 Marcos dinámicos, 6 Fe, 5 Al) y crea enlace [B] -> [RT] -> [A] del Extractor al Almacén: sólido.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step50Detail (Description)"
+    },
+    {
+      "id": "msgA_111",
+      "kind": "spriggit",
+      "es": "Capa 02: Extracción en Kurtz\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step50Detail (Name)"
+    },
+    {
+      "id": "msgA_112",
+      "kind": "spriggit",
+      "es": "Pestaña Varios -> Enlace de cargamento (el 2.º de la lista, sin combustible; NO el intersistema).\nCoste: 20 Fe, 12 Al, 2 Be, 2 Cable de ingravidez.\n\nCAJAS DE LA PLATAFORMA:\n- Caja ROJA (junto a la consola) = 'Enlace carg. saliente' (para ENVIAR fuera de Kurtz).\n- Caja VERDE (al otro lado) = 'Enlace carg. entrante' (para recibir envíos).\n\nREGLA DE DIRECCIÓN EN STARFIELD:\nEl botón siempre se llama 'Crear enlace de salida [RT]' y SIEMPRE empieza donde ESTÁ el material hacia donde VIAJA.\nEn Kurtz: Modificar [B] -> apunta al 'Almacén: sólido' de Aluminio -> [RT] -> apunta a la caja ROJA ('Enlace carg. saliente') -> [A]. Vasco verificará el enlace.\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step60Detail (Description)"
+    },
+    {
+      "id": "msgA_113",
+      "kind": "spriggit",
+      "es": "Capa 02: Enlace de cargamento (Kurtz)\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step60Detail (Name)"
+    },
+    {
+      "id": "msgA_114",
+      "kind": "spriggit",
+      "es": "Abre el Mapa Estelar, aléjate al sistema Alpha Centauri, entra en OLIVAS y viaja a su luna ZAMKA.\nEn órbita escanea con [LB], elige HIERRO (Fe) y aterriza [X].\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step70Detail (Description)"
+    },
+    {
+      "id": "msgA_115",
+      "kind": "spriggit",
+      "es": "Capa 02: Viajar a Zamka\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step70Detail (Name)"
+    },
+    {
+      "id": "msgA_116",
+      "kind": "spriggit",
+      "es": "Sal de la nave en Zamka, abre el escáner [LB] y pulsa [X] para llevar la baliza en la mano.\nRecuerda: no hace falta buscar rocas físicas; camina sobre las manchas coloreadas mirando la lista arriba a la izquierda hasta que aparezca Hierro (Fe) y pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step80Detail (Description)"
+    },
+    {
+      "id": "msgA_117",
+      "kind": "spriggit",
+      "es": "Capa 02: Baliza en Zamka\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step80Detail (Name)"
+    },
+    {
+      "id": "msgA_118",
+      "kind": "spriggit",
+      "es": "En Zamka: coloca Extractor: hierro + energía suficiente + Almacén: sólido enlazado, y construye el segundo Enlace de cargamento en Varios (20 Fe, 12 Al, 2 Be, 2 Cable de ingravidez).\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step90Detail (Description)"
+    },
+    {
+      "id": "msgA_119",
+      "kind": "spriggit",
+      "es": "Capa 02: Nodo de Hierro + Enlace\n",
+      "context": "ElSecretoDeVasco_MsgAct2Step90Detail (Name)"
+    },
+    {
+      "id": "msgA_120",
+      "kind": "spriggit",
+      "es": "- Aluminio (Al): %.0f | Hierro (Fe): %.0f\n- Berilio (Be): %.0f  | Tungsteno (W): %.0f\n- Cable de ingravidez: %.0f | Titanio (Ti): %.0f\n- Sellador: %.0f      | Marcos dinám.: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgAct2SupplyCheck (Description)"
+    },
+    {
+      "id": "msgA_121",
+      "kind": "spriggit",
+      "es": "Materiales Capa 02 (Inventario + Bodega + Puesto)\n",
+      "context": "ElSecretoDeVasco_MsgAct2SupplyCheck (Name)"
+    },
+    {
+      "id": "msgA_122",
+      "kind": "spriggit",
+      "es": "Enlace de campo Capa 02 activo. Selecciona una consulta:\n",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (Description)"
+    },
+    {
+      "id": "msgA_123",
+      "kind": "spriggit",
+      "es": "Transceptor - Capa 02 (La Línea de Suministro)\n",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (Name)"
+    },
+    {
+      "id": "msgA_124",
+      "kind": "spriggit",
+      "es": "Leer instrucciones del paso actual",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_125",
+      "kind": "spriggit",
+      "es": "Volver a oír a Vasco (con voz)",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_126",
+      "kind": "spriggit",
+      "es": "Comprobar requisitos y materiales (activar guía)",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_127",
+      "kind": "spriggit",
+      "es": "¿Dónde consigo un material? (Vasco)",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[3].Text)"
+    },
+    {
+      "id": "msgA_128",
+      "kind": "spriggit",
+      "es": "Recetas Capa 02 (Enlace, Fabricante, Almacén)",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[4].Text)"
+    },
+    {
+      "id": "msgA_129",
+      "kind": "spriggit",
+      "es": "Llamar a Vasco junto a mí",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverMenu (MenuButtons[5].Text)"
+    },
+    {
+      "id": "msgA_130",
+      "kind": "spriggit",
+      "es": "La Capa 01 está completada. Puedes iniciar el Acto II ahora o consultar tu resumen anterior:\n",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (Description)"
+    },
+    {
+      "id": "msgA_131",
+      "kind": "spriggit",
+      "es": "Transceptor - Capa 02 Lista\n",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (Name)"
+    },
+    {
+      "id": "msgA_132",
+      "kind": "spriggit",
+      "es": "Leer resumen del Acto I",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (MenuButtons[1].Text)"
+    },
+    {
+      "id": "msgA_133",
+      "kind": "spriggit",
+      "es": "Volver a oír el resumen de Vasco",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (MenuButtons[2].Text)"
+    },
+    {
+      "id": "msgA_134",
+      "kind": "spriggit",
+      "es": "Materiales que llevo (+ bodega nave)",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (MenuButtons[3].Text)"
+    },
+    {
+      "id": "msgA_135",
+      "kind": "spriggit",
+      "es": "Recetas y dónde conseguir piezas",
+      "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (MenuButtons[5].Text)"
+    },
+    {
+      "id": "msgA_136",
+      "kind": "spriggit",
+      "es": "Has defendido Andraphon y completado las tres capas de 'El secreto de Vasco'.\n\nRecompensas recibidas:\n- Perk permanente: Protocolo de Vasco III (+15 % extracción en Andraphon, +25 kg carga)\n- 18.000 créditos y 2.000 EXP\n- Nota permanente en Inventario -> Notas: 'Archivo Descifrado: Legado de Constelación'\n\nVasco libera su bloqueo exclusivo y la red completa Jemison <-> Kurtz <-> Zamka <-> Andraphon queda a tu servicio. Gracias por jugar al Protocolo Pionero.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Complete (Description)"
+    },
+    {
+      "id": "msgA_137",
+      "kind": "spriggit",
+      "es": "Capa 03 Descifrada — Red Interestelar Completa\n",
+      "context": "ElSecretoDeVasco_MsgAct3Complete (Name)"
+    },
+    {
+      "id": "msgA_138",
+      "kind": "spriggit",
+      "es": "Completado",
+      "context": "ElSecretoDeVasco_MsgAct3Complete (MenuButtons[0].Text)"
+    },
+    {
+      "id": "msgA_139",
+      "kind": "spriggit",
+      "es": "Cómo asignar tripulación al puesto de Andraphon:\n1. Abre el menú general -> selecciona tu Nave abajo a la izquierda -> pulsa [Y] (Tripulación).\n2. Elige un miembro libre y pulsa [A] -> selecciona 'Puesto de Andraphon'.\n\nSi no tienes tripulación disponible:\n- En La Logia puedes contar con compañeros de Constelación (como Heller o Lin si los reclutaste en la historia).\n- En el bar The Viewport (Espaciopuerto de Nueva Atlántida) encontrarás especialistas contratables por créditos (he marcado esa zona como objetivo opcional).\n\nConsejo: 'Gestión de puestos' (Social) sube el límite de tripulación y enlaces; 'Asentamiento planetario' (Ciencia) desbloquea climas extremos.\n",
+      "context": "ElSecretoDeVasco_MsgAct3CrewGuide (Description)"
+    },
+    {
+      "id": "msgA_140",
+      "kind": "spriggit",
+      "es": "Guía de Tripulación — Asignar a Andraphon\n",
+      "context": "ElSecretoDeVasco_MsgAct3CrewGuide (Name)"
+    }
+  ]
+}

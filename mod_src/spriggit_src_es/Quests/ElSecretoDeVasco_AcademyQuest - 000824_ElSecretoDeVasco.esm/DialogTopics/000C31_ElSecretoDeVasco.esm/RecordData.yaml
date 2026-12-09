@@ -1,0 +1,9 @@
+FormKey: 000C31:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopAcadIntro
+FormVersion: 582
+Quest: 000824:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000C51:ElSecretoDeVasco.esm

@@ -1,0 +1,166 @@
+FormKey: 000822:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_SupplyQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Suministros de Vasco: Aprovisionamiento'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Vasco ha pausado la construcción actual porque faltan materiales. Sigue cualquiera de las opciones marcadas (comprar, fabricar o extraer) o abre el Transceptor para ver el recuento.
+Objectives:
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Kurtz: Extractor: aluminio + Matriz solar + Almacén: sólido'
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Enlace de cargamento (20 Fe, 12 Al, 2 Be, 2 Cable de ingravidez)'
+- Index: 13
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Zamka: Extractor: hierro + Almacén: sólido + Enlace de cargamento'
+- Index: 14
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para el Fabricante simple (8 Aluminio, 3 Cable ingravidez, 4 Tungsteno, 2 Sellador)'
+- Index: 15
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para investigar Construcción 1 (2 Cable ingravidez, 3 Marcos dinámicos, 3 Hierro, 3 Sellador) — usa el Transceptor si tienes dudas'
+- Index: 16
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para el Almacén: pequeño (3 Marcos dinámicos, 6 Aluminio, 5 Titanio)'
+- Index: 17
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Extractor: helio-3 en Andraphon (5 Aluminio, 4 Níquel, 3 Cobre) — usa el Transceptor (Logística por radio)'
+- Index: 18
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Almacenamiento de gas y energía (3 Marcos dinámicos, 6 Cobre, 5 Tungsteno) — usa el Transceptor (Logística por radio)'
+- Index: 19
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Enlace intersistema (20 Hierro, 12 Aluminio, 1 Repetidor, 3 Medidores) — usa el Transceptor (Logística por radio)'
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Puesto de tripulación en Andraphon (5 Aluminio, 2 Hierro, 3 Níquel) — usa el Transceptor (Logística por radio)'
+- Index: 23
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para Defensa de los puestos 1 (30 Al, 10 Ti, 8 Cable ingr., 5 Cu, 5 F, 3 Baterías) — usa el Transceptor (Logística por radio)'
+- Index: 24
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Reúne materiales para 2 Torretas Mk I y 1 Minibot de seguridad en Andraphon — usa el Transceptor (Logística por radio)'
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opción Comprar) Amoli en Jemison Mercantile (Espaciopuerto, Nueva Atlántida)'
+  Targets:
+  - AliasID: 0
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opción Comprar) Wen en Centro de distribución de las CU (Distrito Comercial)'
+  Targets:
+  - AliasID: 1
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opción Fabricar gratis) Mesa de trabajo industrial en La Logia (Cable ingravidez: 1 Ag+1 Cu | Marco dinámico: 1 Fe+1 Al)'
+  Targets:
+  - AliasID: 2
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Mejor opción — Sin viajar) Construye una Mesa de trabajo industrial aquí (4 Al + 3 Fe) y fabrica las piezas que faltan'
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opción Extraer) Mina o extrae Aluminio (Al) en la luna Kurtz'
+  Targets:
+  - AliasID: 3
+- Index: 41
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opción Extraer) Mina o extrae Hierro (Fe) o Cobre (Cu) en la luna Zamka'
+  Targets:
+  - AliasID: 4
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestLocationAlias
+  ID: 3
+  Name: Alias_KurtzLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090B:Starfield.esm
+- MutagenObjectType: QuestLocationAlias
+  ID: 4
+  Name: Alias_ZamkaLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090E:Starfield.esm

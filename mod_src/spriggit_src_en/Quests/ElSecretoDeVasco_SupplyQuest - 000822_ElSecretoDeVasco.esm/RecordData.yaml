@@ -1,0 +1,166 @@
+FormKey: 000822:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_SupplyQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Vasco''s Supplies: Provisioning'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 96
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Vasco has paused the current build because materials are missing. Follow any of the marked options (buy, craft, or extract) or open the Transceiver to view the stock count.
+Objectives:
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Gather materials for Kurtz: Extractor - Aluminum + Solar Array + Storage - Solid'
+- Index: 12
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Cargo Link (20 Fe, 12 Al, 2 Be, 2 Zero Wire)
+- Index: 13
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Gather materials for Zamka: Extractor - Iron + Storage - Solid + Cargo Link'
+- Index: 14
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for the Simple Fabricator (8 Aluminum, 3 Zero Wire, 4 Tungsten, 2 Sealant)
+- Index: 15
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials to research Outpost Construction 1 (2 Zero Wire, 3 Adaptive Frames, 3 Iron, 3 Sealant) — use the Transceiver if unsure
+- Index: 16
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Storage - Warehouse (Small) (3 Adaptive Frames, 6 Aluminum, 5 Titanium)
+- Index: 17
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Extractor - Helium-3 on Andraphon (5 Aluminum, 4 Nickel, 3 Copper) — use the Transceiver (Radio Logistics)
+- Index: 18
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Storage - Gas and power (3 Adaptive Frames, 6 Copper, 5 Tungsten) — use the Transceiver (Radio Logistics)
+- Index: 19
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Cargo Link - Inter-System (20 Iron, 12 Aluminum, 1 Comm Relay, 3 Reactive Gauges) — use the Transceiver (Radio Logistics)
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Crew Station on Andraphon (5 Aluminum, 2 Iron, 3 Nickel) — use the Transceiver (Radio Logistics)
+- Index: 23
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for Outpost Defense 1 (30 Al, 10 Ti, 8 Zero Wire, 5 Cu, 5 F, 3 Positron Batteries) — use the Transceiver (Radio Logistics)
+- Index: 24
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Gather materials for 2 Mk I Turrets and 1 Security Mini Bot on Andraphon — use the Transceiver (Radio Logistics)
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Buy Option) Amoli at Jemison Mercantile (Spaceport, New Atlantis)
+  Targets:
+  - AliasID: 0
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Buy Option) Wen at UC Distribution (Commercial District)
+  Targets:
+  - AliasID: 1
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Free Craft Option) Industrial Workbench at The Lodge (Zero Wire: 1 Ag+1 Cu | Adaptive Frame: 1 Fe+1 Al)'
+  Targets:
+  - AliasID: 2
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Best Option — No Travel) Build an Industrial Workbench here (4 Al + 3 Fe) and craft the missing parts
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Extract Option) Mine or extract Aluminum (Al) on the moon Kurtz
+  Targets:
+  - AliasID: 3
+- Index: 41
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (Extract Option) Mine or extract Iron (Fe) or Copper (Cu) on the moon Zamka
+  Targets:
+  - AliasID: 4
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestLocationAlias
+  ID: 3
+  Name: Alias_KurtzLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090B:Starfield.esm
+- MutagenObjectType: QuestLocationAlias
+  ID: 4
+  Name: Alias_ZamkaLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090E:Starfield.esm

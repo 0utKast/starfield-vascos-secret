@@ -1,0 +1,590 @@
+FormKey: 000820:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_Quest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_QuestController
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Outpost
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Amoli
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Wen
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LodgeBench
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_PlayerShip
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_VascoFollow
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 8
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AmoliRef
+      Object: 05FA9E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WenRef
+      Object: 1874B4:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LodgeBenchRef
+      Object: 110FB4:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MQ101Quest
+      Object: 003448:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CrewVascoQuest
+      Object: 256F51:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCompanions
+      Object: 2A567C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SQCrew
+      Object: 2A567D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVLockedIn
+      Object: 0963E6:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVCarryWeight
+      Object: 0002DC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AVHarvesterRateMult
+      Object: 008407:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: GlobLockedInCompanion
+      Object: 0963E7:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TransceiverItem
+      Object: 000811:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResLead
+      Object: 005568:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResIron
+      Object: 00556E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAluminum
+      Object: 00557D:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResCopper
+      Object: 005576:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResBeryllium
+      Object: 0057D9:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResTungsten
+      Object: 00556B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResSealant
+      Object: 0055CC:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAdaptiveFrame
+      Object: 246B6A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocJemisonPlanet
+      Object: 01AB29:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocJemisonSurface
+      Object: 01AB2B:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocJemisonOrbit
+      Object: 01AB2C:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocNewAtlantis
+      Object: 01295A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdHarvesters
+      Object: 008406:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdPower
+      Object: 05A6DE:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdStorage
+      Object: 27319A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdStructures
+      Object: 2A7578:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdCrafting
+      Object: 2CFDE6:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdOutpostPreventPlacement
+      Object: 06902E:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdLocTypeSurface
+      Object: 016503:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: KwdLocTypeSettlement
+      Object: 022611:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoIntro
+      Object: 000851:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoIntroB
+      Object: 000861:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoIntroC
+      Object: 000862:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoBloqueoOtro
+      Object: 000852:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoDespegar
+      Object: 000853:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoOrbita
+      Object: 000854:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoEscaneado
+      Object: 000855:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoAterrizado
+      Object: 000856:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoFaltaExt
+      Object: 000857:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoExtractor
+      Object: 000858:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoFaltaPow
+      Object: 000859:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoEnergia
+      Object: 00085A:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoAlmacenOk
+      Object: 00085B:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoAlmacenTipos
+      Object: 000867:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoAlmacenUbicacion
+      Object: 000868:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoFaltaMarcos
+      Object: 00085C:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoTallerResumen
+      Object: 000863:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoTallerMarcos
+      Object: 000864:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoTallerPractica
+      Object: 000866:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoMatsOk
+      Object: 00085D:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoAlmacenRegreso
+      Object: 000869:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoEnlace
+      Object: 00085E:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoRefugio
+      Object: 00085F:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoCompletado
+      Object: 000860:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopVascoCompletadoB
+      Object: 000865:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerAcepta
+      Object: 000871:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerAterrizaje
+      Object: 000872:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerFaltaExt
+      Object: 000873:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerFaltaMarcos
+      Object: 000874:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: TopPlayerCompletado
+      Object: 000875:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgVascoStartMenu
+      Object: 000830:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgOtherCompanionLocked
+      Object: 000831:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgTransceiverMenu
+      Object: 000832:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep10Detail
+      Object: 000833:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep20Detail
+      Object: 000834:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep30Detail
+      Object: 000835:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep35Detail
+      Object: 000836:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep40Detail
+      Object: 000837:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep50Detail
+      Object: 000838:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep60Detail
+      Object: 000839:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep70Detail
+      Object: 00083A:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep75Detail
+      Object: 00083B:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgStep80Detail
+      Object: 00083C:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgAct1Complete
+      Object: 00083D:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgSupplyCheck
+      Object: 00083E:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgRecipeMenu
+      Object: 00083F:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgRecipeMarcos
+      Object: 000840:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgRecipeExtractor
+      Object: 000841:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgRecipeEnergia
+      Object: 000842:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgRecipeRefugio
+      Object: 000843:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: HelpFlycam
+      Object: 000844:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: HelpOutputLink
+      Object: 000845:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgVascoCalled
+      Object: 000846:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MsgVascoTallerMenu
+      Object: 000847:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: HelpTransceiverHotkey
+      Object: 000848:ElSecretoDeVasco.esm
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000820:ElSecretoDeVasco.esm
+      Alias: 0
+    Scripts:
+    - Name: ElSecretoDeVasco_VascoAlias
+Name:
+  TargetLanguage: English
+  Value: 'El secreto de Vasco: Capa 01'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  - RunOnce
+  Priority: 99
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Habla con Vasco en La Logia para descifrar la directiva Protocolo Pionero.
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Sube a tu nave en el Espaciopuerto y despega hacia la órbita de Jemison.
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Escanea Jemison desde órbita pulsando [LB] en el Mapa Estelar.
+- Index: 35
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Elige una zona con Plomo (Pb) fuera de Nueva Atlántida y aterriza.
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Sal de la nave, busca una veta de Plomo con el escáner [LB] y planta la baliza [X] -> [A].
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Construye un Extractor de Plomo sobre la veta (5 Fe, 4 Al, 2 W).
+- Index: 60
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Construye un Panel Solar en Energía para alimentar el extractor (4 Al, 3 Cu, 2 Be).
+- Index: 70
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Construye un Almacén: sólido para guardar el Plomo (3 Marcos Dinámicos, 6 Fe, 5 Al).'
+- Index: 75
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Conecta el Extractor al Almacén: sólido con Crear enlace de salida [B] -> [RT] -> [A].'
+- Index: 80
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Coloca Esclusa + Cuarto pequeño y dentro una Mesa de trabajo industrial (15 Al, 8 Pb, 7 Sellador, 3 Fe).'
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Capa 01 (Nodo Alfa) descifrada y certificada por Vasco. Recompensa Protocolo de Vasco I desbloqueada.
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Habla con Vasco en La Logia (Protocolo Pionero)
+  Targets:
+  - AliasID: 0
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Sube a tu nave y despega a la órbita de Jemison [X]
+  Targets:
+  - AliasID: 7
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Abre el Mapa Estelar en órbita y escanea Jemison [LB]
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Elige una zona con Plomo (Pb) en Jemison y aterriza [A -> X]
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Sal de la nave, busca una veta de Plomo [LB] y planta la Baliza [X -> A]
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Coloca un Extractor de Plomo sobre la veta (Vista aérea [Vista])
+  Targets:
+  - AliasID: 1
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Coloca una Matriz solar en Energía [LB]/[RB]
+  Targets:
+  - AliasID: 1
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Coloca un Almacén: sólido en Capacidad [LB]/[RB]'
+  Targets:
+  - AliasID: 1
+- Index: 75
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Crea Enlace de Salida desde el Extractor al Almacén [B -> RT -> A]
+  Targets:
+  - AliasID: 1
+- Index: 80
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Coloca Esclusa + Cuarto y dentro una Mesa de trabajo industrial
+  Targets:
+  - AliasID: 1
+- Index: 201
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Compra piezas a Amoli en Jemison Mercantile (Espaciopuerto)'
+  Targets:
+  - AliasID: 2
+- Index: 202
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Compra piezas a Wen en Centro de distribución de las CU (Distrito Comercial)'
+  Targets:
+  - AliasID: 3
+- Index: 203
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Ve al Taller de La Logia y fabrica 3 Marcos dinámicos (Mesa de trabajo industrial, 1 Fe + 1 Al)'
+  Targets:
+  - AliasID: 4
+- Index: 204
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Mina Aluminio (Al) en la luna Kurtz (órbita Jemison)'
+  Targets:
+  - AliasID: 5
+- Index: 205
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Opcional) Mina Hierro (Fe) en la luna Zamka (sistema Alpha Centauri)'
+  Targets:
+  - AliasID: 6
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - Essential
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_Outpost
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestLocationAlias
+  ID: 5
+  Name: Alias_KurtzLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090B:Starfield.esm
+- MutagenObjectType: QuestLocationAlias
+  ID: 6
+  Name: Alias_ZamkaLoc
+  Flags:
+  - Optional
+  ALFG: 0
+  SpecificLocation: 06090E:Starfield.esm
+- MutagenObjectType: QuestReferenceAlias
+  ID: 7
+  Name: Alias_PlayerShip
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 8
+  Name: Alias_VascoFollow
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  PackageData:
+  - 000818:ElSecretoDeVasco.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 9
+  Name: Alias_VascoSilentWait
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  PackageData:
+  - 000819:ElSecretoDeVasco.esm
+  VoiceTypes: Null

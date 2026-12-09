@@ -1,0 +1,9 @@
+FormKey: 000856:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoAterrizado
+FormVersion: 582
+Quest: 000820:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000916:ElSecretoDeVasco.esm

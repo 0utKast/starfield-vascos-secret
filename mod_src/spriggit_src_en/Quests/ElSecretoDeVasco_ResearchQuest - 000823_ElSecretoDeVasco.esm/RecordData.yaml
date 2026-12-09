@@ -1,0 +1,104 @@
+FormKey: 000823:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_ResearchQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Vasco''s Research: Outpost Technology'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 97
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Vasco has paused construction due to a missing technology requirement. If you do not yet have Outpost Engineering (Rank 1), unlock it in Menu -> Skills -> Science (requires 8 prior points in Science). Then use the Research Lab (The Lodge or your ship) and complete Outpost Development -> Outpost Construction 1.
+Objectives:
+- Index: 5
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Unlock 'Outpost Engineering' (Rank 1) in Menu -> Skills -> Science (requires 8 prior points in Science)
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Go to the Research Lab (The Lodge basement or your ship) and complete Outpost Development -> Outpost Construction 1
+  Targets:
+  - AliasID: 0
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Unlock ''Outpost Engineering'' (Rank 2) in Menu -> Skills -> Science (challenge: 5 different outpost modules + 1 point)'
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Use a Research Lab (build it on Andraphon, Crafting tab: 4 Al, 2 Cu, 2 Be; or use your ship / The Lodge) and complete Outpost Development -> Outpost Defense 1'
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (If short on materials) Buy from Amoli at Jemison Mercantile (Spaceport)
+  Targets:
+  - AliasID: 1
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (If short on materials) Buy from Wen at UC Distribution (Commercial District)
+  Targets:
+  - AliasID: 2
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: (If short on parts) Craft at the Industrial Workbench in The Lodge
+  Targets:
+  - AliasID: 3
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_LodgeResearch
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null

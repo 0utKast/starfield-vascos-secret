@@ -1,0 +1,984 @@
+{
+  "items": [
+    {
+      "id": "msgB_001",
+      "kind": "spriggit",
+      "es": "¿Por qué no arranca solo el Enlace intersistema?\nNecesita un aporte continuo de Helio-3:\n1. Pulsa [B] (toque corto) para entrar en Modo Modificar.\n2. Apunta al Almacenamiento de gas conectado a tu Extractor: helio-3 y pulsa [RT].\n3. Lleva el cable al contenedor cilíndrico de combustible en la esquina lateral de la plataforma de carga y pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct3FuelTip (Description)",
+      "en": "Why won't the Inter-System Cargo Link start on its own?\nIt needs a continuous supply of Helium-3:\n1. Press [B] (short tap) to enter Modify Mode.\n2. Aim at the Storage - Gas container connected to your Extractor - Helium-3 and press [RT].\n3. Run the link to the cylindrical fuel tank on the side corner of the cargo pad and press [A].\n"
+    },
+    {
+      "id": "msgB_002",
+      "kind": "spriggit",
+      "es": "Paso 4: Enlace de combustible Helio-3\n",
+      "context": "ElSecretoDeVasco_MsgAct3FuelTip (Name)",
+      "en": "Step 4: Helium-3 Fuel Link\n"
+    },
+    {
+      "id": "msgB_003",
+      "kind": "spriggit",
+      "es": "He calculado lo que falta entre inventario, nave y Andraphon para el Extractor: helio-3:\n- Aluminio (Al): faltan %.0f\n- Níquel (Ni): faltan %.0f\n- Cobre (Cu): faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing50 (Description)",
+      "en": "I calculated what is missing across your inventory, ship, and Andraphon for the Extractor - Helium-3:\n- Aluminum (Al): %.0f needed\n- Nickel (Ni): %.0f needed\n- Copper (Cu): %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_004",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (Extractor: helio-3)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing50 (Name)",
+      "en": "Vasco: Missing Materials (Extractor - Helium-3)\n"
+    },
+    {
+      "id": "msgB_005",
+      "kind": "spriggit",
+      "es": "Pedir lo que falta por radio (Galileo III)",
+      "context": "ElSecretoDeVasco_MsgAct3Missing50 (MenuButtons[0].Text)",
+      "en": "Order missing items via radio (Galileo III)"
+    },
+    {
+      "id": "msgB_006",
+      "kind": "spriggit",
+      "es": "Abrir tienda por radio (comprar / vender)",
+      "context": "ElSecretoDeVasco_MsgAct3Missing50 (MenuButtons[1].Text)",
+      "en": "Open radio store (buy / sell)"
+    },
+    {
+      "id": "msgB_007",
+      "kind": "spriggit",
+      "es": "Para construir el Almacenamiento de gas en Andraphon faltan:\n- Marcos dinámicos: faltan %.0f\n- Cobre (Cu): faltan %.0f\n- Tungsteno (W): faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing55 (Description)",
+      "en": "To build the Storage - Gas on Andraphon, you are missing:\n- Adaptive Frames: %.0f needed\n- Copper (Cu): %.0f needed\n- Tungsten (W): %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_008",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (Almacenamiento de gas)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing55 (Name)",
+      "en": "Vasco: Missing Materials (Storage - Gas)\n"
+    },
+    {
+      "id": "msgB_009",
+      "kind": "spriggit",
+      "es": "Para colocar un Enlace de cargamento: intersistema faltan:\n- Hierro (Fe): faltan %.0f\n- Aluminio (Al): faltan %.0f\n- Repetidor de comunicaciones: faltan %.0f\n- Medidores de reacción: faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing60 (Description)",
+      "en": "To place a Cargo Link - Inter-System, you are missing:\n- Iron (Fe): %.0f needed\n- Aluminum (Al): %.0f needed\n- Comm Relay: %.0f needed\n- Reactive Gauges: %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_010",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (Enlace intersistema)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing60 (Name)",
+      "en": "Vasco: Missing Materials (Inter-System Link)\n"
+    },
+    {
+      "id": "msgB_011",
+      "kind": "spriggit",
+      "es": "Para construir el Puesto de tripulación faltan:\n- Aluminio (Al): faltan %.0f\n- Hierro (Fe): faltan %.0f\n- Níquel (Ni): faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing80 (Description)",
+      "en": "To build the Crew Station, you are missing:\n- Aluminum (Al): %.0f needed\n- Iron (Fe): %.0f needed\n- Nickel (Ni): %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_012",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (Puesto de tripulación)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing80 (Name)",
+      "en": "Vasco: Missing Materials (Crew Station)\n"
+    },
+    {
+      "id": "msgB_013",
+      "kind": "spriggit",
+      "es": "Para investigar Defensa de los puestos 1 en el laboratorio faltan (inventario + nave):\n- Aluminio (Al): faltan %.0f  | Titanio (Ti): faltan %.0f\n- Cable ingravidez: faltan %.0f | Cobre (Cu): faltan %.0f\n- Flúor (F): faltan %.0f       | Baterías positrones: faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing90Research (Description)",
+      "en": "To research Outpost Defense 1 at the Research Lab, you are missing (inventory + ship):\n- Aluminum (Al): %.0f needed  | Titanium (Ti): %.0f needed\n- Zero Wire: %.0f needed      | Copper (Cu): %.0f needed\n- Fluorine (F): %.0f needed   | Positron Batteries: %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_014",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (Defensa de los puestos 1)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing90Research (Name)",
+      "en": "Vasco: Missing Materials (Outpost Defense 1)\n"
+    },
+    {
+      "id": "msgB_015",
+      "kind": "spriggit",
+      "es": "Lo que aún necesitas para el perímetro defensivo restante en Andraphon:\n- Aluminio (Al): faltan %.0f | Hierro (Fe): faltan %.0f\n- Berilio (Be): faltan %.0f  | Plomo (Pb): faltan %.0f\n- Cable ingravidez: faltan %.0f\n\nUsa el botón de abajo para pedirlos al instante por radio con la Galileo III o abre la tienda de compra y venta desde el Transceptor.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing95Defense (Description)",
+      "en": "What you still need for the remaining defensive perimeter on Andraphon:\n- Aluminum (Al): %.0f needed | Iron (Fe): %.0f needed\n- Beryllium (Be): %.0f needed | Lead (Pb): %.0f needed\n- Zero Wire: %.0f needed\n\nUse the button below to order them instantly via radio from the Galileo III, or open the buy/sell store from the Transceiver.\n"
+    },
+    {
+      "id": "msgB_016",
+      "kind": "spriggit",
+      "es": "Vasco: Faltan materiales (2 Torretas + Minibot)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Missing95Defense (Name)",
+      "en": "Vasco: Missing Materials (2 Turrets + Mini Bot)\n"
+    },
+    {
+      "id": "msgB_017",
+      "kind": "spriggit",
+      "es": "Vasco ha descifrado la tercera y última capa de la directiva de Barrett y Walter Stroud:\n\nObjetivo: fundar la estación de Helio-3 en Andraphon (sistema Narion), conectar un Enlace de cargamento intersistema con Alfa Centauri, asignar tripulación real y defender la base frente a una incursión de la Flota Carmesí.\n\n¿Quieres iniciar ahora la Capa 03: Red Interestelar?\n",
+      "context": "ElSecretoDeVasco_MsgAct3OfferMenu (Description)",
+      "en": "Vasco has decrypted the third and final layer of Barrett and Walter Stroud's directive:\n\nObjective: establish the Helium-3 station on Andraphon (Narion system), connect a Cargo Link - Inter-System to Alpha Centauri, assign actual crew, and defend the base against a Crimson Fleet raid.\n\nDo you want to start Layer 03: Interstellar Network now?\n"
+    },
+    {
+      "id": "msgB_018",
+      "kind": "spriggit",
+      "es": "Capa 03 Desbloqueada: Red Interestelar\n",
+      "context": "ElSecretoDeVasco_MsgAct3OfferMenu (Name)",
+      "en": "Layer 03 Unlocked: Interstellar Network\n"
+    },
+    {
+      "id": "msgB_019",
+      "kind": "spriggit",
+      "es": "Iniciar Capa 03: Red Interestelar",
+      "context": "ElSecretoDeVasco_MsgAct3OfferMenu (MenuButtons[0].Text)",
+      "en": "Start Layer 03: Interstellar Network"
+    },
+    {
+      "id": "msgB_020",
+      "kind": "spriggit",
+      "es": "Hablar normalmente con Vasco",
+      "context": "ElSecretoDeVasco_MsgAct3OfferMenu (MenuButtons[1].Text)",
+      "en": "Talk normally with Vasco"
+    },
+    {
+      "id": "msgB_021",
+      "kind": "spriggit",
+      "es": "Otro miembro de la tripulación está bloqueado por otra misión.\n\nTermina ese encargo primero para que Vasco pueda guiarte por el Acto III.\n",
+      "context": "ElSecretoDeVasco_MsgAct3OtherCompanionLocked (Description)",
+      "en": "Another crew member is currently locked by another mission.\n\nFinish that assignment first so Vasco can guide you through Act III.\n"
+    },
+    {
+      "id": "msgB_022",
+      "kind": "spriggit",
+      "es": "Acompañante Exclusivo en Curso\n",
+      "context": "ElSecretoDeVasco_MsgAct3OtherCompanionLocked (Name)",
+      "en": "Exclusive Companion Active\n"
+    },
+    {
+      "id": "msgB_023",
+      "kind": "spriggit",
+      "es": "Las emisiones de Helio-3 de tu enlace intersistema han sido interceptadas.\nUna patrulla hostil de la Flota Carmesí acaba de tomar posición alrededor del puesto de Andraphon.\n\nRechaza el asalto junto a tus Torretas Mk I, el Minibot de seguridad, tu tripulante asignado y Vasco.\n",
+      "context": "ElSecretoDeVasco_MsgAct3RaidAlert (Description)",
+      "en": "The Helium-3 emissions from your inter-system link have been intercepted.\nA hostile Crimson Fleet patrol has just taken up positions around the Andraphon outpost.\n\nRepel the assault alongside your Mk I Turrets, Security Mini Bot, assigned crew member, and Vasco.\n"
+    },
+    {
+      "id": "msgB_024",
+      "kind": "spriggit",
+      "es": "¡ALERTA DE PERÍMETRO — FLOTA CARMESÍ!\n",
+      "context": "ElSecretoDeVasco_MsgAct3RaidAlert (Name)",
+      "en": "PERIMETER ALERT - CRIMSON FLEET!\n"
+    },
+    {
+      "id": "msgB_025",
+      "kind": "spriggit",
+      "es": "A defender la base",
+      "context": "ElSecretoDeVasco_MsgAct3RaidAlert (MenuButtons[0].Text)",
+      "en": "Defend the base"
+    },
+    {
+      "id": "msgB_026",
+      "kind": "spriggit",
+      "es": "Puesto de tripulación (pestaña Varios):\n   - 5 Aluminio (Al)\n   - 2 Hierro (Fe)\n   - 3 Níquel (Ni)\n\nHabilita 2 plazas de tripulación en el puesto sin perks extra.\nLuego abre [Menú] -> Nave (abajo izquierda) -> [Y] Tripulación y asigna al menos 1 especialista a Andraphon.\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeCrew (Description)",
+      "en": "Crew Station (Miscellaneous tab):\n   - 5 Aluminum (Al)\n   - 2 Iron (Fe)\n   - 3 Nickel (Ni)\n\nGrants 2 outpost crew slots without extra perks.\nThen open [Menu] -> Ship (bottom left) -> [Y] Crew and assign at least 1 specialist to Andraphon.\n"
+    },
+    {
+      "id": "msgB_027",
+      "kind": "spriggit",
+      "es": "Receta: Puesto de tripulación\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeCrew (Name)",
+      "en": "Recipe: Crew Station\n"
+    },
+    {
+      "id": "msgB_028",
+      "kind": "spriggit",
+      "es": "Laboratorio de investigación en la base (pestaña Fabricación):\n   - 4 Aluminio + 2 Cobre + 2 Berilio\n\nProyecto Defensa de los puestos 1 (Laboratorio de investigación):\n   Requisito: Ingeniería de puestos Rango 2\n   Materiales: 30 Aluminio + 10 Titanio + 8 Cables ingravidez + 5 Cobre + 5 Flúor + 3 Baterías de positrones\n   (Batería de positrones en Mesa industrial: 1 Reóstato de grado tau + 2 Antimonio + 2 Vanadio).\n\nTorreta balística Mk I (pestaña Defensas):\n   - 4 Hierro + 2 Berilio + 3 Plomo\nTorreta láser Mk I (pestaña Defensas):\n   - 4 Aluminio + 2 Berilio + 3 Flúor + 2 Cloro\n\nMinibot de seguridad (pestaña Robots, requiere Defensa de los puestos 1):\n   - 4 Aluminio + 2 Cables de ingravidez + 3 Berilio\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeDefense (Description)",
+      "en": "Research Lab at the outpost (Crafting tab):\n   - 4 Aluminum + 2 Copper + 2 Beryllium\n\nOutpost Defense 1 project (Research Lab):\n   Requirement: Outpost Engineering Rank 2\n   Materials: 30 Aluminum + 10 Titanium + 8 Zero Wire + 5 Copper + 5 Fluorine + 3 Positron Batteries\n   (Positron Battery at Industrial Workbench: 1 Tau Grade Rheostat + 2 Antimony + 2 Vanadium).\n\nBallistic Turret Mk I (Defenses tab):\n   - 4 Iron + 2 Beryllium + 3 Lead\nLaser Turret Mk I (Defenses tab):\n   - 4 Aluminum + 2 Beryllium + 3 Fluorine + 2 Chlorine\n\nSecurity Mini Bot (Robots tab, requires Outpost Defense 1):\n   - 4 Aluminum + 2 Zero Wire + 3 Beryllium\n"
+    },
+    {
+      "id": "msgB_029",
+      "kind": "spriggit",
+      "es": "Recetas: Defensa de los puestos 1 y Defensas\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeDefense (Name)",
+      "en": "Recipes: Outpost Defense 1 and Defenses\n"
+    },
+    {
+      "id": "msgB_030",
+      "kind": "spriggit",
+      "es": "1. Extractor: helio-3 (pestaña Extractores):\n   - 5 Aluminio (Al)\n   - 4 Níquel (Ni)\n   - 3 Cobre (Cu)\n   (Requiere 5 unidades de energía).\n\n2. Almacenamiento de gas (pestaña Capacidad):\n   - 3 Marcos dinámicos\n   - 6 Cobre (Cu)\n   - 5 Tungsteno (W)\n\nRecuerda enlazar [B] -> [RT] -> [A] del Extractor al Almacenamiento de gas.\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeHe3 (Description)",
+      "en": "1. Extractor - Helium-3 (Extractors tab):\n   - 5 Aluminum (Al)\n   - 4 Nickel (Ni)\n   - 3 Copper (Cu)\n   (Requires 5 Power).\n\n2. Storage - Gas (Storage tab):\n   - 3 Adaptive Frames\n   - 6 Copper (Cu)\n   - 5 Tungsten (W)\n\nRemember to link [B] -> [RT] -> [A] from the Extractor to the Storage - Gas.\n"
+    },
+    {
+      "id": "msgB_031",
+      "kind": "spriggit",
+      "es": "Receta: Extractor: helio-3 y Almacenamiento de gas\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeHe3 (Name)",
+      "en": "Recipe: Extractor - Helium-3 and Storage - Gas\n"
+    },
+    {
+      "id": "msgB_032",
+      "kind": "spriggit",
+      "es": "Enlace de cargamento: intersistema (pestaña Varios, con depósito lateral de Helio-3):\n   - 20 Hierro (Fe) + 12 Aluminio (Al)\n   - 1 Repetidor de comunicaciones\n   - 3 Medidores de reacción\n\nCómo fabricarlos en Mesa de trabajo industrial:\n   - Repetidor de comunicaciones = 1 Reóstato de grado tau (1 Be + 1 Cu) + 1 Imán isocéntrico (1 Ni + 1 Co)\n   - Medidor de reacción = 2 Aluminio (Al) + 1 Cobre (Cu)\n\nTiendas (stock aleatorio): Apex Electronics y Autoridad Comercial (El Pozo), Outland y Centro de distribución CU (Nueva Atlántida), Midtown Minerals (Akila).\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeInterLink (Description)",
+      "en": "Cargo Link - Inter-System (Miscellaneous tab, with side Helium-3 fuel tank):\n   - 20 Iron (Fe) + 12 Aluminum (Al)\n   - 1 Comm Relay\n   - 3 Reactive Gauges\n\nHow to craft them at an Industrial Workbench:\n   - Comm Relay = 1 Tau Grade Rheostat (1 Be + 1 Cu) + 1 Isocentric Magnet (1 Ni + 1 Co)\n   - Reactive Gauge = 2 Aluminum (Al) + 1 Copper (Cu)\n\nVendors (random stock): Apex Electronics and Trade Authority (The Well), Outland and UC Distribution Center (New Atlantis), Midtown Minerals (Akila City).\n"
+    },
+    {
+      "id": "msgB_033",
+      "kind": "spriggit",
+      "es": "Receta: Enlace de cargamento: intersistema\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeInterLink (Name)",
+      "en": "Recipe: Cargo Link - Inter-System\n"
+    },
+    {
+      "id": "msgB_034",
+      "kind": "spriggit",
+      "es": "Elige el módulo o requisito de la Capa 03 que quieres revisar:\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (Description)",
+      "en": "Choose which Layer 03 module or requirement you want to review:\n"
+    },
+    {
+      "id": "msgB_035",
+      "kind": "spriggit",
+      "es": "Recetas — Capa 03: Red Interestelar\n",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (Name)",
+      "en": "Recipes - Layer 03: Interstellar Network\n"
+    },
+    {
+      "id": "msgB_036",
+      "kind": "spriggit",
+      "es": "Extractor: helio-3 y Almacenamiento de gas",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (MenuButtons[0].Text)",
+      "en": "Extractor - Helium-3 and Storage - Gas"
+    },
+    {
+      "id": "msgB_037",
+      "kind": "spriggit",
+      "es": "Enlace de cargamento: intersistema",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (MenuButtons[1].Text)",
+      "en": "Cargo Link - Inter-System"
+    },
+    {
+      "id": "msgB_038",
+      "kind": "spriggit",
+      "es": "Puesto de tripulación",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (MenuButtons[2].Text)",
+      "en": "Crew Station"
+    },
+    {
+      "id": "msgB_039",
+      "kind": "spriggit",
+      "es": "Defensa de los puestos 1, Torretas y Minibot",
+      "context": "ElSecretoDeVasco_MsgAct3RecipeMenu (MenuButtons[3].Text)",
+      "en": "Outpost Defense 1, Turrets & Mini Bot"
+    },
+    {
+      "id": "msgB_040",
+      "kind": "spriggit",
+      "es": "El proyecto 'Defensa de los puestos 1' requiere 'Ingeniería de puestos' en Rango 2 (Menú -> Habilidades -> Ciencia, 3.ª fila).\n\n¿Cómo funciona el Rango 2?\n- Completa su desafío natural (construir 5 módulos distintos en tus puestos — casi hecho entre Acto I, II y Andraphon) e invierte 1 punto de habilidad.\n\nHabilidades relacionadas para seguir creciendo después:\n- Gestión de puestos (Social, Nivel 3): amplía enlaces y capacidad máxima de tripulación.\n- Asentamiento planetario (Ciencia, Nivel 4): permite colonizar planetas con entornos extremos.\n",
+      "context": "ElSecretoDeVasco_MsgAct3SkillRank2Gate (Description)",
+      "en": "The 'Outpost Defense 1' project requires 'Outpost Engineering' Rank 2 (Menu -> Skills -> Science, 3rd row).\n\nHow does Rank 2 work?\n- Complete its challenge (build 5 different outpost modules - mostly done across Act I, II, and Andraphon) and spend 1 skill point.\n\nRelated skills to expand further later:\n- Outpost Management (Social, Tier 3): increases max cargo links and crew capacity.\n- Planetary Habitation (Science, Tier 4): lets you build outposts on planets with extreme environments.\n"
+    },
+    {
+      "id": "msgB_041",
+      "kind": "spriggit",
+      "es": "Vasco: Requisito Ingeniería de puestos Rango 2\n",
+      "context": "ElSecretoDeVasco_MsgAct3SkillRank2Gate (Name)",
+      "en": "Vasco: Outpost Engineering Rank 2 Requirement\n"
+    },
+    {
+      "id": "msgB_042",
+      "kind": "spriggit",
+      "es": "Una patrulla de la Flota Carmesí está atacando el perímetro de Andraphon. Elimina a todos los piratas junto a tus torretas, el Minibot de seguridad, la tripulación y Vasco.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step100Detail (Description)",
+      "en": "A Crimson Fleet patrol is attacking the Andraphon perimeter. Eliminate all pirates alongside your turrets, Security Mini Bot, crew, and Vasco.\n"
+    },
+    {
+      "id": "msgB_043",
+      "kind": "spriggit",
+      "es": "Paso actual: Rechazar incursión pirata\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step100Detail (Name)",
+      "en": "Current Step: Repel Pirate Raid\n"
+    },
+    {
+      "id": "msgB_044",
+      "kind": "spriggit",
+      "es": "Has defendido Andraphon. Habla o quédate junto a Vasco para escuchar el descifrado final del archivo de Barrett y Walter Stroud.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step110Detail (Description)",
+      "en": "You have defended Andraphon. Speak with or stay near Vasco to hear the final decryption of Barrett and Walter Stroud's archive.\n"
+    },
+    {
+      "id": "msgB_045",
+      "kind": "spriggit",
+      "es": "Paso actual: Archivo final de Vasco\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step110Detail (Name)",
+      "en": "Current Step: Vasco's Final Archive\n"
+    },
+    {
+      "id": "msgB_046",
+      "kind": "spriggit",
+      "es": "Abre el Mapa Estelar, selecciona el sistema Narion (1 salto desde Alfa Centauri), elige el planeta Sumati y viaja a la órbita de su luna Andraphon.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step20Detail (Description)",
+      "en": "Open the Star Map, select the Narion system (1 jump from Alpha Centauri), choose the planet Sumati, and travel to orbit around its moon Andraphon.\n"
+    },
+    {
+      "id": "msgB_047",
+      "kind": "spriggit",
+      "es": "Paso actual: Saltar a Andraphon (Narion)\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step20Detail (Name)",
+      "en": "Current Step: Jump to Andraphon (Narion)\n"
+    },
+    {
+      "id": "msgB_048",
+      "kind": "spriggit",
+      "es": "En órbita de Andraphon, pulsa [LB] para escanear los recursos, elige una zona verde con Helio-3 (He-3) y pulsa [X] para aterrizar.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step30Detail (Description)",
+      "en": "In orbit around Andraphon, press [LB] to scan resources, select a green zone containing Helium-3 (He-3), and press [X] to land.\n"
+    },
+    {
+      "id": "msgB_049",
+      "kind": "spriggit",
+      "es": "Paso actual: Escanear y aterrizar en He-3\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step30Detail (Name)",
+      "en": "Current Step: Scan & Land on He-3\n"
+    },
+    {
+      "id": "msgB_050",
+      "kind": "spriggit",
+      "es": "Sal de la nave, activa el escáner con [LB] y pulsa [X] para llevar la baliza en la mano.\nRecuerda: no busques rocas sueltas; camina sobre las manchas coloreadas del suelo mirando la lista arriba a la izquierda hasta que aparezca Helio-3 (He-3) y pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step40Detail (Description)",
+      "en": "Exit your ship, open the Hand Scanner ([LB]), and press [X] to equip the Outpost Beacon.\nRemember: don't look for loose rocks; walk across the colored ground patches while watching the top-left resource list until Helium-3 (He-3) appears, then press [A].\n"
+    },
+    {
+      "id": "msgB_051",
+      "kind": "spriggit",
+      "es": "Paso actual: Fundar el puesto en Andraphon\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step40Detail (Name)",
+      "en": "Current Step: Found Outpost on Andraphon\n"
+    },
+    {
+      "id": "msgB_052",
+      "kind": "spriggit",
+      "es": "Entra en Construcción [X], abre Extractores [LB]/[RB] y coloca un Extractor: helio-3 sobre la veta.\nCoste: 5 Aluminio + 4 Níquel + 3 Cobre.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step50Detail (Description)",
+      "en": "Enter Build Mode [X], open Extractors [LB]/[RB], and place an Extractor - Helium-3 on the vein.\nCost: 5 Aluminum + 4 Nickel + 3 Copper.\n"
+    },
+    {
+      "id": "msgB_053",
+      "kind": "spriggit",
+      "es": "Paso 1: Extractor: helio-3\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step50Detail (Name)",
+      "en": "Step 1: Extractor - Helium-3\n"
+    },
+    {
+      "id": "msgB_054",
+      "kind": "spriggit",
+      "es": "1. Asegúrate de tener al menos 5 de energía (Energía [LB]/[RB]).\n2. En Capacidad [LB]/[RB], coloca un Almacenamiento de gas (NO Almacén: pequeño ni Contenedor de transferencia).\n3. Pulsa [B], apunta al Extractor: helio-3 -> [RT] -> apunta al Almacenamiento de gas -> [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step55Detail (Description)",
+      "en": "1. Make sure you have at least 5 Power (Power [LB]/[RB]).\n2. Under Storage [LB]/[RB], place a Storage - Gas (NOT Warehouse - Small or Transfer Container).\n3. Press [B], aim at Extractor - Helium-3 -> [RT] -> aim at Storage - Gas -> [A].\n"
+    },
+    {
+      "id": "msgB_055",
+      "kind": "spriggit",
+      "es": "Paso 2: Energía + Almacenamiento de gas + Enlace\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step55Detail (Name)",
+      "en": "Step 2: Power + Storage - Gas + Link\n"
+    },
+    {
+      "id": "msgB_056",
+      "kind": "spriggit",
+      "es": "En Varios [LB]/[RB], construye un Enlace de cargamento: intersistema en Andraphon.\nCoste: 20 Hierro + 12 Aluminio + 1 Repetidor de comunicaciones + 3 Medidores de reacción.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step60Detail (Description)",
+      "en": "Under Miscellaneous [LB]/[RB], build a Cargo Link - Inter-System on Andraphon.\nCost: 20 Iron + 12 Aluminum + 1 Comm Relay + 3 Reactive Gauges.\n"
+    },
+    {
+      "id": "msgB_057",
+      "kind": "spriggit",
+      "es": "Paso 3: Enlace de cargamento: intersistema\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step60Detail (Name)",
+      "en": "Step 3: Cargo Link - Inter-System\n"
+    },
+    {
+      "id": "msgB_058",
+      "kind": "spriggit",
+      "es": "Pulsa [B] (Modificar), selecciona tu Almacenamiento de gas con Helio-3, pulsa [RT] (Crear enlace de salida) y llévalo al contenedor de combustible lateral de la plataforma intersistema [A].\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step65Detail (Description)",
+      "en": "Press [B] (Modify), select your Storage - Gas containing Helium-3, press [RT] (Create Output Link), and connect it to the side fuel tank on the inter-system pad [A].\n"
+    },
+    {
+      "id": "msgB_059",
+      "kind": "spriggit",
+      "es": "Paso 4: Enlazar combustible Helio-3\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step65Detail (Name)",
+      "en": "Step 4: Link Helium-3 Fuel\n"
+    },
+    {
+      "id": "msgB_060",
+      "kind": "spriggit",
+      "es": "Viaja a tu puesto de Zamka (Alfa Centauri), coloca allí un segundo Enlace de cargamento: intersistema y usa su consola de control [A] para emparejarlo con Andraphon.\nCoste: 20 Hierro + 12 Aluminio + 1 Repetidor de comunicaciones + 3 Medidores de reacción.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step70Detail (Description)",
+      "en": "Travel to your Zamka outpost (Alpha Centauri), place a second Cargo Link - Inter-System there, and use its control console [A] to link it with Andraphon.\nCost: 20 Iron + 12 Aluminum + 1 Comm Relay + 3 Reactive Gauges.\n"
+    },
+    {
+      "id": "msgB_061",
+      "kind": "spriggit",
+      "es": "Paso 5: Conectar Zamka <-> Andraphon\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step70Detail (Name)",
+      "en": "Step 5: Connect Zamka <-> Andraphon\n"
+    },
+    {
+      "id": "msgB_062",
+      "kind": "spriggit",
+      "es": "Regresa a Andraphon, entra en Construcción [X], ve a Varios [LB]/[RB] y construye un Puesto de tripulación.\nCoste: 5 Aluminio + 2 Hierro + 3 Níquel.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step80Detail (Description)",
+      "en": "Return to Andraphon, enter Build Mode [X], go to Miscellaneous [LB]/[RB], and build a Crew Station.\nCost: 5 Aluminum + 2 Iron + 3 Nickel.\n"
+    },
+    {
+      "id": "msgB_063",
+      "kind": "spriggit",
+      "es": "Paso 6: Puesto de tripulación\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step80Detail (Name)",
+      "en": "Step 6: Crew Station\n"
+    },
+    {
+      "id": "msgB_064",
+      "kind": "spriggit",
+      "es": "1. Abre el menú general -> ficha de tu Nave (abajo izquierda) -> pulsa [Y] (Tripulación).\n2. Selecciona un especialista libre y pulsa [A] para asignarlo a Andraphon.\n3. Si no tienes tripulante disponible, ve a The Viewport (Espaciopuerto de Nueva Atlántida) o a La Logia.\n\nNota técnica: 'Gestión de puestos' (Social) amplía los límites de puestos/enlaces, y 'Asentamiento planetario' (Ciencia) permite construir en planetas extremos.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step85Detail (Description)",
+      "en": "1. Open the main Menu -> Ship tab (bottom left) -> press [Y] (Crew).\n2. Select an available specialist and press [A] to assign them to Andraphon.\n3. If you have no crew available, visit The Viewport (New Atlantis Spaceport) or The Lodge.\n\nTechnical note: 'Outpost Management' (Social) raises outpost/link limits, and 'Planetary Habitation' (Science) lets you build on extreme planets.\n"
+    },
+    {
+      "id": "msgB_065",
+      "kind": "spriggit",
+      "es": "Paso 7: Asignar tripulante a Andraphon\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step85Detail (Name)",
+      "en": "Step 7: Assign Crew to Andraphon\n"
+    },
+    {
+      "id": "msgB_066",
+      "kind": "spriggit",
+      "es": "1. Asegúrate de tener 'Ingeniería de puestos' en Rango 2 (Menú -> Habilidades -> Ciencia).\n2. Construye un Laboratorio de investigación en tu hábitat de Andraphon (pestaña Fabricación: 4 Al + 2 Cu + 2 Be) — o usa el de tu nave / La Logia — y completa Desarrollo de puestos -> Defensa de los puestos 1.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step90Detail (Description)",
+      "en": "1. Make sure you have 'Outpost Engineering' at Rank 2 (Menu -> Skills -> Science).\n2. Build a Research Lab at your Andraphon outpost (Crafting tab: 4 Al + 2 Cu + 2 Be) - or use the one on your ship / The Lodge - and complete Outpost Development -> Outpost Defense 1.\n"
+    },
+    {
+      "id": "msgB_067",
+      "kind": "spriggit",
+      "es": "Paso 8: Defensa de los puestos 1\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step90Detail (Name)",
+      "en": "Step 8: Outpost Defense 1\n"
+    },
+    {
+      "id": "msgB_068",
+      "kind": "spriggit",
+      "es": "En Andraphon:\n1. En Defensas [LB]/[RB], coloca al menos 2 Torretas (Mk I balísticas o láser) con energía suficiente.\n2. En Robots [LB]/[RB], coloca 1 Minibot de seguridad.\n\nCuando salgas del modo construcción, el perímetro entrará en guardia real.\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step95Detail (Description)",
+      "en": "On Andraphon:\n1. Under Defenses [LB]/[RB], place at least 2 Turrets (Ballistic or Laser Mk I) with sufficient power.\n2. Under Robots [LB]/[RB], place 1 Security Mini Bot.\n\nWhen you exit Build Mode, the perimeter will go on active alert.\n"
+    },
+    {
+      "id": "msgB_069",
+      "kind": "spriggit",
+      "es": "Paso 9: Construir perímetro defensivo\n",
+      "context": "ElSecretoDeVasco_MsgAct3Step95Detail (Name)",
+      "en": "Step 9: Build Defensive Perimeter\n"
+    },
+    {
+      "id": "msgB_070",
+      "kind": "spriggit",
+      "es": "Has completado las tres capas de El secreto de Vasco. Consulta el archivo 'Legado de Constelación' en tu inventario (Notas) y usa el enlace comercial por radio de este Transceptor para acceder a tu recompensa final: compra de recursos, munición (todos los calibres) y curación con reposición cada 24 h UT.\n",
+      "context": "ElSecretoDeVasco_MsgAct3StepDoneDetail (Description)",
+      "en": "You have completed all three layers of Vasco's Secret. Check the 'Constellation Legacy' slate in your inventory (Notes), and use this Transceiver's radio trade link to access your final reward: resources, ammo (all calibers), and healing supplies restocked every 24h UT.\n"
+    },
+    {
+      "id": "msgB_071",
+      "kind": "spriggit",
+      "es": "Capa 03 completada\n",
+      "context": "ElSecretoDeVasco_MsgAct3StepDoneDetail (Name)",
+      "en": "Layer 03 Completed\n"
+    },
+    {
+      "id": "msgB_072",
+      "kind": "spriggit",
+      "es": "- Hierro (Fe): %.0f       | Aluminio (Al): %.0f\n- Níquel (Ni): %.0f       | Cobre (Cu): %.0f\n- Titanio (Ti): %.0f      | Repetidores com.: %.0f\n- Med. reacción: %.0f     | Baterías positr.: %.0f\n- Cables ingravidez: %.0f\n",
+      "context": "ElSecretoDeVasco_MsgAct3SupplyCheck (Description)",
+      "en": "- Iron (Fe): %.0f         | Aluminum (Al): %.0f\n- Nickel (Ni): %.0f       | Copper (Cu): %.0f\n- Titanium (Ti): %.0f     | Comm Relays: %.0f\n- Reactive Gauges: %.0f  | Positron Batteries: %.0f\n- Zero Wire: %.0f\n"
+    },
+    {
+      "id": "msgB_073",
+      "kind": "spriggit",
+      "es": "Materiales Capa 03 (Inventario + Nave + Andraphon)\n",
+      "context": "ElSecretoDeVasco_MsgAct3SupplyCheck (Name)",
+      "en": "Layer 03 Materials (Inventory + Ship + Andraphon)\n"
+    },
+    {
+      "id": "msgB_074",
+      "kind": "spriggit",
+      "es": "Directiva final activa en Andraphon (Narion) <-> Alfa Centauri:\n",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (Description)",
+      "en": "Final directive active on Andraphon (Narion) <-> Alpha Centauri:\n"
+    },
+    {
+      "id": "msgB_075",
+      "kind": "spriggit",
+      "es": "Transceptor de Constelación (Capa 03: Red Interestelar)\n",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (Name)",
+      "en": "Constellation Transceiver (Layer 03: Interstellar Network)\n"
+    },
+    {
+      "id": "msgB_076",
+      "kind": "spriggit",
+      "es": "¿Qué toca ahora? (paso a paso)",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (MenuButtons[0].Text)",
+      "en": "What's next? (step by step)"
+    },
+    {
+      "id": "msgB_077",
+      "kind": "spriggit",
+      "es": "Comprobar suministros / requisitos",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (MenuButtons[2].Text)",
+      "en": "Check supplies / requirements"
+    },
+    {
+      "id": "msgB_078",
+      "kind": "spriggit",
+      "es": "Logística comercial por radio (Galileo III)",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (MenuButtons[3].Text)",
+      "en": "Radio trade logistics (Galileo III)"
+    },
+    {
+      "id": "msgB_079",
+      "kind": "spriggit",
+      "es": "Recetas de la Capa 03",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverMenu (MenuButtons[5].Text)",
+      "en": "Layer 03 recipes"
+    },
+    {
+      "id": "msgB_080",
+      "kind": "spriggit",
+      "es": "Has completado la Capa 02 (Kurtz + Zamka). La Capa 03: Red Interestelar (Andraphon, Narion) está lista cuando quieras:\n",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (Description)",
+      "en": "You have completed Layer 02 (Kurtz + Zamka). Layer 03: Interstellar Network (Andraphon, Narion) is ready whenever you are:\n"
+    },
+    {
+      "id": "msgB_081",
+      "kind": "spriggit",
+      "es": "Transceptor de Constelación — Capa 03 Lista\n",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (Name)",
+      "en": "Constellation Transceiver - Layer 03 Ready\n"
+    },
+    {
+      "id": "msgB_082",
+      "kind": "spriggit",
+      "es": "Iniciar Capa 03: Red Interestelar (Vasco)",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (MenuButtons[0].Text)",
+      "en": "Start Layer 03: Interstellar Network (Vasco)"
+    },
+    {
+      "id": "msgB_083",
+      "kind": "spriggit",
+      "es": "Leer resumen del Acto II",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (MenuButtons[1].Text)",
+      "en": "Read Act II summary"
+    },
+    {
+      "id": "msgB_084",
+      "kind": "spriggit",
+      "es": "Recetas del Acto II",
+      "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (MenuButtons[5].Text)",
+      "en": "Act II recipes"
+    },
+    {
+      "id": "msgB_085",
+      "kind": "spriggit",
+      "es": "Ya tienes al menos un nuevo tripulante en tu plantilla.\n\nPara incorporarlo:\n1. Abre [Menú] -> ficha de tu Nave (abajo izquierda) -> pulsa [Y] (Tripulación).\n2. Elige al especialista y pulsa [A] -> selecciona 'Puesto de Andraphon' (potencia el puesto y defiende la base en incursiones).\n3. Si reclutaste un 2.º miembro, puedes asignarlo a tu Nave en la misma pantalla para activar sus bonificaciones de vuelo y armas.\n",
+      "context": "ElSecretoDeVasco_MsgCrewAssignHowTo (Description)",
+      "en": "You now have at least one new crew member on your roster.\n\nTo assign them:\n1. Open [Menu] -> Ship tab (bottom left) -> press [Y] (Crew).\n2. Select the specialist and press [A] -> choose 'Andraphon Outpost' (boosts outpost output and defends the base during raids).\n3. If you recruited a 2nd member, you can assign them to your Ship on the same screen to activate their flight and weapon bonuses.\n"
+    },
+    {
+      "id": "msgB_086",
+      "kind": "spriggit",
+      "es": "Cómo Asignar Tripulación a Puesto o Nave\n",
+      "context": "ElSecretoDeVasco_MsgCrewAssignHowTo (Name)",
+      "en": "How to Assign Crew to Outpost or Ship\n"
+    },
+    {
+      "id": "msgB_087",
+      "kind": "spriggit",
+      "es": "Vasco es actualmente tu único tripulante.\n\nCómo funciona la tripulación en Starfield:\n- Pago único al contratar (sin sueldo recurrente).\n- Compañeros de élite (con nombre y perks de hasta rango 3) vs especialistas genéricos.\n- Puedes asignarlos a la Nave o a Puestos con Puesto de tripulación.\n\nSubrama activa: recluta 1 o 2 tripulantes y asígnalos.\n",
+      "context": "ElSecretoDeVasco_MsgCrewBriefing (Description)",
+      "en": "Vasco is currently your only crew member.\n\nHow crew works in Starfield:\n- One-time hiring fee (no recurring salary).\n- Named elite companions (with perks up to rank 3) vs generic specialists.\n- You can assign them to your Ship or to Outposts with a Crew Station.\n\nActive branch: recruit 1 or 2 crew members and assign them.\n"
+    },
+    {
+      "id": "msgB_088",
+      "kind": "spriggit",
+      "es": "Subrama: Reclutar y Asignar Tripulación\n",
+      "context": "ElSecretoDeVasco_MsgCrewBriefing (Name)",
+      "en": "Branch: Recruit & Assign Crew\n"
+    },
+    {
+      "id": "msgB_089",
+      "kind": "spriggit",
+      "es": "Ver guía de reclutas y bares",
+      "context": "ElSecretoDeVasco_MsgCrewBriefing (MenuButtons[0].Text)",
+      "en": "View recruits & bars guide"
+    },
+    {
+      "id": "msgB_090",
+      "kind": "spriggit",
+      "es": "Dónde contratar o reclutar tripulación:\n- Bar Viewport (Espaciopuerto, Nueva Atlántida): Gideon Aker (nave/balística), Marika Boros (combate), Simeon Bankowski (francotirador) + especialistas genéricos.\n- La Logia (Nueva Atlántida, gratis): Sarah Morgan, Barrett, Sam Coe, Andreja; y tras 'De vuelta a Vectera', Supervisora Lin (Gestión de puestos) y Heller (Ingeniería de puestos).\n- Otros bares: Broken Spear (Cydonia: Andromeda Kepler), Hitching Post / Aggie's (Akila: Omari Hassan, Ezekiel, Lyle Brewer), Astral Lounge / Euphorika (Neón: Mickey Caviar, Dani Garcia).\n",
+      "context": "ElSecretoDeVasco_MsgCrewRosterGuide (Description)",
+      "en": "Where to hire or recruit crew:\n- The Viewport (Spaceport, New Atlantis): Gideon Aker (ship/ballistics), Marika Boros (combat), Simeon Bankowski (sniper) + generic specialists.\n- The Lodge (New Atlantis, free): Sarah Morgan, Barrett, Sam Coe, Andreja; and after 'Back to Vectera', Supervisor Lin (Outpost Management) and Heller (Outpost Engineering).\n- Other bars: Broken Spear (Cydonia: Andromeda Kepler), Hitching Post / Aggie's (Akila City: Omari Hassan, Ezekiel, Lyle Brewer), Astral Lounge / Euphorika (Neon: Mickey Caviar, Dani Garcia).\n"
+    },
+    {
+      "id": "msgB_091",
+      "kind": "spriggit",
+      "es": "Guía de Reclutas y Bares (Starfield)\n",
+      "context": "ElSecretoDeVasco_MsgCrewRosterGuide (Name)",
+      "en": "Recruits & Bars Guide (Starfield)\n"
+    },
+    {
+      "id": "msgB_092",
+      "kind": "spriggit",
+      "es": "- Tripulantes reclutados (sin contar a Vasco): %.0f\n- Tripulantes asignados actualmente a tu Nave: %.0f\n- Tripulantes asignados al puesto de Andraphon: %.0f\n\nObjetivo actual: asigna al menos 1 tripulante al puesto de Andraphon.\n",
+      "context": "ElSecretoDeVasco_MsgCrewStatusCounts (Description)",
+      "en": "- Recruited crew members (excluding Vasco): %.0f\n- Crew currently assigned to your Ship: %.0f\n- Crew assigned to the Andraphon outpost: %.0f\n\nCurrent objective: assign at least 1 crew member to the Andraphon outpost.\n"
+    },
+    {
+      "id": "msgB_093",
+      "kind": "spriggit",
+      "es": "Estado Actual de tu Tripulación\n",
+      "context": "ElSecretoDeVasco_MsgCrewStatusCounts (Name)",
+      "en": "Current Crew Status\n"
+    },
+    {
+      "id": "msgB_094",
+      "kind": "spriggit",
+      "es": "Consulta las mecánicas de contratación y asignación:\n",
+      "context": "ElSecretoDeVasco_MsgCrewTransceiverSub (Description)",
+      "en": "Review hiring and assignment mechanics:\n"
+    },
+    {
+      "id": "msgB_095",
+      "kind": "spriggit",
+      "es": "Tripulación de Vasco — Guía y Estado\n",
+      "context": "ElSecretoDeVasco_MsgCrewTransceiverSub (Name)",
+      "en": "Vasco's Crew - Guide & Status\n"
+    },
+    {
+      "id": "msgB_096",
+      "kind": "spriggit",
+      "es": "Guía de reclutas y bares",
+      "context": "ElSecretoDeVasco_MsgCrewTransceiverSub (MenuButtons[0].Text)",
+      "en": "Recruits & bars guide"
+    },
+    {
+      "id": "msgB_097",
+      "kind": "spriggit",
+      "es": "Cómo asignar a nave o puesto",
+      "context": "ElSecretoDeVasco_MsgCrewTransceiverSub (MenuButtons[1].Text)",
+      "en": "How to assign to ship or outpost"
+    },
+    {
+      "id": "msgB_098",
+      "kind": "spriggit",
+      "es": "Ver recuento de mi tripulación",
+      "context": "ElSecretoDeVasco_MsgCrewTransceiverSub (MenuButtons[2].Text)",
+      "en": "View my crew count"
+    },
+    {
+      "id": "msgB_099",
+      "kind": "spriggit",
+      "es": "Has conectado hacia la caja VERDE ('Enlace carg. entrante') de Kurtz en lugar de la caja ROJA ('Enlace carg. saliente').\n\nPara ENVIAR Aluminio hacia Zamka:\n1. En Modificar [B], apunta a esa línea y elimínala.\n2. Apunta al 'Almacén: sólido' de Aluminio -> pulsa [RT] ('Crear enlace de salida') -> apunta a la caja ROJA ('Enlace carg. saliente', junto a la consola) y pulsa [A].\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrKurtzWrongBox (Description)",
+      "en": "You connected to the GREEN box ('Cargo Link - Incoming') on Kurtz instead of the RED box ('Cargo Link - Outgoing').\n\nTo SEND Aluminum to Zamka:\n1. In Modify [B], aim at that link line and delete it.\n2. Aim at the Aluminum 'Storage - Solid' -> press [RT] ('Create Output Link') -> aim at the RED box ('Cargo Link - Outgoing', next to the console) and press [A].\n"
+    },
+    {
+      "id": "msgB_100",
+      "kind": "spriggit",
+      "es": "Vasco: ¡Caja equivocada en Kurtz!\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrKurtzWrongBox (Name)",
+      "en": "Vasco: Wrong Container on Kurtz!\n"
+    },
+    {
+      "id": "msgB_101",
+      "kind": "spriggit",
+      "es": "En Starfield el botón siempre se llama 'Crear enlace de salida [RT]', pero SIEMPRE debes empezar donde ESTÁ el material y terminar hacia donde VIAJA:\n- En Kurtz: Almacén: sólido [RT] -> caja ROJA 'saliente' [A].\n- En Zamka: caja VERDE 'entrante' [RT] -> Fabricante simple [A]; Almacén: sólido [RT] -> Fabricante simple [A]; y Fabricante simple [RT] -> Almacén: pequeño [A].\n\nBorra la línea invertida en Modificar [B] y vuelve a lanzarla desde el origen correcto.\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrReversed (Description)",
+      "en": "In Starfield the prompt is always called 'Create Output Link [RT]', so you must ALWAYS start where the material IS and end where it TRAVELS:\n- On Kurtz: Storage - Solid [RT] -> RED 'Outgoing' container [A].\n- On Zamka: GREEN 'Incoming' container [RT] -> Simple Fabricator [A]; Storage - Solid [RT] -> Simple Fabricator [A]; and Simple Fabricator [RT] -> Warehouse - Small [A].\n\nDelete the reversed line in Modify [B] and run it again from the correct source.\n"
+    },
+    {
+      "id": "msgB_102",
+      "kind": "spriggit",
+      "es": "Vasco: ¡Enlace en dirección invertida!\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrReversed (Name)",
+      "en": "Vasco: Reversed Output Link!\n"
+    },
+    {
+      "id": "msgB_103",
+      "kind": "spriggit",
+      "es": "Has lanzado el enlace desde la caja ROJA ('Enlace carg. saliente') hacia el Fabricante, pero el Aluminio de Kurtz llega a la caja VERDE ('Enlace carg. entrante').\n\nSOLUCIÓN: borra esa línea en Modificar [B], acércate a la caja VERDE ('Enlace carg. entrante', al otro lado de la plataforma), pulsa [RT] ('Crear enlace de salida') y conéctala al Fabricante simple [A].\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrZamkaFromOut (Description)",
+      "en": "You ran the link from the RED box ('Cargo Link - Outgoing') to the Fabricator, but the Aluminum from Kurtz arrives at the GREEN box ('Cargo Link - Incoming').\n\nFIX: delete that line in Modify [B], walk to the GREEN box ('Cargo Link - Incoming', on the opposite side of the pad), press [RT] ('Create Output Link'), and connect it to the Simple Fabricator [A].\n"
+    },
+    {
+      "id": "msgB_104",
+      "kind": "spriggit",
+      "es": "Vasco: ¡Has salido de la caja ROJA (vacía)!\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrZamkaFromOut (Name)",
+      "en": "Vasco: Linked From Empty RED Container!\n"
+    },
+    {
+      "id": "msgB_105",
+      "kind": "spriggit",
+      "es": "Acabas de enlazar hacia la caja ROJA ('Enlace carg. saliente') de Zamka. Si la conectas aquí, la nave enviará tus materiales o Marcos dinámicos fuera de Zamka hacia Kurtz.\n\nEn Zamka la caja ROJA NO se toca:\n1. Borra esa línea en Modificar [B].\n2. Para llevar Aluminio al Fabricante, empieza en la caja VERDE ('Enlace carg. entrante') -> pulsa [RT] -> termina en el Fabricante simple [A].\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrZamkaToOut (Description)",
+      "en": "You just linked into the RED box ('Cargo Link - Outgoing') on Zamka. If you connect here, the cargo ship will send your materials or Adaptive Frames away from Zamka back to Kurtz.\n\nOn Zamka, DO NOT touch the RED box:\n1. Delete that line in Modify [B].\n2. To feed Aluminum to the Fabricator, start at the GREEN box ('Cargo Link - Incoming') -> press [RT] -> end at the Simple Fabricator [A].\n"
+    },
+    {
+      "id": "msgB_106",
+      "kind": "spriggit",
+      "es": "Vasco: ¡Cuidado, conectado a caja SALIENTE!\n",
+      "context": "ElSecretoDeVasco_MsgLinkErrZamkaToOut (Name)",
+      "en": "Vasco: Warning, Linked to OUTGOING Container!\n"
+    },
+    {
+      "id": "msgB_107",
+      "kind": "spriggit",
+      "es": "- Repetidor de comunicaciones: fabrícalo en Mesa industrial (1 Reóstato de grado tau [1 Be+1 Cu] + 1 Imán isocéntrico [1 Ni+1 Co]).\n- Medidor de reacción: fabrícalo en Mesa industrial (2 Aluminio + 1 Cobre).\n- Batería de positrones: fabrícala en Mesa industrial (1 Reóstato de grado tau + 2 Antimonio + 2 Vanadio).\n- Tiendas (stock aleatorio — Jemison Mercantile NO vende Repetidores ni Baterías): Apex Electronics y Autoridad Comercial (El Pozo), Outland y Centro de distribución CU (Nueva Atlántida), Midtown Minerals (Akila).\n",
+      "context": "ElSecretoDeVasco_MsgMatAvanzados (Description)",
+      "en": "- Comm Relay: craft at Industrial Workbench (1 Tau Grade Rheostat [1 Be+1 Cu] + 1 Isocentric Magnet [1 Ni+1 Co]).\n- Reactive Gauge: craft at Industrial Workbench (2 Aluminum + 1 Copper).\n- Positron Battery: craft at Industrial Workbench (1 Tau Grade Rheostat + 2 Antimony + 2 Vanadium).\n- Vendors (random stock - Jemison Mercantile does NOT sell Comm Relays or Batteries): Apex Electronics and Trade Authority (The Well), Outland and UC Distribution Center (New Atlantis), Midtown Minerals (Akila City).\n"
+    },
+    {
+      "id": "msgB_108",
+      "kind": "spriggit",
+      "es": "Dónde conseguir piezas de Capa 03\n",
+      "context": "ElSecretoDeVasco_MsgMatAvanzados (Name)",
+      "en": "Where to Get Layer 03 Parts\n"
+    },
+    {
+      "id": "msgB_109",
+      "kind": "spriggit",
+      "es": "Escuchar a Vasco",
+      "context": "ElSecretoDeVasco_MsgMatAvanzados (MenuButtons[0].Text)",
+      "en": "Listen to Vasco"
+    },
+    {
+      "id": "msgB_110",
+      "kind": "spriggit",
+      "es": "Elige el material o pieza que te falta para ver tiendas, planetas y escuchar a Vasco:\n",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (Description)",
+      "en": "Choose the material or part you need to see vendors, planets, and hear from Vasco:\n"
+    },
+    {
+      "id": "msgB_111",
+      "kind": "spriggit",
+      "es": "¿Dónde consigo un material? (Vasco)\n",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (Name)",
+      "en": "Where Do I Find a Material? (Vasco)\n"
+    },
+    {
+      "id": "msgB_112",
+      "kind": "spriggit",
+      "es": "Hierro (Fe) y Aluminio (Al)",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (MenuButtons[0].Text)",
+      "en": "Iron (Fe) & Aluminum (Al)"
+    },
+    {
+      "id": "msgB_113",
+      "kind": "spriggit",
+      "es": "Marcos dinámicos y Cable de ingravidez",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (MenuButtons[1].Text)",
+      "en": "Adaptive Frames & Zero Wire"
+    },
+    {
+      "id": "msgB_114",
+      "kind": "spriggit",
+      "es": "Cobre, Plata, Níquel, Cobalto, Tungsteno",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (MenuButtons[2].Text)",
+      "en": "Copper, Silver, Nickel, Cobalt, Tungsten"
+    },
+    {
+      "id": "msgB_115",
+      "kind": "spriggit",
+      "es": "Titanio, Sellador, Polímero y Fibra",
+      "context": "ElSecretoDeVasco_MsgMaterialLookupMenu (MenuButtons[3].Text)",
+      "en": "Titanium, Sealant, Polymer & Fiber"
+    },
+    {
+      "id": "msgB_116",
+      "kind": "spriggit",
+      "es": "COMPRAR (Nueva Atlántida):\n- Jemison Mercantile (Espaciopuerto, junto a la rampa): Amoli Bavat suele vender Fe y Al.\n- Centro de distribución de las CU (Distrito Comercial, frente a Outland): Wen Tseng vende lotes de minerales.\nEXTRAER GRATIS:\n- Kurtz (Aluminio) o Zamka (Hierro): escanea vetas con [LB] y pícalas con el Cortador.\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideFeAl (Description)",
+      "en": "BUY (New Atlantis):\n- Jemison Mercantile (Spaceport, next to the ramp): Amoli Bavat usually sells Fe and Al.\n- UC Distribution Center (Commercial District, across from Outland): Wen Tseng sells mineral batches.\nMINE FOR FREE:\n- Kurtz (Aluminum) or Zamka (Iron): scan veins with [LB] and mine them with the Cutter.\n"
+    },
+    {
+      "id": "msgB_117",
+      "kind": "spriggit",
+      "es": "Hierro (Fe) y Aluminio (Al)\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideFeAl (Name)",
+      "en": "Iron (Fe) & Aluminum (Al)\n"
+    },
+    {
+      "id": "msgB_118",
+      "kind": "spriggit",
+      "es": "COMPRAR:\n- Jemison Mercantile y Centro de distribución de las CU (Nueva Atlántida).\n- Midtown Minerals (Akila City) y Mining League (Neon).\nMINAR / EXTRAER:\n- En las lunas de Alpha Centauri (Kurtz, Zamka, Olivas) abundan vetas de Cu, Ag y Ni.\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideMetals (Description)",
+      "en": "BUY:\n- Jemison Mercantile and UC Distribution Center (New Atlantis).\n- Midtown Minerals (Akila City) and Mining League (Neon).\nMINE / EXTRACT:\n- The moons of Alpha Centauri (Kurtz, Zamka, Olivas) have abundant veins of Cu, Ag, and Ni.\n"
+    },
+    {
+      "id": "msgB_119",
+      "kind": "spriggit",
+      "es": "Cobre, Plata, Níquel, Cobalto y Tungsteno\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideMetals (Name)",
+      "en": "Copper, Silver, Nickel, Cobalt & Tungsten\n"
+    },
+    {
+      "id": "msgB_120",
+      "kind": "spriggit",
+      "es": "FABRICAR GRATIS EN MESA DE TRABAJO INDUSTRIAL (La Logia o tu puesto):\n- Marco dinámico: 1 Hierro (Fe) + 1 Aluminio (Al).\n- Cable de ingravidez: 1 Plata (Ag) + 1 Cobre (Cu).\n- Imán isocéntrico / otros: consulta la Mesa de trabajo industrial.\nCOMPRAR: Amoli (Jemison Mercantile), Wen (Centro de distribución de las CU) o Denis (Cydonia).\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideMfg (Description)",
+      "en": "CRAFT FOR FREE AT AN INDUSTRIAL WORKBENCH (The Lodge or your outpost):\n- Adaptive Frame: 1 Iron (Fe) + 1 Aluminum (Al).\n- Zero Wire: 1 Silver (Ag) + 1 Copper (Cu).\n- Isocentric Magnet / others: check the Industrial Workbench.\nBUY: Amoli (Jemison Mercantile), Wen (UC Distribution Center), or Denis (Cydonia).\n"
+    },
+    {
+      "id": "msgB_121",
+      "kind": "spriggit",
+      "es": "Marcos dinámicos y Cable de ingravidez\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideMfg (Name)",
+      "en": "Adaptive Frames & Zero Wire\n"
+    },
+    {
+      "id": "msgB_122",
+      "kind": "spriggit",
+      "es": "COMPRAR:\n- Titanio (Ti) y Polímero: Centro de distribución de las CU (Nueva Atlántida), Sieghart's Outfitters (Neon) o Midtown Minerals (Akila).\n- Sellador y Fibra: Jemison Mercantile o Outland (Distrito Comercial).\nCAMPO: escanea y recolecta flora/fauna local en planetas habitables como Jemison.\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideRare (Description)",
+      "en": "BUY:\n- Titanium (Ti) and Polymer: UC Distribution Center (New Atlantis), Sieghart's Outfitters (Neon), or Midtown Minerals (Akila City).\n- Sealant and Fiber: Jemison Mercantile or Outland (Commercial District).\nFIELD: scan and harvest local flora/fauna on habitable planets like Jemison.\n"
+    },
+    {
+      "id": "msgB_123",
+      "kind": "spriggit",
+      "es": "Titanio, Sellador, Polímero y Fibra\n",
+      "context": "ElSecretoDeVasco_MsgMatGuideRare (Name)",
+      "en": "Titanium, Sealant, Polymer & Fiber\n"
+    },
+    {
+      "id": "msgB_124",
+      "kind": "spriggit",
+      "es": "Otro miembro de la tripulación está bloqueado actualmente por una misión prioritaria.\n\nTermina ese encargo primero para que Vasco pueda enlazarse como tu compañero exclusivo durante el Acto I.\n",
+      "context": "ElSecretoDeVasco_MsgOtherCompanionLocked (Description)",
+      "en": "Another crew member is currently locked by a priority mission.\n\nFinish that assignment first so Vasco can lock in as your exclusive companion during Act I.\n"
+    },
+    {
+      "id": "msgB_125",
+      "kind": "spriggit",
+      "es": "Resultado de la intervención automática en Zamka:\n- Máquinas reparadas/desbloqueadas: %.0f\n- Enlaces de salida verificados/creados: %.0f (Extractor Hierro -> Almacén sólido -> Fabricante simple; Enlace ENTRANTE -> Fabricante simple; Fabricante simple -> Almacén pequeño)\n- Contenedores sincronizados: %.0f\n\nAbre el terminal del Fabricante simple [A] para confirmar la receta 'Marco dinámico' y espera unos segundos.\n",
+      "context": "ElSecretoDeVasco_MsgProdAssistResult (Description)",
+      "en": "Result of automatic intervention on Zamka:\n- Machines repaired/unlocked: %.0f\n- Output Links verified/created: %.0f (Extractor - Iron -> Storage - Solid -> Simple Fabricator; INCOMING link -> Simple Fabricator; Simple Fabricator -> Warehouse - Small)\n- Containers synced: %.0f\n\nOpen the Simple Fabricator terminal [A] to confirm the 'Adaptive Frame' recipe and wait a few seconds.\n"
+    },
+    {
+      "id": "msgB_126",
+      "kind": "spriggit",
+      "es": "Asistencia de Vasco completada (Zamka)\n",
+      "context": "ElSecretoDeVasco_MsgProdAssistResult (Name)",
+      "en": "Vasco Assistance Complete (Zamka)\n"
+    },
+    {
+      "id": "msgB_127",
+      "kind": "spriggit",
+      "es": "Ver telemetría actualizada",
+      "context": "ElSecretoDeVasco_MsgProdAssistResult (MenuButtons[0].Text)",
+      "en": "View updated telemetry"
+    },
+    {
+      "id": "msgB_128",
+      "kind": "spriggit",
+      "es": "Materiales detectados en Zamka:\n- Aluminio en caja VERDE Enlace carg. entrante: %.0f\n- Hierro en Almacén: sólido: %.0f\n\nComprueba en este orden:\n1. Confirma el enlace caja VERDE 'Enlace carg. entrante' [RT] -> Fabricante simple [A] y Almacén: sólido [RT] -> Fabricante simple [A].\n2. Abre el terminal del Fabricante simple [A] y confirma que 'Marco dinámico' figura como 'YA SE HA INTEGRADO'.\n3. Confirma el enlace Fabricante simple [RT] -> Almacén: pequeño [A].\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultBuilderFlow (Description)",
+      "en": "Materials detected on Zamka:\n- Aluminum in GREEN Cargo Link - Incoming box: %.0f\n- Iron in Storage - Solid: %.0f\n\nCheck in this order:\n1. Confirm the GREEN 'Cargo Link - Incoming' box [RT] -> Simple Fabricator [A] link and Storage - Solid [RT] -> Simple Fabricator [A] link.\n2. Open the Simple Fabricator terminal [A] and confirm that 'Adaptive Frame' shows as 'ALREADY INTEGRATED'.\n3. Confirm the Simple Fabricator [RT] -> Warehouse - Small [A] link.\n"
+    },
+    {
+      "id": "msgB_129",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Flujo hacia el Fabricante simple\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultBuilderFlow (Name)",
+      "en": "Vasco Diagnostics: Flow to Simple Fabricator\n"
+    },
+    {
+      "id": "msgB_130",
+      "kind": "spriggit",
+      "es": "Reconectar enlaces de Zamka con Vasco",
+      "context": "ElSecretoDeVasco_MsgProdFaultBuilderFlow (MenuButtons[0].Text)",
+      "en": "Reconnect Zamka links with Vasco"
+    },
+    {
+      "id": "msgB_131",
+      "kind": "spriggit",
+      "es": "Ver telemetría completa",
+      "context": "ElSecretoDeVasco_MsgProdFaultBuilderFlow (MenuButtons[1].Text)",
+      "en": "View full telemetry"
+    },
+    {
+      "id": "msgB_132",
+      "kind": "spriggit",
+      "es": "Estado del Enlace de cargamento de Zamka:\n- Emparejado con Kurtz: %.0f (1=Sí / 0=No)\n- Enlace interestelar con depósito de combustible: %.0f (1=Sí / 0=No)\n\n- Si Emparejado = 0: activa el ordenador lateral del Enlace de cargamento en Zamka y selecciona tu puesto de Kurtz.\n- Si Interestelar = 1: entre Kurtz y Zamka (mismo sistema Alfa Centauri) usa el Enlace de cargamento normal (sin combustible), o suministra Helio-3.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultCargoLink (Description)",
+      "en": "Zamka Cargo Link status:\n- Linked to Kurtz: %.0f (1=Yes / 0=No)\n- Inter-system link with fuel tank: %.0f (1=Yes / 0=No)\n\n- If Linked = 0: activate the side computer of the Cargo Link on Zamka and select your Kurtz outpost.\n- If Inter-System = 1: between Kurtz and Zamka (same Alpha Centauri system), use the standard Cargo Link (no fuel required), or supply Helium-3.\n"
+    },
+    {
+      "id": "msgB_133",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Enlace de cargamento inactivo\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultCargoLink (Name)",
+      "en": "Vasco Diagnostics: Cargo Link Inactive\n"
+    },
+    {
+      "id": "msgB_134",
+      "kind": "spriggit",
+      "es": "Vasco ha detectado %.0f máquina(s) dañada(s) o destruida(s) en Zamka (extractor, generador, fabricante o enlace).\n\nEn Starfield una máquina dañada tras un ataque o sobrecarga se detiene en silencio y deja de producir.\nPuedes apuntarla en Modo Construcción [B] y pulsar Reparar, o dejar que Vasco la repare ahora mismo junto con toda la línea.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultDamaged (Description)",
+      "en": "Vasco detected %.0f damaged or destroyed machine(s) on Zamka (extractor, generator, fabricator, or link).\n\nIn Starfield, a machine damaged by an attack or overload silently halts and stops producing.\nYou can aim at it in Build Mode [B] and press Repair, or let Vasco repair it right now along with the entire line.\n"
+    },
+    {
+      "id": "msgB_135",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Máquina dañada en Zamka\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultDamaged (Name)",
+      "en": "Vasco Diagnostics: Damaged Machine on Zamka\n"
+    },
+    {
+      "id": "msgB_136",
+      "kind": "spriggit",
+      "es": "Asistencia de Vasco: reparar y reconectar",
+      "context": "ElSecretoDeVasco_MsgProdFaultDamaged (MenuButtons[0].Text)",
+      "en": "Vasco Assist: repair & reconnect"
+    },
+    {
+      "id": "msgB_137",
+      "kind": "spriggit",
+      "es": "Energía %.0f / %.0f OK y %.0f Extractor(es) de hierro activos según el motor, pero siguen en %.0f Fe (%.0f Al recibido de Kurtz).\n\nCuando todo figura activo pero sigue en 0 tras esperar en silla:\n1. Bug conocido de Starfield (reloj de producción congelado tras editar el puesto): prueba primero la Asistencia de Vasco abajo; si sigue igual, recoge [B] y vuelve a colocar el Extractor: hierro o viaja un instante a órbita y regresa.\n2. Confirma que el extractor está sobre una veta de Hierro y que el Almacén: sólido no esté bloqueado.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultEngineStall (Description)",
+      "en": "Power %.0f / %.0f OK and %.0f Extractor - Iron unit(s) active according to the engine, yet still at %.0f Fe (%.0f Al received from Kurtz).\n\nWhen everything shows active but stays at 0 after waiting in a chair:\n1. Known Starfield bug (production timer frozen after editing the outpost): try Vasco Assist below first; if it stays stuck, store/pick up [B] and re-place the Extractor - Iron, or briefly travel to orbit and return.\n2. Confirm the extractor is on an Iron vein and that Storage - Solid is not blocked.\n"
+    },
+    {
+      "id": "msgB_138",
+      "kind": "spriggit",
+      "es": "Diagnóstico de Vasco: Extractor sin producción (pausa de Starfield)\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultEngineStall (Name)",
+      "en": "Vasco Diagnostics: Extractor Stalled (Starfield Bug)\n"
+    },
+    {
+      "id": "msgB_139",
+      "kind": "spriggit",
+      "es": "Reparar y reconectar con Vasco",
+      "context": "ElSecretoDeVasco_MsgProdFaultEngineStall (MenuButtons[0].Text)",
+      "en": "Repair & reconnect with Vasco"
+    },
+    {
+      "id": "msgB_140",
+      "kind": "spriggit",
+      "es": "¡Tu línea SÍ está fabricando Marcos dinámicos! Vasco detecta %.0f Marco(s) en la caja ROJA SALIENTE de Zamka o devueltos a Kurtz (y %.0f en Almacén: pequeño).\n\nCausa: hay un enlace conectado hacia la caja ROJA ('Enlace carg. saliente') de Zamka, y la nave de carga se los está llevando a Kurtz nada más salir.\nPulsa el botón de Vasco abajo para cortar ese desvío y reconectar Zamka hacia tu Almacén: pequeño.\n",
+      "context": "ElSecretoDeVasco_MsgProdFaultFramesEscaped (Description)",
+      "en": "Your line IS crafting Adaptive Frames! Vasco detects %.0f Frame(s) in Zamka's RED OUTGOING container or shipped back to Kurtz (and %.0f in Warehouse - Small).\n\nCause: an output link is connected into Zamka's RED box ('Cargo Link - Outgoing'), so the cargo ship is hauling them back to Kurtz as soon as they are built.\nPress Vasco's button below to cut that detour and reconnect Zamka to your Warehouse - Small.\n"
+    }
+  ]
+}

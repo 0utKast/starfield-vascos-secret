@@ -1,0 +1,424 @@
+{
+  "items": [
+    {
+      "id": "respB_001",
+      "kind": "spriggit",
+      "es": "Enlace intersistema construido. Antes de conectar la ruta, necesita combustible. Entre en modo modificar con B, seleccione su Almacenamiento de gas, pulse RT para crear enlace de salida y llévelo al contenedor de combustible situado en la esquina lateral de la plataforma.",
+      "context": "000E57:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Cargo Link - Inter-System constructed. Before connecting the route, it requires fuel. Enter modify mode with B, select your Storage - Gas container, press RT to create an Output Link, and route it to the fuel tank on the side corner of the pad."
+    },
+    {
+      "id": "respB_002",
+      "kind": "spriggit",
+      "es": "Combustible conectado. Ahora viaje a su puesto de Zamka en Alfa Centauri, construya allí otro enlace de cargamento intersistema y utilice su consola de control para vincularlo con Andraphon.",
+      "context": "000E58:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Fuel connected. Now travel to your outpost on Zamka in Alpha Centauri, build another Cargo Link - Inter-System there, and use its control console to link it with Andraphon."
+    },
+    {
+      "id": "respB_003",
+      "kind": "spriggit",
+      "es": "Ruta interestelar activa entre Narion y Alfa Centauri. Regrese a Andraphon, abra la pestaña Varios y construya un puesto de tripulación para habilitar la plantilla de la base.",
+      "context": "000E59:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Interstellar route active between Narion and Alpha Centauri. Return to Andraphon, open the Miscellaneous tab, and build a Crew Station to enable the base roster."
+    },
+    {
+      "id": "respB_004",
+      "kind": "spriggit",
+      "es": "Puesto de tripulación operativo. Abra el menú de la nave y pulse Y para abrir Tripulación y asignar al menos un especialista a Andraphon. Si no tiene ninguno libre, visite The Viewport o La Logia en Nueva Atlántida para contratar uno. Nota técnica: la habilidad Gestión de puestos permite ampliar puestos y enlaces, mientras que Asentamiento planetario desbloquea planetas extremos.",
+      "context": "000E5A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Crew Station operational. Open the ship menu and press Y to open Crew, then assign at least one specialist to Andraphon. If none are available, visit The Viewport or The Lodge in New Atlantis to recruit one. Technical note: the Outpost Management skill expands outpost limits and cargo links, while Planetary Habitation unlocks extreme environments."
+    },
+    {
+      "id": "respB_005",
+      "kind": "spriggit",
+      "es": "Tripulación asignada, Capitán. Antes de preparar el perímetro defensivo, el proyecto Defensa de los puestos uno requiere el rango dos de Ingeniería de puestos en la rama Ciencia. Si ya completó su desafío de construir cinco módulos de puesto distintos, solo necesita invertir un punto de habilidad.",
+      "context": "000E5B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Crew assigned, Captain. Before preparing the defensive perimeter, the Outpost Defense 1 research project requires Outpost Engineering Rank 2 in the Science tree. If you have already completed its challenge of building five different outpost modules, you only need to invest one skill point."
+    },
+    {
+      "id": "respB_006",
+      "kind": "spriggit",
+      "es": "Rango dos de Ingeniería de puestos verificado y materiales completos, Capitán. Construya un Laboratorio de investigación en la pestaña Fabricación dentro de su hábitat de Andraphon, o use el de su nave o La Logia, y complete Defensa de los puestos uno en Desarrollo de puestos.",
+      "context": "000E5C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Engineering Rank 2 verified and materials complete, Captain. Build a Research Lab from the Crafting tab inside your Andraphon habitat, or use the one on your ship or at The Lodge, and complete Outpost Defense 1 under Outpost Development."
+    },
+    {
+      "id": "respB_007",
+      "kind": "spriggit",
+      "es": "Investigación Defensa de los puestos uno completada. Ahora monte el perímetro defensivo en Andraphon: coloque dos torretas con energía suficiente y un Minibot de seguridad de la pestaña Robots.",
+      "context": "000E5D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Defense 1 research completed. Now set up the defensive perimeter on Andraphon: place two turrets with sufficient power and one Security Mini Bot from the Robots tab."
+    },
+    {
+      "id": "respB_008",
+      "kind": "spriggit",
+      "es": "Alerta de sensores, Capitán. La señal de nuestro enlace intersistema ha atraído a una patrulla hostil de la Flota Carmesí en el perímetro de Andraphon. Defienda la base junto a las torretas, el Minibot de seguridad y la tripulación.",
+      "context": "000E5E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Sensor alert, Captain. The signal from our Cargo Link - Inter-System has drawn a hostile Crimson Fleet patrol to the Andraphon perimeter. Defend the base alongside the turrets, Security Mini Bot, and crew."
+    },
+    {
+      "id": "respB_009",
+      "kind": "spriggit",
+      "es": "Amenaza neutralizada, Capitán. El perímetro defensivo ha resistido sin bajas críticas y el núcleo completo de la directiva de Constelación acaba de descifrarse.",
+      "context": "000E5F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Threat neutralized, Captain. The defensive perimeter held with no critical casualties, and the entire core of the Constellation directive has just been decrypted."
+    },
+    {
+      "id": "respB_010",
+      "kind": "spriggit",
+      "es": "La red interestelar es completamente funcional y segura, Vasco. Muéstrame el archivo final.",
+      "context": "000E60:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "The interstellar network is fully operational and secure, Vasco. Show me the final file."
+    },
+    {
+      "id": "respB_011",
+      "kind": "spriggit",
+      "es": "Archivo final descifrado: esta directiva fue programada en secreto por Barrett y Walter Stroud antes de mi última asignación. No era solo un tutorial de puestos, sino un protocolo de contingencia para garantizar que Constelación nunca vuelva a depender de suministros externos si sus bases principales caen.",
+      "context": "000E61:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Final file decrypted: this directive was secretly programmed by Barrett and Walter Stroud prior to my last assignment. It was not merely an outpost tutorial, but a contingency protocol to ensure Constellation never again relies on external supplies should its primary bases fall."
+    },
+    {
+      "id": "respB_012",
+      "kind": "spriggit",
+      "es": "He transferido el Protocolo de Vasco tres a su cuenta de Constelación, incluyendo la bonificación permanente de extracción en Andraphon, veinticinco kilos adicionales de carga, dieciocho mil créditos y el archivo histórico completo en su inventario. Además, como recompensa final, he ampliado el comercio por radio de su Transceptor con suministro táctico de munición y curación, con reposición cada veinticuatro horas. Libero mi bloqueo exclusivo y quedo a su entera disposición.",
+      "context": "000E62:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "I have transferred Vasco Protocol 3 to your Constellation account, including the permanent extraction bonus on Andraphon, 25 additional kilograms of carry capacity, 18,000 credits, and the complete historical archive in your inventory. In addition, as a final reward, I have expanded your Transceiver's radio trade link with tactical ammo and healing supplies, restocked every 24 hours. I am releasing my exclusive lock and remain fully at your disposal."
+    },
+    {
+      "id": "respB_013",
+      "kind": "spriggit",
+      "es": "Para la Capa tres necesitará repetidor de comunicaciones, medidor de reacción y batería de positrones. En la mesa de trabajo industrial puede fabricarlos al instante: un repetidor cuesta un reóstato de grado tau y un imán isocéntrico, y cada medidor cuesta dos de aluminio y uno de cobre. Si prefiere comprarlos, revise Apex Electronics o la Autoridad Comercial en El Pozo, además de Outland y el Centro de distribución en Nueva Atlántida o Midtown Minerals en Akila.",
+      "context": "000E63:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "For Layer 3, you will need a Comm Relay, a Reactive Gauge, and a Positron Battery. At the Industrial Workbench, you can craft them instantly: one Comm Relay costs one Tau Grade Rheostat and one Isocentric Magnet, and each Reactive Gauge costs two Aluminum and one Copper. If you prefer to purchase them, check Apex Electronics or the Trade Authority in The Well, as well as Outland and UC Distribution in New Atlantis, or Midtown Minerals in Akila City."
+    },
+    {
+      "id": "respB_014",
+      "kind": "spriggit",
+      "es": "Faltan materiales para esta fase, Capitán. Pauso temporalmente el objetivo principal y activo la lista de suministros. Con la Galileo tres ya no necesita volver a Alfa Centauri: abra su Transceptor de Constelación y use la Logística comercial por radio para pedir exactamente lo que falta o abrir la tienda de compra y venta.",
+      "context": "000E64:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Materials are missing for this phase, Captain. I am temporarily pausing the primary objective and activating the supply list. With the Galileo III, you no longer need to return to Alpha Centauri: open your Constellation Transceiver and use radio Trade Logistics to order exactly what is missing or open the buy-and-sell shop."
+    },
+    {
+      "id": "respB_015",
+      "kind": "spriggit",
+      "es": "Puesto de tripulación operativo, Capitán. Sin embargo, detecto que actualmente soy el único miembro de su plantilla. Pauso la etapa de Andraphon y abro la subrama de reclutamiento. En Starfield existen compañeros de élite con nombre y habilidades propias, y especialistas genéricos sin coste de mantenimiento tras el pago inicial. En Nueva Atlántida puede acudir gratis a La Logia por compañeros de Constelación, incluyendo a la Supervisora Lin con Gestión de puestos y a Heller con Ingeniería de puestos tras Vectera; o contratar especialistas en el bar Viewport del espaciopuerto como Gideon Aker, Marika Boros y Simeon Bankowski. También encontrará reclutas en Broken Spear en Cydonia, Hitching Post en Akila y Astral Lounge en Neón. Reclute uno o dos tripulantes.",
+      "context": "000F50:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Crew Station operational, Captain. However, I detect that I am currently the only member on your roster. I am pausing the Andraphon stage and opening the recruitment sub-branch. In Starfield, there are named elite companions with unique skills, as well as generic specialists with no upkeep cost after the initial hiring fee. In New Atlantis, you can visit The Lodge for free Constellation companions, including Supervisor Lin with Outpost Management and Heller with Outpost Engineering after Vectera; or hire specialists at The Viewport bar in the spaceport, such as Gideon Aker, Marika Boros, and Simeon Bankowski. You will also find recruits at the Broken Spear in Cydonia, The Hitching Post in Akila City, and the Astral Lounge in Neon. Recruit one or two crew members."
+    },
+    {
+      "id": "respB_016",
+      "kind": "spriggit",
+      "es": "Nuevo tripulante detectado en su plantilla, Capitán. Le indico cómo incorporarlo: abra el menú general, seleccione la ficha de su nave abajo a la izquierda y pulse Y para abrir Tripulación. Allí seleccione al especialista con A y asígnelo al puesto de Andraphon para mejorar la estación y reforzar su defensa. Si ha contratado un segundo miembro, puede asignarlo a su nave desde esa misma pantalla para activar sus bonificaciones de vuelo y combate.",
+      "context": "000F51:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "New crew member detected on your roster, Captain. Here is how to assign them: open the main menu, select your ship tab in the lower left, and press Y to open Crew. There, select the specialist with A and assign them to the Andraphon outpost to improve the station and reinforce its defense. If you hired a second member, you can assign them to your ship from that same screen to activate their flight and combat bonuses."
+    },
+    {
+      "id": "respB_017",
+      "kind": "spriggit",
+      "es": "Tripulación asignada en Andraphon verificada, Capitán. Cierro la subrama de reclutamiento y transfiero mil quinientos créditos de compensación y doscientos cincuenta de experiencia. Reanudamos el Acto tres para preparar las defensas de la base.",
+      "context": "000F52:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Crew assignment on Andraphon verified, Captain. I am closing the recruitment sub-branch and transferring 1,500 credits in compensation along with 250 XP. We are resuming Act 3 to prepare the base defenses."
+    },
+    {
+      "id": "respB_018",
+      "kind": "spriggit",
+      "es": "Capitán. Al completar la entrega del artefacto en La Logia se ha desbloqueado una directiva encriptada en mi núcleo de memoria. Barrett y Walter Stroud la programaron como Protocolo Pionero: organizar una red autónoma de producción y comercio galáctico para Constelación.",
+      "context": "000911:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Captain. Upon completing the Artifact delivery at The Lodge, an encrypted directive unlocked within my memory core. Barrett and Walter Stroud programmed it as the Pioneer Protocol: establishing an autonomous galactic production and trade network for Constellation."
+    },
+    {
+      "id": "respB_019",
+      "kind": "spriggit",
+      "es": "Detecto que otro miembro de la tripulación tiene asignada una directiva prioritaria en curso. Por seguridad operativa no puedo asumir el enlace exclusivo hasta que concluya ese encargo con su acompañante actual.",
+      "context": "000912:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "I detect that another crew member currently has a priority directive underway. For operational security, I cannot assume an exclusive link until you conclude that assignment with your current companion."
+    },
+    {
+      "id": "respB_020",
+      "kind": "spriggit",
+      "es": "Muy bien, Capitán. Sus archivos permanecerán cifrados hasta que mis sensores verifiquen cada fase sobre el terreno. Primer paso: suba a nuestra nave en el espaciopuerto y despegue hacia la órbita de Jemison.",
+      "context": "000913:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Very well, Captain. Its files will remain encrypted until my sensors verify each phase in the field. First step: board our ship at the spaceport and take off into Jemison's orbit."
+    },
+    {
+      "id": "respB_021",
+      "kind": "spriggit",
+      "es": "Órbita de Jemison alcanzada. Abra el mapa estelar y pulse L B para realizar un escaneo orbital de recursos. Desde la ciudad a pie el juego no muestra los depósitos minerales, de modo que este paso es obligatorio antes de elegir zona de aterrizaje.",
+      "context": "000914:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Jemison orbit reached. Open the Star Map and press LB to perform an orbital resource scan. On foot from the city, mineral deposits are not displayed, so this step is mandatory before selecting a landing site."
+    },
+    {
+      "id": "respB_022",
+      "kind": "spriggit",
+      "es": "Escaneo orbital completado. Verá franjas coloreadas de plomo, cloro y agua sobre la superficie. Para nuestro primer nodo industrial el plomo es el recurso más práctico. Seleccione con A una zona de plomo fuera de Nueva Atlántida y pulse X para aterrizar.",
+      "context": "000915:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Orbital scan complete. You will see colored bands of Lead, Chlorine, and Water across the surface. For our first industrial node, Lead is the most practical resource. Use A to select a Lead zone outside New Atlantis, then press X to land."
+    },
+    {
+      "id": "respB_023",
+      "kind": "spriggit",
+      "es": "Aterrizaje confirmado fuera del perímetro urbano. Salga de la nave, aléjese de la rampa y active el escáner con L B. Atención a este detalle clave: no hace falta buscar rocas sueltas en el suelo, ya que esas solo sirven para picar a mano. Los extractores funcionan sobre las grandes manchas de color subterráneas. Pulse X para llevar la baliza en la mano y camine mirando la lista de recursos disponibles en la esquina superior izquierda; en cuanto aparezca Plomo, pulse A para fundar el puesto.",
+      "context": "000916:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Landing confirmed outside the urban perimeter. Exit the ship, step away from the ramp, and activate your Hand Scanner with LB. Pay close attention to this key detail: there is no need to search for loose rocks on the surface, as those are only for manual mining. Extractors operate over large underground resource veins shown as colored patches. Press X to hold the Outpost Beacon and walk while watching the available resources list in the upper-left corner; as soon as Lead appears, press A to establish the outpost."
+    },
+    {
+      "id": "respB_024",
+      "kind": "spriggit",
+      "es": "Un extractor de plomo requiere cinco de hierro, cuatro de aluminio y dos de tungsteno. He marcado en su mapa a Amoli en Jemison Mercantile y a Wen en U C Distribution, además de las lunas Kurtz y Zamka por si prefiere extraerlos manualmente.",
+      "context": "000917:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "A Lead Extractor requires five Iron, four Aluminum, and two Tungsten. I have marked Amoli at Jemison Mercantile and Wen at UC Distribution on your map, as well as the moons Kurtz and Zamka in case you prefer to mine them manually."
+    },
+    {
+      "id": "respB_025",
+      "kind": "spriggit",
+      "es": "Baliza operativa y materiales verificados en inventario o bodega. Entre en el menú de construcción, seleccione la pestaña Extractores con L B o R B y coloque un extractor de plomo sobre la veta con A. Puede pulsar Vista para pasar a cámara aérea.",
+      "context": "000918:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Beacon operational, and materials verified in your inventory or ship cargo hold. Enter build mode, select the Extractors tab with LB or RB, and place a Lead Extractor over the deposit with A. You can press View to switch to Overhead View."
+    },
+    {
+      "id": "respB_026",
+      "kind": "spriggit",
+      "es": "El extractor está colocado, aunque sin flujo eléctrico su rendimiento actual es exactamente cero. Para construir un panel solar necesita cuatro de aluminio, tres de cobre y dos de berilio. Le dejo marcados los puntos de suministro.",
+      "context": "000919:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "The extractor is placed, though without electrical power its current output is zero. To build a Solar Array, you need four Aluminum, three Copper, and two Beryllium. I have marked the supply locations for you."
+    },
+    {
+      "id": "respB_027",
+      "kind": "spriggit",
+      "es": "Extractor listo. Cambie ahora a la pestaña Energía y coloque un panel solar con A. No requiere cableado adicional: el generador alimenta automáticamente todo el perímetro del puesto.",
+      "context": "00091A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Extractor ready. Switch to the Power tab now and place a Solar Array with A. No additional wiring is required: the generator automatically powers the entire outpost perimeter."
+    },
+    {
+      "id": "respB_028",
+      "kind": "spriggit",
+      "es": "Suministro eléctrico estable y materiales verificados. Siguiente fase: instalar un almacén de sólidos para recoger el plomo que genera el extractor.",
+      "context": "00091B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Power supply stable and materials verified. Next phase: install a Storage - Solid container to collect the Lead produced by the extractor."
+    },
+    {
+      "id": "respB_029",
+      "kind": "spriggit",
+      "es": "Necesita tres marcos dinámicos, seis de hierro y cinco de aluminio. He marcado en su mapa a Amoli en Jemison Mercantile y a Wen en U C Distribution por si prefiere comprarlos, aunque le recomiendo bajar al taller en el sótano de La Logia para fabricarlos usted mismo y repasar las mesas de trabajo.",
+      "context": "00091C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "You need three Adaptive Frames, six Iron, and five Aluminum. I have marked Amoli at Jemison Mercantile and Wen at UC Distribution on your map if you prefer to buy them, though I recommend heading down to the workshop in The Lodge basement to craft them yourself and review the workbenches."
+    },
+    {
+      "id": "respB_030",
+      "kind": "spriggit",
+      "es": "Recuento completo. Ya dispone de todos los materiales necesarios entre su inventario y la bodega de la nave. Cuando desee continuar, regrese a la baliza del puesto.",
+      "context": "00091D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Inventory count complete. You now have all required materials between your inventory and the ship's cargo hold. Whenever you wish to continue, return to the Outpost Beacon."
+    },
+    {
+      "id": "respB_031",
+      "kind": "spriggit",
+      "es": "Almacén sólido operativo. Ahora ejecutaremos el paso que con mayor frecuencia provoca fallos de producción. Pulse B en toque corto para entrar en modo Modificar, apunte al extractor, pulse R T para crear enlace de salida y confirme con A sobre el almacén sólido.",
+      "context": "00091E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Storage - Solid container operational. Now we will perform the step that most frequently causes production failures. Tap B to enter Modify mode, aim at the extractor, press RT to create an Output Link, and confirm with A on the Storage - Solid container."
+    },
+    {
+      "id": "respB_032",
+      "kind": "spriggit",
+      "es": "Flujo de enlace confirmado. El nodo ya extrae y almacena plomo de forma autónoma. Última verificación de la Capa Uno: en Estructuras coloque una esclusa y acople un cuarto pequeño, e instale en su interior una mesa de trabajo industrial desde la pestaña Artesanía. Recuerde este hábito para toda la campaña: siempre que lleve aluminio y hierro encima, podrá montar una mesa industrial en cualquier puesto para fabricar piezas como marcos dinámicos o cables de ingravidez en el acto, sin tener que regresar a La Logia ni visitar tiendas.",
+      "context": "00091F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Link flow confirmed. The node is now extracting and storing Lead autonomously. Final verification for Layer 1: under Structures, place an Airlock and attach a Small Hab, then install an Industrial Workbench inside from the Crafting tab. Remember this habit for the entire campaign: as long as you carry Aluminum and Iron, you can build an Industrial Workbench at any outpost to craft components like Adaptive Frames or Zero Wire on the spot, without returning to The Lodge or visiting shops."
+    },
+    {
+      "id": "respB_033",
+      "kind": "spriggit",
+      "es": "Sensores satisfechos, Capitán. La Capa Uno del Protocolo Pionero ha quedado descifrada. Transfiero el fondo cifrado de cuatro mil quinientos créditos y el registro de optimización logística a su perfil operativo.",
+      "context": "000920:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Sensors satisfied, Captain. Layer 1 of the Pioneer Protocol has been decrypted. I am transferring the encrypted fund of 4,500 credits and the logistics optimization log to your operational profile."
+    },
+    {
+      "id": "respB_034",
+      "kind": "spriggit",
+      "es": "Para descifrar el primer nivel de archivos debemos levantar un puesto avanzado operativo en Jemison.",
+      "context": "000921:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "To decrypt the first tier of files, we must establish an operational outpost on Jemison."
+    },
+    {
+      "id": "respB_035",
+      "kind": "spriggit",
+      "es": "Si está de acuerdo, quedaré asignado como su único acompañante técnico hasta certificar la base. También añado mi transceptor de enlace a su inventario en Ayuda.",
+      "context": "000922:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "If you agree, I will be assigned as your sole technical companion until the base is certified. I am also adding my Constellation Transceiver to your inventory under Aid."
+    },
+    {
+      "id": "respB_036",
+      "kind": "spriggit",
+      "es": "Bienvenido al taller de Constelación, Capitán. Todas estas mesas utilizan automáticamente tanto los recursos de su inventario como los de la bodega de la nave. Aquí tiene banco de armas, banco de trajes espaciales, laboratorio farmacéutico, cocina y estación de investigación para desbloquear nuevos proyectos.",
+      "context": "000923:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Welcome to the Constellation workshop, Captain. All of these workbenches automatically draw resources from both your inventory and your ship's cargo hold. Here you have a Weapon Workbench, Spacesuit Workbench, Pharmaceutical Lab, Cooking Station, and a Research Lab to unlock new projects."
+    },
+    {
+      "id": "respB_037",
+      "kind": "spriggit",
+      "es": "Para fabricar piezas de puestos avanzados usamos la mesa de trabajo industrial, situada junto a la pared detrás de la estación de investigación. Acérquese a ella y pulse A para abrir el panel de fabricación.",
+      "context": "000924:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "To craft outpost components, we use the Industrial Workbench, located against the wall behind the Research Lab. Approach it and press A to open the crafting menu."
+    },
+    {
+      "id": "respB_038",
+      "kind": "spriggit",
+      "es": "El puesto ya produce su propio plomo, pero la Capa Dos le enseñará a viajar a otras lunas, conectar puestos mediante enlaces de carga y fabricar marcos dinámicos automáticamente. Quedo relevado del enlace exclusivo, pero sigo a su disposición: hable conmigo o use el transceptor cuando quiera iniciar la Capa Dos.",
+      "context": "000925:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "The outpost is now producing its own Lead, but Layer 2 will teach you how to travel to other moons, connect outposts via Cargo Links, and automate Adaptive Frame manufacturing. I am relieved from the exclusive link, though I remain at your disposal: speak with me or use the Constellation Transceiver whenever you wish to begin Layer 2."
+    },
+    {
+      "id": "respB_039",
+      "kind": "spriggit",
+      "es": "Dentro de la mesa industrial, seleccione Marco Dinámico. Cada unidad cuesta uno de hierro y uno de aluminio. Fabrique tres unidades con A; en cuanto las tenga, mis sensores volverán a marcar su puesto en Jemison.",
+      "context": "000926:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Inside the Industrial Workbench, select Adaptive Frame. Each unit costs one Iron and one Aluminum. Craft three units with A; as soon as you have them, my sensors will mark your Jemison outpost once again."
+    },
+    {
+      "id": "respB_040",
+      "kind": "spriggit",
+      "es": "En Starfield existen cuatro tipos de almacenes según el estado del recurso: sólido para minerales como plomo, hierro o aluminio; líquido para agua; gas para helio o argón; y almacén de mercancías para piezas fabricadas como los marcos dinámicos.",
+      "context": "000927:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "In Starfield, there are four types of storage containers based on resource state: Storage - Solid for minerals like Lead, Iron, or Aluminum; Storage - Liquid for Water; Storage - Gas for Helium-3 or Argon; and Storage - Warehouse for manufactured components like Adaptive Frames."
+    },
+    {
+      "id": "respB_041",
+      "kind": "spriggit",
+      "es": "El extractor se detiene en cuanto se llena su depósito interno, pero conectado a un almacén seguirá extrayendo sin parar. Abra el menú de construcción, vaya a Capacidad con L B o R B y sitúe un almacén sólido en terreno llano, cerca del extractor o de la zona de aterrizaje, para conectarlo fácilmente y recoger material cómodo.",
+      "context": "000928:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "An extractor stops as soon as its internal hopper fills up, but when connected to a storage container, it will extract continuously. Open the build menu, navigate to the Storage tab with LB or RB, and place a Storage - Solid container on level ground near the extractor or landing area for easy linking and convenient collection."
+    },
+    {
+      "id": "respB_042",
+      "kind": "spriggit",
+      "es": "De vuelta en el puesto, Capitán. Ahora que ya dispone de los tres marcos dinámicos, el hierro y el aluminio, podemos construir el almacén de sólidos para guardar el plomo.",
+      "context": "000929:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Back at the outpost, Captain. Now that you have the three Adaptive Frames, Iron, and Aluminum, we can build the Storage - Solid container to store the Lead."
+    },
+    {
+      "id": "respB_043",
+      "kind": "spriggit",
+      "es": "Una directiva secreta de producción y comercio. No suena nada mal, Vasco. Dime qué pasos hay que seguir y empecemos.",
+      "context": "000951:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "A secret production and trade directive. That doesn't sound bad at all, Vasco. Tell me what steps we need to follow and let's get started."
+    },
+    {
+      "id": "respB_044",
+      "kind": "spriggit",
+      "es": "Ya hemos tocado tierra. ¿Qué hacemos ahora, Vasco?",
+      "context": "000952:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "We've touched down. What do we do now, Vasco?"
+    },
+    {
+      "id": "respB_045",
+      "kind": "spriggit",
+      "es": "Vasco, el sistema me indica que faltan materiales para el extractor de plomo. ¿Dónde podemos conseguirlos?",
+      "context": "000953:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "Vasco, the system says I'm missing materials for the Lead Extractor. Where can we get them?"
+    },
+    {
+      "id": "respB_046",
+      "kind": "spriggit",
+      "es": "Me faltan marcos dinámicos para montar el almacén sólido. ¿Cuál es la forma más rápida de obtenerlos?",
+      "context": "000954:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "I'm short on Adaptive Frames to build the Storage - Solid container. What's the fastest way to get them?"
+    },
+    {
+      "id": "respB_047",
+      "kind": "spriggit",
+      "es": "Base montada, extrayendo y con banco propio. ¿Qué ha desbloqueado exactamente esa directiva tuya, Vasco?",
+      "context": "000955:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)",
+      "en": "Outpost is up, extracting, and has its own workbench. What exactly did that directive of yours unlock, Vasco?"
+    },
+    {
+      "id": "respB_048",
+      "kind": "spriggit",
+      "es": "Tripulación operativa, Capitán, pero todavía nos falta el rango dos de Ingeniería de puestos para investigar Defensa de los puestos uno. Su desafío exige construir cinco módulos diferentes de la pestaña Estructuras, como esclusas, pasillos y módulos habitacionales. Abro la Academia Pionero dos: vamos a levantar un hábitat presurizado de cinco estructuras distintas en Andraphon para su tripulación, y después le guiaré con prácticas de experiencia si necesita subir de nivel para obtener el punto de habilidad. Puede pedir el kit de materiales del hábitat desde el Transceptor.",
+      "context": "000F53:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Crew operational, Captain, though we still need Outpost Engineering Rank 2 to research Outpost Defense 1. Its challenge requires building five different modules from the Structures tab, such as airlocks, hallways, and habs. I am opening Pioneer Academy II: we will construct a pressurized habitat with five distinct structures on Andraphon for your crew, and afterward I will guide you through XP drills if you need to level up for the skill point. You can request the habitat material kit from the Constellation Transceiver."
+    },
+    {
+      "id": "respB_049",
+      "kind": "spriggit",
+      "es": "Excelente trabajo, Capitán. El hábitat de Andraphon ya cuenta con cinco estructuras distintas y el desafío de Ingeniería de puestos debería estar completo. Transfiero seiscientos de experiencia y dos mil créditos. Si ya dispone de un punto de habilidad libre, abra Habilidades en la rama Ciencia y active el rango dos ahora mismo. Si necesita subir un nivel, he activado encargos rotativos de manufactura, sondeo y extracción; además, puede colocar una cama dentro del hábitat y dormir una hora para ganar un diez por ciento adicional de experiencia.",
+      "context": "000F54:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Excellent work, Captain. The Andraphon habitat now has five distinct structures, and the Outpost Engineering challenge should be complete. I am transferring 600 XP and 2,000 credits. If you already have a skill point available, open Skills under the Science tree and activate Rank 2 right away. If you need to gain a level, I have activated rotating manufacturing, surveying, and extraction assignments; additionally, you can place a bed inside the habitat and sleep for one hour to gain a 10 percent XP bonus."
+    },
+    {
+      "id": "respB_050",
+      "kind": "spriggit",
+      "es": "Encargo de campo completado, Capitán. Transfiero quinientos de experiencia y mil créditos adicionales. Compruebe si ya dispone de un punto de habilidad para activar Ingeniería de puestos rango dos; mientras tanto, preparo el siguiente encargo rotativo.",
+      "context": "000F55:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Field assignment completed, Captain. I am transferring 500 XP and an additional 1,000 credits. Check if you now have a skill point to activate Outpost Engineering Rank 2; in the meantime, I am preparing the next rotating assignment."
+    },
+    {
+      "id": "respB_051",
+      "kind": "spriggit",
+      "es": "Ingeniería de puestos rango dos verificado, Capitán. Cierro la Academia Pionero dos con una bonificación final de experiencia y créditos. Reanudamos de inmediato el Acto tres para investigar Defensa de los puestos uno.",
+      "context": "000F56:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Outpost Engineering Rank 2 verified, Captain. I am closing Pioneer Academy II with a final bonus of XP and credits. We are immediately resuming Act 3 to research Outpost Defense 1."
+    },
+    {
+      "id": "respB_052",
+      "kind": "spriggit",
+      "es": "Bienvenido de vuelta a Andraphon, Capitán. Empecemos el hábitat paso a paso en modo construcción, dentro de la pestaña Estructuras. Primero coloque un módulo habitacional de cuatro paredes en terreno llano. Segundo, acople una Esclusa de puesto en una de sus paredes para poder entrar. Tercero, conecte un Pasillo en otro lado. Cuarto, añada un módulo habitacional científico al pasillo. Y quinto, coloque cualquier otra estructura distinta, como un módulo redondo, hidropónico o una torre de vigilancia. Le iré confirmando en pantalla cada una de las cinco estructuras según las coloque.",
+      "context": "000F57:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Welcome back to Andraphon, Captain. Let us begin building the habitat step by step in build mode, under the Structures tab. First, place a Four Wall Hab on level ground. Second, snap an Outpost Airlock onto one of its walls so you can enter. Third, connect a Hallway to another side. Fourth, add a Science Hab to the hallway. And fifth, place any other distinct structure, such as a Round Hab, Hydroponic Hab, or Watchtower. I will confirm each of the five structures on screen as you place them."
+    },
+    {
+      "id": "respB_053",
+      "kind": "spriggit",
+      "es": "Tres de cinco estructuras registradas, Capitán. El hábitat va tomando forma: solo faltan dos módulos diferentes de la pestaña Estructuras para completar el desafío.",
+      "context": "000F58:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Three of five structures registered, Captain. The habitat is taking shape: only two more different modules from the Structures tab are needed to complete the challenge."
+    },
+    {
+      "id": "respB_054",
+      "kind": "spriggit",
+      "es": "Antes de saltar hacia Narion, Capitán, he descifrado una cláusula táctica de Walter Stroud y Barrett. Sabían que nuestra nave inicial es vulnerable frente a las patrullas piratas entre sistemas, así que Stroud-Eklund reservó discretamente una corbeta comercial blindada Galileo tres de clase A a su nombre en Gagarin Landing, aquí mismo en Alfa Centauri. Viaje a Gagarin Landing para tramitar el traspaso de propiedad.",
+      "context": "000F60:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Before jumping to Narion, Captain, I have decrypted a tactical clause from Walter Stroud and Barrett. They knew our starting ship is vulnerable to inter-system pirate patrols, so Stroud-Eklund discreetly reserved a Class A armored commercial Galileo III Corvette in your name at Gagarin Landing, right here in Alpha Centauri. Travel to Gagarin Landing to process the ownership transfer."
+    },
+    {
+      "id": "respB_055",
+      "kind": "spriggit",
+      "es": "Aterrizaje en Gagarin confirmado, Capitán. El hangar privado de Stroud-Eklund responde a nuestra clave cifrada de Constelación. La Galileo tres está lista para ser transferida a esta plataforma con escudos reforzados en un cincuenta por ciento, armamento potenciado y diez piezas de nave en bodega. Su Frontier quedará a salvo en su flota. Confirme la entrega cuando quiera recibir las llaves.",
+      "context": "000F61:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Landing at Gagarin confirmed, Captain. The private Stroud-Eklund hangar responds to our encrypted Constellation key. The Galileo III is ready to be transferred to this landing pad with shields reinforced by 50 percent, upgraded weaponry, and ten Ship Parts in the cargo hold. Your Frontier will remain safe in your fleet. Confirm delivery whenever you are ready to receive the keys."
+    },
+    {
+      "id": "respB_056",
+      "kind": "spriggit",
+      "es": "Traspaso completado, Capitán. La Galileo tres ya es su nave principal en la plataforma. Además del blindaje y armamento reforzados, incorpora un enlace comercial por radio de Stroud-Eklund integrado en su Transceptor: a partir de ahora podrá comprar suministros o vender excedentes desde cualquier planeta u órbita sin tener que volver a Alfa Centauri. Suba a bordo y viaje a la órbita despejada de Olivas para realizar tres ejercicios progresivos de combate espacial antes de saltar hacia Narion.",
+      "context": "000F62:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Transfer complete, Captain. The Galileo III is now your home ship on the landing pad. In addition to reinforced armor and weaponry, it includes a Stroud-Eklund radio trade link integrated into your Constellation Transceiver: from now on, you can purchase supplies or sell surplus goods from any planet or orbit without returning to Alpha Centauri. Board the ship and travel to the clear orbit of Olivas for three progressive space combat drills before jumping to Narion."
+    },
+    {
+      "id": "respB_057",
+      "kind": "spriggit",
+      "es": "Ejercicio uno: gestión de energía, escudos y supervivencia. Antes de abrir fuego, use la cruceta para llevar los escudos al máximo y deje el motor gravitacional a cero durante el combate. Mantenga la velocidad en la franja blanca central para girar mucho más rápido. Cuando suene la alerta de misil enemigo, pulse el stick izquierdo para activar impulsores y romper su fijación. Y si el casco sufre daños, pulse el stick derecho para reparar con piezas de nave. Desplegando un explorador espacial ligero.",
+      "context": "000F63:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Drill one: power management, shields, and survival. Before opening fire, use the D-pad to allocate full power to your shields and leave the Grav Drive at zero during combat. Keep your speed within the center white zone to turn much faster. When the incoming missile alert sounds, press the Left Stick to engage boost and break the missile lock. And if the hull takes damage, press the Right Stick to repair using Ship Parts. Deploying a light space scout."
+    },
+    {
+      "id": "respB_058",
+      "kind": "spriggit",
+      "es": "Buen derribo, Capitán. Ejercicio dos: fijación de blanco y coordinación de armas. Apunte al objetivo y pulse A para fijarlo; descargue primero armas de energía o partículas para tumbar sus escudos y remate después el casco con balística o misiles. Si desbloquea Sistemas de control de objetivos en la rama Tecnología, al completar el bloqueo podrá pulsar X para apuntar a sus escudos o motores. Desplegando dos cazas hostiles.",
+      "context": "000F64:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Clean takedown, Captain. Drill two: target locking and weapon coordination. Aim at the target and press A to lock on; fire energy or particle beam weapons first to strip their shields, then finish off the hull with ballistics or missiles. If you unlock Targeting Control Systems in the Tech tree, once the lock completes you can press X to target specific systems like their shields or engines. Deploying two hostile fighters."
+    },
+    {
+      "id": "respB_059",
+      "kind": "spriggit",
+      "es": "Excelente maniobra, Capitán. Prueba final: una emboscada realista de tres naves espaciales como las que encontrará al saltar entre sistemas. Concéntrese en derribar una nave cada vez, rompa los misiles con impulsores y repare el casco con el stick derecho si los escudos ceden. Iniciando prueba final.",
+      "context": "000F65:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Excellent maneuver, Captain. Final test: a realistic ambush of three starships like those you will encounter when jumping between systems. Focus on taking down one ship at a time, break missile locks by boosting, and repair the hull with the Right Stick if your shields drop. Initiating final test."
+    },
+    {
+      "id": "respB_060",
+      "kind": "spriggit",
+      "es": "Certificación naval completada, Capitán. Ha demostrado que la Galileo tres y su pilotaje pueden rechazar emboscadas piratas sin dificultad. He repuesto cinco piezas de nave en su bodega y transfiero experiencia y créditos de entrenamiento. Ya estamos listos para el salto interestelar: reactivo la ruta hacia Andraphon, en el sistema Narion.",
+      "context": "000F66:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)",
+      "en": "Naval certification complete, Captain. You have demonstrated that the Galileo III and your piloting can repel pirate ambushes with ease. I have restocked five Ship Parts in your cargo hold and am transferring training XP and credits. We are now ready for the interstellar jump: reactivating the route to Andraphon in the Narion system."
+    }
+  ]
+}

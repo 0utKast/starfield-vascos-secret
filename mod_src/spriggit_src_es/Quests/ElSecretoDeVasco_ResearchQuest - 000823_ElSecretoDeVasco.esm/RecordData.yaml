@@ -1,0 +1,104 @@
+FormKey: 000823:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_ResearchQuest
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: 'Investigación de Vasco: Tecnología de Puestos'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 97
+  Unused: 0x000000
+QuestType: 047600:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Vasco ha pausado la construcción porque falta un requisito tecnológico. Si aún no tienes Ingeniería de puestos (Rango 1), desbloquéala en Menú -> Habilidades -> Ciencia (requiere 8 puntos previos en Ciencia). Después usa el Laboratorio de investigación (La Logia o tu nave) y completa Desarrollo de puestos -> Construcción 1.'
+Objectives:
+- Index: 5
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Desbloquea ''Ingeniería de puestos'' (Rango 1) en Menú -> Habilidades -> Ciencia (requiere 8 puntos previos en Ciencia)'
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Ve al Laboratorio de investigación (sótano de La Logia o tu nave) y completa Desarrollo de puestos -> Construcción 1'
+  Targets:
+  - AliasID: 0
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Desbloquea ''Ingeniería de puestos'' (Rango 2) en Menú -> Habilidades -> Ciencia (desafío: 5 módulos distintos en puestos + 1 punto)'
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Usa un Laboratorio de investigación (constrúyelo en Andraphon, pestaña Fabricación: 4 Al, 2 Cu, 2 Be; o usa tu nave / La Logia) y completa Desarrollo de puestos -> Defensa de los puestos 1'
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Si faltan materiales) Compra a Amoli en Jemison Mercantile (Espaciopuerto)'
+  Targets:
+  - AliasID: 1
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Si faltan materiales) Compra a Wen en Centro de distribución de las CU (Distrito Comercial)'
+  Targets:
+  - AliasID: 2
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Si faltan piezas) Fabrica en la Mesa de trabajo industrial de La Logia'
+  Targets:
+  - AliasID: 3
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_LodgeResearch
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null

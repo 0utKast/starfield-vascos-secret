@@ -1,0 +1,15 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Starfield
+  Version: 0.41.0
+ModKey: ElSecretoDeVasco.esm
+GameRelease: Starfield
+ModHeader:
+  Flags:
+  - Master
+  - Light
+  FormVersion: 582
+  Author: 0utKast
+  Description: El secreto de Vasco (Acto I, Acto II y Acto III) - Campaña guiada de producción, enlaces de carga, tripulación, defensa y red interestelar con Vasco, voces ES originales y progresión imperativa.
+  MasterReferences:
+  - Master: Starfield.esm
+  Branch: Main

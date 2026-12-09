@@ -1,0 +1,204 @@
+FormKey: 000827:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_ShipQuest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_ShipController
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act1Quest
+      Object: 000820:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act3Quest
+      Object: 000825:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_GalileoShip
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip1
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip2
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_EnemyShip3
+      Object: 000827:ElSecretoDeVasco.esm
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarin
+      Object: 01AB25:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinSurface
+      Object: 01AB26:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinOrbit
+      Object: 01AB27:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LocGagarinLanding
+      Object: 265018:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Protocolo Naval: La Galileo de Stroud'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 60
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 1: Viaja a Gagarin Landing (Alfa Centauri) para recoger la corbeta comercial Galileo III reservada por Walter Stroud.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 1: Sal a la plataforma exterior de Gagarin Landing y confirma con Vasco (o desde el Transceptor) la entrega de la Galileo III.'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Fase 2: Sube a tu nueva Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para realizar las prácticas guiadas de combate.'
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 1/3 en órbita: ajusta ESC al máximo y MOTG a 0, gira en la franja blanca y derriba al explorador enemigo (1 nave).'
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 2/3 en órbita: fija blanco [A] y coordina escudos y casco contra dos cazas hostiles (2 naves).'
+- Index: 60
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 3/3 en órbita: supera la emboscada comercial final (3 naves) usando impulsores [LS] y reparación [RS].'
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Galileo III certificada y prácticas de combate espacial completadas. Ruta del Acto III hacia Narion / Andraphon desbloqueada.'
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Viaja a Gagarin Landing (Alfa Centauri) para recoger la Galileo III de Walter Stroud'
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Sal a la plataforma de Gagarin y confirma con Vasco (o el Transceptor) la entrega de la Galileo III'
+  Targets:
+  - AliasID: 0
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Sube a tu nueva Galileo III y viaja a la órbita de Olivas (Alfa Centauri, sin patrullas de la CU)'
+  Targets:
+  - AliasID: 1
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Práctica 1/3 (órbita de Olivas): ajusta escudos al máximo y derriba al explorador enemigo (1 nave)'
+  Targets:
+  - AliasID: 2
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Práctica 2/3 (órbita de Olivas): fija blanco [A] y derriba a la pareja de cazas (2 naves)'
+  Targets:
+  - AliasID: 2
+  - AliasID: 3
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Práctica 3/3 (órbita de Olivas): supera la emboscada comercial final (3 naves)'
+  Targets:
+  - AliasID: 2
+  - AliasID: 3
+  - AliasID: 4
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReserved
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_GalileoShip
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_EnemyShip1
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_EnemyShip2
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_EnemyShip3
+  Flags:
+  - Optional
+  - AllowDisabled
+  - AllowReuseInQuest
+  ALFG: 0
+  VoiceTypes: Null

@@ -1,0 +1,9 @@
+FormKey: 000F21:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopCrewHired
+FormVersion: 582
+Quest: 000826:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000F51:ElSecretoDeVasco.esm

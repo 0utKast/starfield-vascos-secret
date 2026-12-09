@@ -1,0 +1,9 @@
+FormKey: 000E13:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_TopVascoA3MatAvanzados
+FormVersion: 582
+Quest: 000825:ElSecretoDeVasco.esm
+Category: Scene
+Subtype: CustomScene
+SubtypeName: CustomScene
+TopicInfoList:
+- 000E63:ElSecretoDeVasco.esm

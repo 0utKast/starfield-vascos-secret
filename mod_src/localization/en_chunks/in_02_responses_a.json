@@ -1,0 +1,370 @@
+{
+  "items": [
+    {
+      "id": "respA_001",
+      "kind": "spriggit",
+      "es": "Capitán, para investigar Construcción uno antes debemos cubrir el requisito Ingeniería de puestos en rango uno. Pauso temporalmente el proyecto en Zamka e inicio la subrama Academia Pionero: cuatro prácticas guiadas con destinos reales en Alfa Centauri, Sol, Narion y los talleres de La Logia. En cuanto desbloquee Ingeniería de puestos en su perfil, volveremos automáticamente a la línea de producción.",
+      "context": "000C51:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_002",
+      "kind": "spriggit",
+      "es": "Práctica uno: Sondeo y Geología en Gagarin, dentro del propio sistema Alfa Centauri. He marcado el planeta en su mapa estelar. Tiene atmósfera respirable, cinco especies de flora con adhesivo y fibra, ocho de fauna y vetas de plomo, cloro y agua. Aterrice, escanee seis muestras con el escáner manual y extraiga diez minerales con el cortador.",
+      "context": "000C52:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_003",
+      "kind": "spriggit",
+      "es": "Práctica uno superada en Gagarin, Capitán. Transfiero experiencia y créditos a su cuenta. Pasamos a la práctica dos: Astrodinámica y Escaneo orbital. Primero salte al sistema Sol y escanee desde órbita tres cuerpos, por ejemplo la Luna, Marte y Titán. Después salte a Narion y escanee dos más, como Andraphon y Kreet.",
+      "context": "000C53:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_004",
+      "kind": "spriggit",
+      "es": "Cartografía de Sol y Narion completada. Regrese ahora al taller en el sótano de La Logia, donde lo esperaré para guiarle paso a paso: instalaremos un cargador táctico y un compensador en una pistola Eon, y elaboraremos unas vendas en el laboratorio farmacéutico. Si falta algún material, activaré las tiendas de Nueva Atlántida.",
+      "context": "000C54:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_005",
+      "kind": "spriggit",
+      "es": "Excelente trabajo en los talleres de Constelación, Capitán. Llegamos a la práctica cuatro: producción industrial en serie. Acuda a la mesa de trabajo industrial marcada en el sótano de La Logia, o a la de su puesto, y fabrique veinte marcos dinámicos usando el hierro de Zamka y el aluminio de Kurtz.",
+      "context": "000C55:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_006",
+      "kind": "spriggit",
+      "es": "Ha completado las cuatro prácticas troncales de la Academia. Si ya dispone de puntos suficientes, abra Habilidades, pestaña Ciencia, y active Ingeniería de puestos en la tercera fila con ocho puntos previos en la rama. Si aún necesita experiencia, he activado encargos con destino marcado empezando por la cartografía orbital de Akila y Cheyenne.",
+      "context": "000C56:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_007",
+      "kind": "spriggit",
+      "es": "Encargo científico completado, Capitán. Bonificación de experiencia y créditos transferida. He actualizado el siguiente destino marcado entre el sistema Cheyenne, la luna minera Titán en el sistema Sol y el taller industrial de La Logia.",
+      "context": "000C57:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_008",
+      "kind": "spriggit",
+      "es": "Bienvenido al taller del sótano de La Logia, Capitán. Vamos a instalar un cargador táctico y un compensador en su pistola Eon y a elaborar unas vendas en el laboratorio farmacéutico. Sin embargo, detecto que faltan algunos materiales entre su inventario y la bodega de la nave. He activado subtareas marcando a Amoli en Jemison Mercantile y a Wen en el Centro de distribución para comprarlos rápidamente.",
+      "context": "000C58:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_009",
+      "kind": "spriggit",
+      "es": "Bienvenido al taller del sótano de La Logia, Capitán. He verificado su inventario y la bodega de la nave: dispone de todos los materiales necesarios. Acérquese primero a la mesa de trabajo de armas para instalar un cargador táctico y un compensador en su pistola Eon, y después elabore unas vendas en el laboratorio farmacéutico con fibra y sellador.",
+      "context": "000C59:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_010",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Para completar el lote de veinte marcos dinámicos en la mesa industrial necesita más hierro y aluminio entre su inventario y la bodega de la nave. He marcado como subtarea a Amoli y a Wen en Nueva Atlántida por si desea comprarlos, aunque también puede recogerlos en sus extractores de Zamka y Kurtz.",
+      "context": "000C5A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_011",
+      "kind": "spriggit",
+      "es": "Capa Dos del Protocolo Pionero desbloqueada: La Línea de Suministro. El objetivo es fabricar marcos dinámicos de forma totalmente automática en el sistema Alpha Centauri.",
+      "context": "000B11:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_012",
+      "kind": "spriggit",
+      "es": "Ninguna luna cercana reúne hierro y aluminio juntos. Extraeremos aluminio en Kurtz, lo enviaremos por enlace de carga hasta Zamka donde hay hierro, y allí un fabricador producirá los marcos sin intervención manual.",
+      "context": "000B12:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_013",
+      "kind": "spriggit",
+      "es": "Primer paso: aprender a desplazarse entre planetas y lunas. Suba a la nave, abra el mapa estelar, haga zoom sobre Jemison para ver su luna Kurtz, fíjela como destino y pulse X para viajar a su órbita.",
+      "context": "000B13:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_014",
+      "kind": "spriggit",
+      "es": "Órbita de Kurtz alcanzada. Abra el mapa estelar, pulse L B para escanear los depósitos minerales, seleccione con A una franja de aluminio y pulse X para aterrizar.",
+      "context": "000B14:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_015",
+      "kind": "spriggit",
+      "es": "Aterrizaje en Kurtz confirmado. Notará que aquí la gravedad es muy baja. Salga de la nave, active el escáner con L B, busque una veta de aluminio y plante la baliza del puesto con X y A.",
+      "context": "000B15:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_016",
+      "kind": "spriggit",
+      "es": "Baliza de Kurtz operativa. Ahora repita el circuito básico de extracción: coloque un extractor de aluminio, un panel solar y un almacén sólido, y cree el enlace de salida del extractor al almacén con B, R T y A.",
+      "context": "000B16:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_017",
+      "kind": "spriggit",
+      "es": "Aluminio almacenado. Ahora aprenderá la pieza clave de la logística galáctica: el Enlace de cargamento. En la pestaña Varios elija el segundo elemento, llamado simplemente Enlace de cargamento, que mueve recursos gratis dentro del mismo sistema. No lo confunda con Enlace de cargamento intersistema al final de la lista, que requiere helio tres.",
+      "context": "000B17:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_018",
+      "kind": "spriggit",
+      "es": "El Enlace de cargamento cuesta veinte de hierro, doce de aluminio, dos de berilio y dos de cable de ingravidez. Fíjese bien en sus dos contenedores: la caja roja es el enlace saliente, para enviar recursos fuera de esta luna, y la caja verde es el enlace entrante, donde llegan envíos de otros puestos. En Starfield el botón siempre se llama Crear enlace de salida y siempre empieza donde está el material hacia donde viaja. Aquí en Kurtz, pulse B para modificar, apunte a su almacén sólido de aluminio con R T y conéctelo a la caja roja saliente con A. Yo verificaré que el enlace quede bien.",
+      "context": "000B18:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_019",
+      "kind": "spriggit",
+      "es": "Nodo exportador de Kurtz listo. Ahora abra el mapa estelar, aléjese al sistema Alpha Centauri, seleccione el planeta Olivas y viaje hasta su luna Zamka, donde abunda el hierro.",
+      "context": "000B19:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_020",
+      "kind": "spriggit",
+      "es": "Órbita de Zamka alcanzada. Pulse L B en el mapa estelar para escanear sus recursos, elija con A una zona con hierro y pulse X para aterrizar.",
+      "context": "000B1A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_021",
+      "kind": "spriggit",
+      "es": "Aterrizaje en Zamka confirmado. Salga de la nave, busque una veta de hierro con el escáner L B y funde nuestro segundo puesto con X y A.",
+      "context": "000B1B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_022",
+      "kind": "spriggit",
+      "es": "Puesto de Zamka fundado. Monte el extractor de hierro, energía suficiente y un almacén sólido enlazado, y construya aquí el segundo Enlace de cargamento desde la pestaña Varios.",
+      "context": "000B1C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_023",
+      "kind": "spriggit",
+      "es": "Segundo enlace de carga listo. Acérquese ahora a su consola de control, pulse A, seleccione el puesto de Kurtz y active la ruta. Una lanzadera empezará a traer aluminio de Kurtz a la caja entrante de Zamka.",
+      "context": "000B1D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_024",
+      "kind": "spriggit",
+      "es": "Ya tenemos la ruta con Kurtz y la investigación Construcción uno listas, así que vamos a montar la fábrica automática paso a paso. Empezaremos por el Fabricante simple: he comprobado que tiene todos los materiales. Entre en modo construcción con X, vaya a la pestaña Constructores, elija Constructor básico y coloque un Fabricante simple de Marco dinámico cerca de sus almacenes, asegurándose de tener energía.",
+      "context": "000B1E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_025",
+      "kind": "spriggit",
+      "es": "Fabricante simple colocado. Segundo paso: las piezas fabricadas como los marcos dinámicos no caben en un almacén de sólidos, necesitan un almacén de mercancías. He verificado que dispone de los materiales. Dentro del menú de construcción, cambie a la pestaña Capacidad y coloque un Almacén pequeño justo al lado del fabricante.",
+      "context": "000B1F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_026",
+      "kind": "spriggit",
+      "es": "Cadena conectada. En cuanto la lanzadera descargue aluminio de Kurtz, el fabricante simple ensamblará marcos dinámicos automáticamente hacia su almacén pequeño. Espere unos instantes o revise el almacén para certificar el primer lote.",
+      "context": "000B20:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_027",
+      "kind": "spriggit",
+      "es": "Producción automatizada verificada, Capitán. La Capa Dos del Protocolo Pionero ha quedado descifrada. Transfiero nueve mil créditos, mil puntos de experiencia y el registro Protocolo de Vasco Dos a su perfil operativo.",
+      "context": "000B21:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_028",
+      "kind": "spriggit",
+      "es": "Ya domina la logística dentro de un sistema estelar. La Capa Tres abrirá el comercio interestelar con combustible helio tres, estación de tripulación y defensa frente a piratas. Quedo relevado del enlace exclusivo y disponible cuando quiera continuar.",
+      "context": "000B22:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_029",
+      "kind": "spriggit",
+      "es": "Para hierro y aluminio sin extractor activo, acuda a Jemison Mercantile junto al espaciopuerto o al Centro de distribución de las CU en el distrito comercial de Nueva Atlántida. También puede excavar vetas en la luna Kurtz o en Zamka usando el cortador.",
+      "context": "000B23:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_030",
+      "kind": "spriggit",
+      "es": "Los marcos dinámicos y el cable de ingravidez se fabrican sin coste en la mesa de trabajo industrial de La Logia o de su puesto. Si prefiere comprarlos, los venden Amoli en Jemison Mercantile, Wen en el Centro de distribución de las CU y Denis en Cydonia.",
+      "context": "000B24:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_031",
+      "kind": "spriggit",
+      "es": "Para cobre, plata, níquel, cobalto o tungsteno, consulte primero el inventario de Jemison Mercantile, el Centro de distribución de las CU y Midtown Minerals en Akila. En las lunas de Alpha Centauri abundan depósitos listos para extraer.",
+      "context": "000B25:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_032",
+      "kind": "spriggit",
+      "es": "El titanio, el sellador y los polímeros suelen aparecer en el Centro de distribución de las CU, en el Emporio Comercial de Neon o en Midtown Minerals. También puede obtener sellador y fibra analizando flora y fauna locales con el escáner.",
+      "context": "000B26:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_033",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. He revisado su inventario, la bodega de la nave y los almacenes del puesto, y faltan materiales para esta construcción. Pauso temporalmente el objetivo actual y activo la misión de aprovisionamiento con opciones para comprar, fabricar en mesa industrial o extraer.",
+      "context": "000B27:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_034",
+      "kind": "spriggit",
+      "es": "Materiales completos, Capitán. Ya dispone de todos los recursos necesarios. Cierro la guía de aprovisionamiento y reactivo el objetivo de construcción en su puesto.",
+      "context": "000B28:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_035",
+      "kind": "spriggit",
+      "es": "Inventario verificado, Capitán. Dispone de todos los materiales necesarios entre su equipo, la nave y el puesto para construir la estructura.",
+      "context": "000B29:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_036",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Para que aparezcan el Fabricante simple y el Almacén pequeño en el menú de construcción, primero debemos investigar Construcción uno en un laboratorio de investigación. Pauso el objetivo del puesto y activo la misión de investigación apuntando al taller de La Logia, aunque también puede usar el laboratorio de su nave.",
+      "context": "000B2A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_037",
+      "kind": "spriggit",
+      "es": "Este es el laboratorio de investigación de Constelación. Al igual que las mesas de trabajo, toma automáticamente recursos de su inventario y de la bodega de la nave. Abra Desarrollo de puestos, seleccione Construcción uno y aporte dos cables de ingravidez, tres marcos dinámicos, tres de hierro y tres de sellador.",
+      "context": "000B2B:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_038",
+      "kind": "spriggit",
+      "es": "Investigación Construcción uno completada, Capitán. Ya tiene desbloqueados el Fabricante simple en la pestaña Constructores y el Almacén pequeño en la pestaña Capacidad. Verifico ahora si dispone de los materiales para construirlos en Zamka.",
+      "context": "000B2C:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_039",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Antes de investigar Construcción uno en el laboratorio, el sistema exige la habilidad Ingeniería de puestos en rango uno, que aún no figura en su perfil. Pauso el objetivo del puesto para explicarle cómo funcionan las habilidades: cada vez que sube de nivel obtiene un punto de habilidad para invertir en cinco ramas, desde Principiante hasta Maestro. Para desbloquear cada fila inferior debe acumular puntos previos en esa misma rama, y para subir una habilidad a rangos superiores primero hay que completar su desafío.",
+      "context": "000B2D:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_040",
+      "kind": "spriggit",
+      "es": "Ingeniería de puestos se encuentra en la pestaña Ciencia, en la tercera fila, nivel Experto. Necesita tener ocho puntos previos invertidos en Ciencia y un punto adicional para activarla. Le recomiendo invertir en habilidades muy útiles para nuestros puestos como Geología, Sondeo, Métodos de investigación, Astrodinámica o Escaneo. Si necesita subir niveles rápido, puede fabricar lotes de marcos dinámicos en la mesa industrial con el hierro y aluminio de nuestras lunas, o escanear planetas completos. En cuanto desbloquee Ingeniería de puestos reanudaremos la investigación.",
+      "context": "000B2E:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_041",
+      "kind": "spriggit",
+      "es": "Habilidad Ingeniería de puestos verificada en su perfil, Capitán. Excelente progreso. Ahora ya puede acceder a Desarrollo de puestos en el laboratorio de investigación. Actualizo el marcador hacia La Logia para completar Construcción uno.",
+      "context": "000B2F:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_042",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Antes de ir al laboratorio de investigación, he comprobado su equipo y la bodega de la nave y faltan materiales para Construcción uno: necesita dos cables de ingravidez, tres marcos dinámicos, tres de hierro y tres de sellador. A estas alturas ya sabe cómo conseguirlos, fabricarlos o comprarlos. Pauso el paso del laboratorio y activo la submisión de aprovisionamiento hasta que los reúna; si tiene cualquier duda, consulte el transceptor de Constelación.",
+      "context": "000B30:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_043",
+      "kind": "spriggit",
+      "es": "Vamos allá, Vasco. Enséñame a viajar a esas lunas y montar nuestra primera línea de suministro automática.",
+      "context": "000B51:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_044",
+      "kind": "spriggit",
+      "es": "Ver llegar la nave de carga y salir los marcos dinámicos solos es otra historia. ¿Qué desbloquea ahora la Capa Dos, Vasco?",
+      "context": "000B52:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_045",
+      "kind": "spriggit",
+      "es": "Excelente, Capitán. Ya dispone de todos los materiales necesarios para Construcción uno entre su equipo y la bodega de la nave. Cierro la submisión de aprovisionamiento y reactivo el marcador del laboratorio de investigación en La Logia para completar el proyecto.",
+      "context": "000B31:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_046",
+      "kind": "spriggit",
+      "es": "Almacén pequeño listo. Último paso: vamos a conectar tres enlaces en la dirección exacta usando B, R T en el origen y A en el destino. Atención a la caja del enlace de cargamento: en Zamka no toque la caja roja saliente ni lance el enlace desde el fabricante hacia la plataforma, o enviará sus marcos de vuelta a Kurtz. Haga estos tres enlaces: primero, almacén sólido de hierro con R T hacia el fabricante simple; segundo, empiece en la caja verde de enlace entrante, donde llega el aluminio de Kurtz, pulse R T para crear enlace de salida y apunte al fabricante simple; y tercero, fabricante simple hacia el almacén pequeño. Yo comprobaré cada conexión en tiempo real.",
+      "context": "000B32:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_047",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. He detectado un déficit eléctrico en el puesto: al menos una máquina, como el extractor o el fabricante simple, se ha quedado sin energía. A diferencia de otros sistemas, aquí no suena ninguna alarma; simplemente la máquina deja de producir en silencio. Entre en modo construcción con X, revise en la esquina inferior izquierda la energía total frente a la energía necesaria y coloque más matrices solares, turbinas eólicas o un generador hasta igualar o superar la demanda.",
+      "context": "000B33:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_048",
+      "kind": "spriggit",
+      "es": "Suministro eléctrico estabilizado, Capitán. Todas las máquinas del puesto tienen ya energía suficiente y han reanudado la producción.",
+      "context": "000B34:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_049",
+      "kind": "spriggit",
+      "es": "Un momento, Capitán. Mis sensores confirman que ya tiene todos los ingredientes necesarios para fabricar aquí mismo las piezas que faltan. No necesita viajar a Nueva Atlántida ni a La Logia: coloque una mesa de trabajo industrial desde la pestaña Artesanía en este mismo puesto si aún no tiene una, y fabrique las piezas sobre la marcha.",
+      "context": "000B35:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_050",
+      "kind": "spriggit",
+      "es": "Capitán, mi análisis de la línea de producción de Zamka ha detectado una anomalía que impide fabricar marcos dinámicos. Revise el informe de diagnóstico en pantalla para ver la causa exacta y la solución recomendada.",
+      "context": "000B36:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_051",
+      "kind": "spriggit",
+      "es": "Asistencia completada, Capitán. He revisado las máquinas dañadas, corregido los enlaces de salida de Zamka y desbloqueado los contenedores. Compruebe ahora el terminal del fabricante simple para confirmar la receta de marco dinámico y observe si comienza la producción.",
+      "context": "000B37:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_052",
+      "kind": "spriggit",
+      "es": "Alto, Capitán. Ha conectado su almacén hacia la caja verde entrante de Kurtz. Para enviar aluminio hacia Zamka debe usar la caja roja saliente. Borre esa línea en modo modificar y conecte el almacén sólido con R T hacia la caja roja saliente.",
+      "context": "000B38:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_053",
+      "kind": "spriggit",
+      "es": "Atención, Capitán. Ese enlace ha quedado en dirección invertida. Recuerde que Crear enlace de salida siempre empieza en el contenedor donde está el material y apunta hacia donde debe viajar. Borre esa línea y vuelva a lanzarla desde el origen hacia el destino.",
+      "context": "000B39:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_054",
+      "kind": "spriggit",
+      "es": "Cuidado, Capitán. Ha usado la caja roja saliente del enlace de cargamento de Zamka. En esta luna la caja roja no se conecta, o la nave se llevará sus marcos dinámicos de vuelta a Kurtz. Borre esa línea y empiece en la caja verde de enlace entrante con R T hacia el fabricante simple.",
+      "context": "000B3A:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_055",
+      "kind": "spriggit",
+      "es": "Capa tres del protocolo desbloqueada, Capitán. El archivo de Barrett indica que nuestra red en Alfa Centauri está lista para dar el salto interestelar. Nuestro objetivo es Andraphon, luna de Sumati en el sistema Narion. Allí extraeremos helio tres para alimentar un enlace intersistema, asignaremos tripulación real y montaremos defensas activas contra la Flota Carmesí. ¿Desea iniciar la Capa tres ahora?",
+      "context": "000E50:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_056",
+      "kind": "spriggit",
+      "es": "Es hora de conectar nuestra red entre sistemas, Vasco. Pon rumbo al sistema Narion y empecemos.",
+      "context": "000E51:ElSecretoDeVasco.esm | speaker=Jugador (Mujer) (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_057",
+      "kind": "spriggit",
+      "es": "Hemos entrado en órbita de Andraphon, Capitán. Presione LB para escanear la luna desde el mapa planetario, localice un depósito de helio tres en color verde y aterrice dentro de esa zona.",
+      "context": "000E52:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_058",
+      "kind": "spriggit",
+      "es": "Aterrizaje confirmado en Andraphon. Salga de la nave, active el escáner manual con LB, busque una veta subterránea de helio tres y pulse X para plantar la baliza del puesto.",
+      "context": "000E53:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_059",
+      "kind": "spriggit",
+      "es": "Baliza establecida en Andraphon. Paso uno: entre en modo construcción con X, vaya a la pestaña Extractores y coloque un extractor de helio tres sobre la veta.",
+      "context": "000E54:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_060",
+      "kind": "spriggit",
+      "es": "Extractor de helio tres instalado. Paso dos: asegure al menos cinco unidades de energía, abra la pestaña Capacidad, coloque un Almacenamiento de gas y cree un enlace de salida desde el extractor hacia ese almacén.",
+      "context": "000E55:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    },
+    {
+      "id": "respA_061",
+      "kind": "spriggit",
+      "es": "Gas almacenándose correctamente. Paso tres: entre en construcción, abra la pestaña Varios y coloque un enlace de cargamento intersistema. Recuerde que es la plataforma con depósito lateral de helio tres.",
+      "context": "000E56:ElSecretoDeVasco.esm | speaker=Vasco (Responses[0].ResponseText)"
+    }
+  ]
+}

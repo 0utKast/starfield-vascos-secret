@@ -1,0 +1,289 @@
+FormKey: 000824:ElSecretoDeVasco.esm
+EditorID: ElSecretoDeVasco_AcademyQuest
+FormVersion: 582
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ElSecretoDeVasco_AcademyController
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Act2Quest
+      Object: 000821:ElSecretoDeVasco.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Vasco
+      Object: 000824:ElSecretoDeVasco.esm
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LodgeBench
+      Object: 000824:ElSecretoDeVasco.esm
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ItemCredits
+      Object: 00000F:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResAdaptiveFrame
+      Object: 246B6A:Starfield.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ResZeroWire
+      Object: 246B65:Starfield.esm
+  ScriptFragments:
+    MutagenObjectType: QuestScriptFragments
+    FileName: ''
+Name:
+  TargetLanguage: English
+  Value: 'Academia Pionero: Cualificación Científica'
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 98
+  Unused: 0x000000
+QuestType: 0475FD:Starfield.esm
+QuestFaction: 000805:ElSecretoDeVasco.esm
+UnusedConditions: []
+Stages:
+- Index: 10
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 1 (Sondeo y Geología en Gagarin). Viaja al planeta Gagarin (Alfa Centauri), escanea 6 muestras de flora (5 especies con Adhesivo y Fibra), fauna (8 especies) o vetas minerales con [LB], y extrae 10 minerales (Plomo, Cloro o Agua) con el cortador.'
+- Index: 20
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 2 (Astrodinámica y Escaneo). Salta al sistema Sol y escanea 3 cuerpos desde órbita (ej. Luna, Marte y Titán). Después salta a Narion y escanea 2 cuerpos (ej. Andraphon y Kreet) con [LB].'
+- Index: 30
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 3 (Talleres de La Logia). Baja al sótano de La Logia: crea 2 modificaciones en la Mesa de trabajo de armas y 1 mejora de traje espacial o compuesto farmacéutico.'
+- Index: 40
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 4 (Producción en serie). Usa el Hierro de Zamka y el Aluminio de Kurtz en la Mesa industrial de La Logia (o tu puesto) para fabricar 20 Marcos dinámicos (20 Fe + 20 Al).'
+- Index: 50
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Práctica 5 (Encargos de campo). Completa encargos científicos con destino asignado (Cheyenne, Titán y Taller de La Logia) hasta reunir 8 puntos previos en Ciencia + 1 punto para Ingeniería de puestos.'
+- Index: 100
+  Unknown: 171
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Cualificación científica completada: has desbloqueado Ingeniería de puestos (Rango 1). Vasco ha reanudado el Acto II para investigar Construcción 1.'
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 1 - Gagarin) Aterriza en Gagarin (Alfa Centauri) y escanea 6 muestras de flora, fauna o vetas [LB] / [F]'
+  Targets:
+  - AliasID: 2
+- Index: 11
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 1 - Gagarin) Recolecta 10 minerales con el cortador en Gagarin (Plomo, Cloro o Agua)'
+  Targets:
+  - AliasID: 2
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 2 - Sistema Sol) Salta a Sol y escanea desde órbita 3 cuerpos (ej. Luna, Marte y Titán) [LB]'
+  Targets:
+  - AliasID: 3
+- Index: 21
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 2 - Sistema Narion) Salta a Narion y escanea desde órbita 2 cuerpos (ej. Kreet y Andraphon) [LB]'
+  Targets:
+  - AliasID: 4
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 3 - Eon en Mesa de armas) Instala Cargador táctico (1 Pb + 1 Sellador) y Compensador (1 Al + 1 Ni) en La Logia'
+  Targets:
+  - AliasID: 5
+- Index: 31
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 3 - Farmacia en La Logia) Elabora 1x Vendas en Laboratorio farmacéutico (1 Fibra + 1 Sellador) o mejora un traje'
+  Targets:
+  - AliasID: 6
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Subtarea materiales Taller) Compra Plomo/Aluminio/Níquel/Fibra/Sellador a Amoli en Jemison Mercantile (Espaciopuerto)'
+  Targets:
+  - AliasID: 9
+- Index: 36
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Subtarea materiales Taller) O compra los materiales faltantes a Wen en Centro de distribución de las CU (Distrito Comercial)'
+  Targets:
+  - AliasID: 10
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Práctica 4 - Mesa industrial) Fabrica 20 Marcos dinámicos (20 Hierro + 20 Aluminio) en La Logia o tu puesto'
+  Targets:
+  - AliasID: 1
+- Index: 45
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Subtarea materiales Lote) Consigue Hierro/Aluminio en Zamka/Kurtz o cómpralos a Amoli (Espaciopuerto)'
+  Targets:
+  - AliasID: 9
+- Index: 46
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Subtarea materiales Lote) O compra Hierro/Aluminio a Wen en Centro de distribución de las CU (Distrito Comercial)'
+  Targets:
+  - AliasID: 10
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: 'Desbloquea ''Ingeniería de puestos'' (Rango 1) en Menú -> Habilidades -> Ciencia (8 pts previos + 1)'
+- Index: 51
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo A - Sistema Cheyenne) Salta a Cheyenne y escanea desde órbita 3 cuerpos (ej. Akila, Montara Luna y Codos) [LB]'
+  Targets:
+  - AliasID: 7
+- Index: 52
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo B - Luna Titán) Aterriza en Titán (Sistema Sol, Nueva Finca) y extrae 10 minerales (Titanio, Tungsteno, Plomo o Agua) o escanea 4 vetas'
+  Targets:
+  - AliasID: 8
+- Index: 53
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: '(Encargo C - Taller de La Logia) Fabrica un lote de 15 Marcos dinámicos (15 Fe + 15 Al) o 15 mejoras en La Logia'
+  Targets:
+  - AliasID: 1
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  ID: 0
+  Name: Alias_Vasco
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 0057BB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: Alias_LodgeBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: Alias_GagarinMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 1A1C3E:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: Alias_MarsMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 24E1D7:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 4
+  Name: Alias_KreetMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 13D2E4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 5
+  Name: Alias_LodgeWeaponBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 110FB4:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 6
+  Name: Alias_LodgeArmorBench
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 11B754:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 7
+  Name: Alias_AkilaMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 2BACFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 8
+  Name: Alias_TitanMarker
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  ForcedReference: 2957BE:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 9
+  Name: Alias_Amoli
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 009FFB:Starfield.esm
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 10
+  Name: Alias_Wen
+  Flags:
+  - Optional
+  - AllowDisabled
+  ALFG: 0
+  UniqueActor: 012489:Starfield.esm
+  VoiceTypes: Null
