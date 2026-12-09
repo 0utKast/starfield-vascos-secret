@@ -3,6 +3,7 @@
 ### *3-Act Outpost Engineering & Story Campaign, Pioneer Academy I & II, Upgraded Galileo III Corvette, Radio Supply Network, Andraphon He-3 Inter-System Link & Crimson Fleet Raid* — **260 Studio Voice Lines (`130 EN + 130 ES`)** · **36-Page Bilingual Graphic Novel (`PDF & CBZ`)** · **12-Minute 4K Animated Short Film (`ES & EN`)** · **100% Base Game (`Zero SFSE · Zero Shattered Space`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
+[![Nexus Mods #19077](https://img.shields.io/badge/Nexus%20Mods-%2319077-da8e35.svg)](https://www.nexusmods.com/starfield/mods/19077)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0%20Complete%20Edition-f0b93b.svg)](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.0)
 [![Central Hub](https://img.shields.io/badge/Portal-videotutoriales.com-38d9ff.svg)](https://videotutoriales.com/)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/xjc0WCQw45U)
@@ -17,6 +18,7 @@
 </p>
 
 > **Navigation, Videos & Direct Downloads / Navegación, Vídeos y Descarga Directa (`v1.0.0`):**
+> - **Nexus Mods Page (`starfield/mods/19077`):** [nexusmods.com/starfield/mods/19077](https://www.nexusmods.com/starfield/mods/19077)
 > - **Official Central Hub / Portal Central:** [videotutoriales.com](https://videotutoriales.com/) · [0utkast.github.io](https://0utkast.github.io/)
 > - **Watch Official 4K Mod Trailer (`2:30`):** [youtu.be/xjc0WCQw45U](https://youtu.be/xjc0WCQw45U)
 > - **Watch Full 4K Animated Short Film — English (`12:01`):** [youtu.be/ILAREshz_t0](https://youtu.be/ILAREshz_t0) · [La Central 4K Room](https://0utkast.github.io/shorts/#watch/vascos-secret/en)

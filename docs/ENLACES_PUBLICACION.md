@@ -8,6 +8,7 @@ Registro maestro de enlaces oficiales para mantener sincronizados Nexus Mods, Gi
 - **Corto Animado Completo 4K (EN):** https://youtu.be/ILAREshz_t0
 
 ## Plataformas y Repositorio
+- **Nexus Mods (`starfield`):** https://www.nexusmods.com/starfield/mods/19077
 - **Portal Central:** https://videotutoriales.com/ (https://0utkast.github.io/)
 - **Sala Cortos 4K (ES / EN):** https://0utkast.github.io/shorts/#watch/vascos-secret/es | https://0utkast.github.io/shorts/#watch/vascos-secret/en
 - **Lector Cómic Online (ES / EN):** https://0utkast.github.io/comics/#read/vascos-secret/es/1 | https://0utkast.github.io/comics/#read/vascos-secret/en/1
@@ -15,4 +16,3 @@ Registro maestro de enlaces oficiales para mantener sincronizados Nexus Mods, Gi
 - **Noticia en La Central:** https://0utkast.github.io/posts/el-secreto-de-vasco-corto-y-comic.html
 - **Repositorio GitHub del Mod:** https://github.com/0utKast/starfield-vascos-secret
 - **GitHub Release `v1.0.0`:** https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.0
-- **Nexus Mods (`starfield`):** *(pendiente de publicación)*

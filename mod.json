@@ -13,9 +13,11 @@
   "license": "100% Open Permissions (Free to modify, reuse assets, translate, and redistribute with credit)",
   "github_repo": "https://github.com/0utKast/starfield-vascos-secret",
   "nexus": {
-    "mod_id": null,
-    "mod_uid": null,
-    "file_id_en": null,
-    "file_id_es": null
+    "mod_id": 19077,
+    "mod_uid": "17983028087429",
+    "file_id_en": "8561760",
+    "file_uid_en": "17983028144108",
+    "file_id_es": "8561769",
+    "file_uid_es": "17983028144109"
   }
 }

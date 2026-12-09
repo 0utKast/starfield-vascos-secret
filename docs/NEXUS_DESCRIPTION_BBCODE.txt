@@ -1,0 +1,98 @@
+[center][size=6][b]VASCO'S SECRET / EL SECRETO DE VASCO[/b][/size]
+[size=4][b]v1.0.0 — Complete 3-Act Outpost Engineering & Story Campaign (EN & ES)[/b][/size]
+[size=3][i]3 Story Acts + Pioneer Academy I & II • Upgraded Galileo III Corvette & Orbital Combat • Radio Supply Network & Field Commerce • Andraphon Helium-3 Inter-System Link & Crimson Fleet Night Raid • 260 Studio Voice Lines (130 EN + 130 ES) + FaceFX 30 FPS Lip-Sync • Free 36-Page Full-Color Graphic Novel (PDF & CBZ) • 12-Minute 4K Animated Short Film (ES & EN) • 100% Base Game Compatible (Zero SFSE / Zero Shattered Space) • 100% Open Permissions[/i][/size]
+
+[b][url=https://videotutoriales.com/]Official Central Hub (videotutoriales.com)[/url]  •  [url=https://youtu.be/xjc0WCQw45U]Official 4K Trailer[/url]  •  [url=https://youtu.be/ILAREshz_t0]Full 4K Animated Short Film (EN - 12 min)[/url]  •  [url=https://youtu.be/xG0sz-8B3Vg]Corto Animado Completo 4K (ES - 12 min)[/url]  •  [url=https://0utkast.github.io/comics/#read/vascos-secret/en/1]Read 36p Graphic Novel Online (EN)[/url]  •  [url=https://github.com/0utKast/starfield-vascos-secret]GitHub Repository (Source, YAML & Comic)[/url][/b]
+
+[youtube]xjc0WCQw45U[/youtube][/center]
+
+[line]
+
+[size=5][b]WHAT IS VASCO'S SECRET? (ENGLISH)[/b][/size]
+[i]"Walter Stroud and Barrett hid an interstellar supply protocol inside my core. Should Constellation's main bases ever fall, this directive ensures we never answer to outside suppliers again."[/i]
+
+[b]Vasco's Secret (v1.0.0)[/b] ([i]El Secreto de Vasco[/i]) is a standalone, fully voiced [b]3-Act Campaign & Outpost Engineering Academy[/b] expansion for [b]Starfield (Base Game — zero SFSE, zero Shattered Space DLC, and zero paid Creations required)[/b].
+
+Right after delivering the first Artifact at The Lodge ([font=Courier New]MQ101[/font]), [b]Vasco[/b] unlocks an encrypted three-layer contingency directive sealed by [b]Barrett[/b] and [b]Walter Stroud[/b] before Barrett left for Vectera: the [b]Pioneer Protocol[/b]. Because its decryption locks only open when Vasco's field sensors verify real physical infrastructure built on the ground, you advance step by step—from scanning your first Lead vein on [b]Jemison[/b], to linking [b]Kurtz and Zamka[/b] factories with automated freighters, to claiming Constellation's upgraded [b]Galileo III[/b] corvette and defending an [b]Andraphon Helium-3[/b] corridor against a [b]Crimson Fleet[/b] night raid.
+
+[line]
+
+[size=5][b]CORE GAMEPLAY & TECHNICAL SYSTEMS[/b][/size]
+[list]
+[*][b]100% Imperative Real-Event Progression (Zero Skip Cheats):[/b] Every quest stage advances directly from real Starfield engine events (liftoff, orbital planet scanning, wild landing, outpost beacon placement, object construction, output wiring, cargo-link activation, and crew assignment). Built cleanly across modular Papyrus controllers ([font=Courier New]*.psc[/font] source included).[/*]
+[*][b]Constellation Transceiver (0 kg Tactical Aid Item):[/b] Stored in Inventory / Favorites to check [i]What to do next[/i], live [i]Material Inventory (Player + Ship Cargo)[/i], [i]Building Recipes[/i], and [i]Radio Supply Commerce[/i] at any time.[/*]
+[*][b]Radio Supply Network & Field Commerce:[/b] Open Vasco's tactical orbital radio channel to purchase missing industrial components or sell surplus Adaptive Frames directly from remote systems.[/*]
+[*][b]Upgraded Galileo III Corvette & Perimeter Defense:[/b] Unlock Walter Stroud's private Gagarin hangar, fly the upgraded [b]Galileo III[/b] corvette in orbital combat drills, staff your garrison with [b]Gideon Aker[/b] or Constellation crew, and fortify Andraphon with Mark I Turrets and a Security Mini Bot.[/*]
+[*][b]Permanent Vasco Protocol Perks (I–III):[/b] Earn cumulative outpost extractor output, carry capacity, and construction efficiency perks, plus encrypted Constellation credits, XP, and clean release of Vasco's exclusive companion lock.[/*]
+[*][b]Non-Destructive Small Master Plugin:[/b] [font=Courier New]ElSecretoDeVasco.esm[/font] operates through a clean [font=Courier New]QuestReferenceAlias[/font] on Vasco without overwriting vanilla quests, companions, or Lodge cells, and automatically respects active main-quest companion locks.[/*]
+[/list]
+
+[line]
+
+[size=5][b]COMPLETE 3-ACT CAMPAIGN & PIONEER ACADEMY I & II[/b][/size]
+[list]
+[*][b]Act I — Node Alpha (The Lodge & Jemison):[/b] Begins right after [font=Courier New]MQ101[/font]. Reach Jemison orbit, run an orbital resource scan (LB), land outside New Atlantis, locate a Lead vein, and construct your first autonomous Beacon, Lead Extractor, Solar Array, Solid Storage (with guided Lodge basement workbench crafting if Adaptive Frames are missing), Output Link, and pressurized Airlock + Hab + Industrial Workbench.[/*]
+[*][b]Act II — The Supply Line (Kurtz & Zamka):[/b] Expand off-world to harvest Aluminum on [b]Kurtz[/b] and Iron on [b]Zamka[/b], connect an automated [b]Intra-System Cargo Link[/b] with live freighter drops, and wire storage containers directly into a [b]Simple Fabricator[/b] to manufacture Adaptive Frames automatically.[/*]
+[*][b]Pioneer Academy I (Gagarin, Sol & Narion):[/b] Hands-on geological survey and Astrodynamics field certification trials alongside Vasco to qualify [b]Outpost Engineering Rank 1[/b].[/*]
+[*][b]Act III — The Helium-3 Corridor (Galileo III & Andraphon):[/b] Claim the upgraded [b]Galileo III[/b] corvette from Stroud-Eklund's Gagarin hangar, pass an orbital combat drill in the asteroid belt, grav-jump to [b]Narion[/b], tap [b]Helium-3[/b] on [b]Andraphon[/b] to power an [b]Inter-System Cargo Link[/b], recruit weapons specialist [b]Gideon Aker[/b] at The Viewport, and clear [b]Pioneer Academy II[/b] by assembling a pressurized 5-module frontier habitat for [b]Rank 2 Mastery[/b].[/*]
+[*][b]Climax & Epilogue — Raid in the Andraphon Night:[/b] Deploy Mark I Turrets and a Security Mini Bot as the inter-system Cargo Link beacon attracts a hostile Crimson Fleet strike patrol, repel the night assault without garrison casualties, and decrypt Barrett and Walter Stroud's final contingency archive.[/*]
+[/list]
+
+[line]
+
+[size=5][b]FREE 36-PAGE FULL-COLOR GRAPHIC NOVEL (OPTIONAL FILES & ONLINE READER)[/b][/size]
+Included 100% free both in the [b]Files[/b] tab (in [b]English[/b] and [b]Spanish[/b], and both [b]PDF[/b] and [b]CBZ[/b] comic formats) and in our free [url=https://0utkast.github.io/comics/#read/vascos-secret/en/1]Online Web Reader (EN)[/url] / [url=https://0utkast.github.io/comics/#read/vascos-secret/es/1]Lector Web (ES)[/url] is the complete 36-page full-color companion Graphic Novel [b]Vasco's Secret[/b]. Note: the [font=Courier New]PDF[/font] and [font=Courier New]CBZ[/font] downloads in Optional Files are standalone reading editions — do not install them into Starfield via Vortex or Mod Organizer 2.
+
+[line]
+
+[size=5][b]FULL 4K ANIMATED SHORT FILM — ENGLISH & SPANISH (12 MIN)[/b][/size]
+Watch the complete 4-Act seamless 4K UHD animated short film adapting [b]Vasco's Secret[/b] with custom animated telemetry, full ElevenLabs voice cast, and original score—available in both English and Spanish editions:
+
+[center][youtube]ILAREshz_t0[/youtube]
+[b][url=https://youtu.be/ILAREshz_t0]Watch Full 4K Animated Short Film — English (12:01)[/url]  •  [url=https://youtu.be/xG0sz-8B3Vg]Ver Corto Animado Completo 4K — Español (12:01)[/url]  •  [url=https://0utkast.github.io/shorts/#watch/vascos-secret/en]Watch in La Central 4K Room[/url][/b][/center]
+
+[line]
+
+[size=5][b]HOW TO START, REQUIREMENTS & INSTALLATION[/b][/size]
+[list]
+[*][b]100% Starfield Base Game Compatible:[/b] Requires ONLY [font=Courier New]Starfield.esm[/font]. Zero SFSE, zero Shattered Space DLC, zero paid Creations, and zero external mod dependencies.[/*]
+[*][b]Choose ONE Language Edition (EN or ES):[/b] Download [b]either[/b] [font=Courier New]VascosSecret_EN_v1.0.0.zip[/font] (English text, UI, and 130 English voices) [b]or[/b] [font=Courier New]ElSecretoDeVasco_ES_v1.0.0.zip[/font] (Spanish text, UI, and 130 Castilian Spanish voices). Do not install both Main Files at the same time.[/*]
+[/list]
+
+[b]Installation Steps:[/b]
+[list=1]
+[*]Download your chosen Main File from the [b]Files[/b] tab and install it with [b]Mod Organizer 2 (MO2)[/b] or [b]Vortex[/b], or extract the [font=Courier New]Data/[/font] folder into your Starfield root directory and activate [font=Courier New]ElSecretoDeVasco.esm[/font] in Creations / Load Order or [font=Courier New]Plugins.txt[/font].[/*]
+[*]Ensure loose-file archive invalidation is enabled in [font=Courier New]Documents\My Games\Starfield\StarfieldCustom.ini[/font] under the Archive section ([font=Courier New]bInvalidateOlderFiles=1[/font] and [font=Courier New]sResourceDataDirsFinal=[/font]).[/*]
+[*]On a new playthrough, finish [font=Courier New]MQ101[/font] at The Lodge and speak with [b]Vasco[/b]. On an existing post-[font=Courier New]MQ101[/font] save, simply load your save and [font=Courier New]OnPlayerLoadGame()[/font] automatically registers the encrypted directive.[/*]
+[/list]
+
+[size=4][b]Voice Acting Transparency Note[/b][/size]
+To strictly respect copyright and Starfield's original voice cast, [b]zero vanilla game audio is extracted, sampled, or cloned[/b]. All [b]260 audio lines[/b] ([font=Courier New]130 EN + 130 ES[/font]) across [b]Vasco[/b], Player protagonists (Male / Female / Non-Binary), [b]Amoli[/b], [b]Wen[/b], and [b]Gideon Aker[/b] are 100% original synthetic performances created via ElevenLabs Voice Design / TTS, mastered with FFmpeg, converted via Audiokinetic Wwise [font=Courier New]2021.1.14[/font], and paired with generated FaceFX 30 FPS lip-sync ([font=Courier New].ffxanim[/font]).
+
+[line]
+
+[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — EL SECRETO DE VASCO v1.0.0[/b][/size]
+[size=4][b]Campaña de 3 Actos, Academia de Puestos Avanzados, Corbeta Galileo III y Doblaje Completo ES / EN (Juego Base — Sin SFSE)[/b][/size][/center]
+
+[size=4][b]¿Qué es El Secreto de Vasco?[/b][/size]
+[b]El Secreto de Vasco (v1.0.0)[/b] es una expansión narrativa y [b]Academia de Ingeniería de Puestos Avanzados en 3 Actos[/b] doblada íntegramente al español e inglés para el [b]Juego Base de Starfield (sin SFSE, sin Shattered Space y sin Creations de pago)[/b].
+
+[list]
+[*][b]3 Actos Completos y Academia Pionero I y II:[/b] Al entregar el primer Artefacto en La Logia ([font=Courier New]MQ101[/font]), Vasco desbloquea el [b]Protocolo Pionero[/b] cifrado por Barrett y Walter Stroud. Aprende y domina en partida real el escaneo orbital, extractores y energía solar en [b]Jemison[/b] ([i]Acto I[/i]), enlaces de carga automatizados entre [b]Kurtz y Zamka[/b] con [b]Fabricador Simple[/b] ([i]Acto II[/i]), pruebas de campo en [b]Gagarin[/b] ([i]Academia Pionero I y II[/i]), despegue y combate orbital con la corbeta mejorada [b]Galileo III[/b], comercio por radio, extracción de [b]Helio-3[/b] y enlace interestelar en [b]Andraphon[/b], reclutamiento de [b]Gideon Aker[/b] en The Viewport y defensa armada con torretas Mark I y Mini Bot frente al asalto nocturno de la [b]Flota Carmesí[/b] ([i]Acto III[/i]).[/*]
+[*][b]Doblaje Completo (260 líneas ES/EN) + Lip-Sync 30 FPS:[/b] Incluye [b]130 voces de estudio en español + 130 en inglés[/b] (voces sintéticas 100 % originales creadas con ElevenLabs, cero audio vanilla clonado o extraído) con sincronización labial FaceFX.[/*]
+[*][b]Cómic Gratuito de 36 Páginas + Corto Animado Completo 4K (12 min):[/b] Léelo gratis en el [url=https://0utkast.github.io/comics/#read/vascos-secret/es/1]Lector Web en Español[/url] o descarga las ediciones [font=Courier New]PDF[/font] y [font=Courier New]CBZ[/font] en la pestaña [b]Files[/b] (no instalar con Vortex/MO2), y disfruta aquí debajo de la película animada completa 4K en español:[/*]
+[/list]
+
+[center][youtube]xG0sz-8B3Vg[/youtube]
+[b][url=https://youtu.be/xG0sz-8B3Vg]Ver Corto Animado Completo 4K en YouTube — Español (12:01)[/url]  •  [url=https://0utkast.github.io/shorts/#watch/vascos-secret/es]Ver en Sala 4K de La Central[/url][/b][/center]
+
+[size=4][b]Instalación en Español[/b][/size]
+[list=1]
+[*]Descarga [font=Courier New]ElSecretoDeVasco_ES_v1.0.0.zip[/font] desde la pestaña [b]Files[/b] e instálalo con [b]Mod Organizer 2 (MO2)[/b] o [b]Vortex[/b] (o extrae [font=Courier New]Data/[/font] en la raíz de Starfield y activa [font=Courier New]ElSecretoDeVasco.esm[/font]), eligiendo [b]solo una edición de idioma[/b].[/*]
+[*]Verifica que tienes activa la carga de archivos sueltos en [font=Courier New]Documents\My Games\Starfield\StarfieldCustom.ini[/font] ([font=Courier New]bInvalidateOlderFiles=1[/font], [font=Courier New]sResourceDataDirsFinal=[/font]).[/*]
+[/list]
+
+[line]
+
+[size=5][b]OPEN PERMISSIONS & CREDITS / PERMISOS ABIERTOS Y CRÉDITOS[/b][/size]
+Released under [b]100% Open Modding Permissions (MIT)[/b]: you are free to study, modify, reuse assets, translate, and redistribute this mod without prior permission, provided credit is given to [b]0utKast[/b]. Full Papyrus source scripts ([font=Courier New]*.psc[/font]), Spriggit YAML records, Graphic Novel pipeline, and 4K short film tooling are open-source on [url=https://github.com/0utKast/starfield-vascos-secret]GitHub[/url] and linked from our central hub at [url=https://videotutoriales.com/]https://videotutoriales.com/[/url]. Built with [b]Starfield Creation Kit[/b], [b]Spriggit / Mutagen[/b] (Noggog), [b]Audiokinetic Wwise 2021.1.14[/b], [b]xEdit / SF1Edit[/b], [b]Mod Organizer 2[/b], [b]FFmpeg[/b], [b]ElevenLabs[/b], local open-source Python / Playwright / SDXL ComicGuard tooling, and [b]Bethesda Game Studios[/b] (Starfield Base Game).
