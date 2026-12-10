@@ -1,5 +1,5 @@
 [center][size=6][b]VASCO'S SECRET / EL SECRETO DE VASCO[/b][/size]
-[size=4][b]v1.0.0 — Complete 3-Act Outpost Engineering & Story Campaign (EN & ES)[/b][/size]
+[size=4][b]v1.0.3 — Complete 3-Act Outpost Engineering & Story Campaign (EN & ES)[/b][/size]
 [size=3][i]3 Story Acts + Pioneer Academy I & II • Upgraded Galileo III Corvette & Orbital Combat • Radio Supply Network & Field Commerce • Andraphon Helium-3 Inter-System Link & Crimson Fleet Night Raid • 260 Studio Voice Lines (130 EN + 130 ES) + FaceFX 30 FPS Lip-Sync • Free 36-Page Full-Color Graphic Novel (PDF & CBZ) • 12-Minute 4K Animated Short Film (ES & EN) • 100% Base Game Compatible (Zero SFSE / Zero Shattered Space) • 100% Open Permissions[/i][/size]
 
 [b][url=https://videotutoriales.com/]Official Central Hub (videotutoriales.com)[/url]  •  [url=https://youtu.be/xjc0WCQw45U]Official 4K Trailer[/url]  •  [url=https://youtu.be/ILAREshz_t0]Full 4K Animated Short Film (EN - 12 min)[/url]  •  [url=https://youtu.be/xG0sz-8B3Vg]Corto Animado Completo 4K (ES - 12 min)[/url]  •  [url=https://0utkast.github.io/comics/#read/vascos-secret/en/1]Read 36p Graphic Novel Online (EN)[/url]  •  [url=https://github.com/0utKast/starfield-vascos-secret]GitHub Repository (Source, YAML & Comic)[/url][/b]
@@ -11,7 +11,7 @@
 [size=5][b]WHAT IS VASCO'S SECRET? (ENGLISH)[/b][/size]
 [i]"Walter Stroud and Barrett hid an interstellar supply protocol inside my core. Should Constellation's main bases ever fall, this directive ensures we never answer to outside suppliers again."[/i]
 
-[b]Vasco's Secret (v1.0.0)[/b] ([i]El Secreto de Vasco[/i]) is a standalone, fully voiced [b]3-Act Campaign & Outpost Engineering Academy[/b] expansion for [b]Starfield (Base Game — zero SFSE, zero Shattered Space DLC, and zero paid Creations required)[/b].
+[b]Vasco's Secret (v1.0.3)[/b] ([i]El Secreto de Vasco[/i]) is a standalone, fully voiced [b]3-Act Campaign & Outpost Engineering Academy[/b] expansion for [b]Starfield (Base Game — zero SFSE, zero Shattered Space DLC, and zero paid Creations required)[/b].
 
 Right after delivering the first Artifact at The Lodge during the opening main quest [b]"One Small Step"[/b] (when your initial conversation with Sarah Morgan finishes), [b]Vasco[/b] unlocks an encrypted three-layer contingency directive sealed by [b]Barrett[/b] and [b]Walter Stroud[/b] before Barrett left for Vectera: the [b]Pioneer Protocol[/b]. Because its decryption locks only open when Vasco's field sensors verify real physical infrastructure built on the ground, you advance step by step—from scanning your first Lead vein on [b]Jemison[/b], to linking [b]Kurtz and Zamka[/b] factories with automated freighters, to claiming Constellation's upgraded [b]Galileo III[/b] corvette and defending an [b]Andraphon Helium-3[/b] corridor against a [b]Crimson Fleet[/b] night raid.
 
@@ -38,6 +38,14 @@ Right after delivering the first Artifact at The Lodge during the opening main q
 [*][b]Climax & Epilogue — Raid in the Andraphon Night:[/b] Deploy Mark I Turrets and a Security Mini Bot as the inter-system Cargo Link beacon attracts a hostile Crimson Fleet strike patrol, repel the night assault without garrison casualties, and decrypt Barrett and Walter Stroud's final contingency archive.[/*]
 [/list]
 
+[spoiler][b]COMPLETE MATERIALS SHOPPING LIST BY ACT (ALSO SHOWN IN-GAME IN VASCO'S TRANSCEIVER):[/b]
+[list]
+[*][b]Act I — Layer 01 (Jemison Node Alpha):[/b] 28 Aluminum (Al), 14 Iron (Fe), 8 Lead (Pb — mined on Jemison), 7 Sealant, 3 Copper (Cu), 3 Adaptive Frames, 2 Beryllium (Be), 2 Tungsten (W).[/*]
+[*][b]Act II — Layer 02 (Kurtz + Zamka + Manufacturing 1):[/b] 68 Aluminum (mined on Kurtz), 65 Iron (mined on Zamka; bring ~31 to Kurtz), 12 Adaptive Frames (9 if Manufacturing 1 already researched), 10 Beryllium, 9 Copper, 9 Zero Wire (7 with Mfg 1), 8 Tungsten, 5 Titanium, 5 Sealant (2 with Mfg 1).[/*]
+[*][b]Act III — Layer 03 (Andraphon + Zamka + Defense 1 + 2 Ballistic Turrets + Mini Bot):[/b] 76 Aluminum (46 if Outpost Defense 1 already researched), 50 Iron, 20 Copper, 11 Beryllium, 10 Zero Wire, 10 Titanium, 7 Nickel, 6 Lead, 6 Reactive Gauges, 5 Tungsten, 5 Fluorine, 3 Adaptive Frames, 3 Positron Batteries, 2 Comm Relays.[/*]
+[*][b]No More Shop Runs From Act III Onward:[/b] Right after claiming the Galileo III corvette in Act III, the [b]Constellation Transceiver[/b] unlocks the [b]Stroud-Eklund Orbital Radio Trade Link[/b] so you can buy missing materials and sell surplus from anywhere — and after completing Act III it expands to sell [b]all ammunition calibers and medical supplies[/b] right from your inventory/favorites.[/*]
+[/list][/spoiler]
+
 [line]
 
 [size=5][b]FREE 36-PAGE FULL-COLOR GRAPHIC NOVEL (OPTIONAL FILES & ONLINE READER)[/b][/size]
@@ -56,7 +64,7 @@ Watch the complete 4-Act seamless 4K UHD animated short film adapting [b]Vasco's
 [size=5][b]HOW TO START, REQUIREMENTS & INSTALLATION[/b][/size]
 [list]
 [*][b]100% Starfield Base Game Compatible:[/b] Requires ONLY [font=Courier New]Starfield.esm[/font]. Zero SFSE, zero Shattered Space DLC, zero paid Creations, and zero external mod dependencies.[/*]
-[*][b]Choose ONE Language Edition (EN or ES):[/b] Download [b]either[/b] [font=Courier New]VascosSecret_EN_v1.0.0.zip[/font] (English text, UI, and 130 English voices) [b]or[/b] [font=Courier New]ElSecretoDeVasco_ES_v1.0.0.zip[/font] (Spanish text, UI, and 130 Castilian Spanish voices). Do not install both Main Files at the same time.[/*]
+[*][b]Choose ONE Language Edition (EN or ES):[/b] Download [b]either[/b] [font=Courier New]VascosSecret_EN_v1.0.3.zip[/font] (English text, UI, and 130 English voices) [b]or[/b] [font=Courier New]ElSecretoDeVasco_ES_v1.0.3.zip[/font] (Spanish text, UI, and 130 Castilian Spanish voices). Do not install both Main Files at the same time.[/*]
 [/list]
 
 [b]Installation Steps:[/b]
@@ -65,7 +73,8 @@ Watch the complete 4-Act seamless 4K UHD animated short film adapting [b]Vasco's
 [*]Ensure loose-file archive invalidation is enabled in [font=Courier New]Documents\My Games\Starfield\StarfieldCustom.ini[/font] under the Archive section ([font=Courier New]bInvalidateOlderFiles=1[/font] and [font=Courier New]sResourceDataDirsFinal=[/font]).[/*]
 [*]On a new game, complete the opening main quest [b]"One Small Step"[/b] at The Lodge (deliver the first Artifact and finish speaking with Sarah Morgan), then talk to [b]Vasco[/b].[/*]
 [*][b]Mid-Playthrough Safe (No New Save Required):[/b] You can install this mod mid-playthrough on any existing save that has already completed [b]"One Small Step"[/b]. Simply load your save—the mod automatically detects completion on load and unlocks the dialogue with [b]Vasco[/b] (while safely respecting any companion currently locked to an active main quest).[/*]
-[*][b]New Game Plus (NG+) Compatibility:[/b] Works normally when you choose to [b]Replay the Main Story[/b] in NG+ once [b]"One Small Step"[/b] is completed at The Lodge. Please note that if you select [b]Skip Main Quest[/b] in NG+ (or enter an alternate universe without Vasco and Constellation at The Lodge), the current [font=Courier New]v1.0.0[/font] trigger waits on completion of [b]"One Small Step"[/b] (explicit NG+ Skip support is planned for a future update if players want it).[/*]
+[*][b]New Game Plus (NG+) Compatibility:[/b] Works normally when you choose to [b]Replay the Main Story[/b] in NG+ once [b]"One Small Step"[/b] is completed at The Lodge. Please note that if you select [b]Skip Main Quest[/b] in NG+ (or enter an alternate universe without Vasco and Constellation at The Lodge), the current trigger waits on completion of [b]"One Small Step"[/b] (explicit NG+ Skip support is planned for a future update if players want it).[/*]
+[*][b]External Faction / Territory Overhaul Mods Note:[/b] Vanilla Starfield (and this mod) issue [b]zero bounties[/b] for building outposts outside New Atlantis on Jemison or on Kurtz. If you receive a bounty for building in "claimed territory", check your load order for external faction/territory overhaul mods that restrict UC systems.[/*]
 [/list]
 
 [size=4][b]Voice Acting Transparency Note[/b][/size]
@@ -73,11 +82,11 @@ To strictly respect copyright and Starfield's original voice cast, [b]zero vanil
 
 [line]
 
-[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — EL SECRETO DE VASCO v1.0.0[/b][/size]
+[center][size=6][b]EDICIÓN COMPLETA EN ESPAÑOL — EL SECRETO DE VASCO v1.0.3[/b][/size]
 [size=4][b]Campaña de 3 Actos, Academia de Puestos Avanzados, Corbeta Galileo III y Doblaje Completo ES / EN (Juego Base — Sin SFSE)[/b][/size][/center]
 
 [size=4][b]¿Qué es El Secreto de Vasco?[/b][/size]
-[b]El Secreto de Vasco (v1.0.0)[/b] es una expansión narrativa y [b]Academia de Ingeniería de Puestos Avanzados en 3 Actos[/b] doblada íntegramente al español e inglés para el [b]Juego Base de Starfield (sin SFSE, sin Shattered Space y sin Creations de pago)[/b].
+[b]El Secreto de Vasco (v1.0.3)[/b] es una expansión narrativa y [b]Academia de Ingeniería de Puestos Avanzados en 3 Actos[/b] doblada íntegramente al español e inglés para el [b]Juego Base de Starfield (sin SFSE, sin Shattered Space y sin Creations de pago)[/b].
 
 [list]
 [*][b]3 Actos Completos y Academia Pionero I y II:[/b] Al entregar el primer Artefacto en La Logia durante la misión principal inicial [b]«Un pequeño paso»[/b] (tras la charla inicial con Sarah Morgan), Vasco desbloquea el [b]Protocolo Pionero[/b] cifrado por Barrett y Walter Stroud. Aprende y domina en partida real el escaneo orbital, extractores y energía solar en [b]Jemison[/b] ([i]Acto I[/i]), enlaces de carga automatizados entre [b]Kurtz y Zamka[/b] con [b]Fabricador Simple[/b] ([i]Acto II[/i]), pruebas de campo en [b]Gagarin[/b] ([i]Academia Pionero I y II[/i]), despegue y combate orbital con la corbeta mejorada [b]Galileo III[/b], comercio por radio, extracción de [b]Helio-3[/b] y enlace interestelar en [b]Andraphon[/b], reclutamiento de [b]Gideon Aker[/b] en The Viewport y defensa armada con torretas Mark I y Mini Bot frente al asalto nocturno de la [b]Flota Carmesí[/b] ([i]Acto III[/i]).[/*]
@@ -90,7 +99,7 @@ To strictly respect copyright and Starfield's original voice cast, [b]zero vanil
 
 [size=4][b]Instalación en Español[/b][/size]
 [list=1]
-[*]Descarga [font=Courier New]ElSecretoDeVasco_ES_v1.0.0.zip[/font] desde la pestaña [b]Files[/b] e instálalo con [b]Mod Organizer 2 (MO2)[/b] o [b]Vortex[/b] (o extrae [font=Courier New]Data/[/font] en la raíz de Starfield y activa [font=Courier New]ElSecretoDeVasco.esm[/font]), eligiendo [b]solo una edición de idioma[/b].[/*]
+[*]Descarga [font=Courier New]ElSecretoDeVasco_ES_v1.0.3.zip[/font] desde la pestaña [b]Files[/b] e instálalo con [b]Mod Organizer 2 (MO2)[/b] o [b]Vortex[/b] (o extrae [font=Courier New]Data/[/font] en la raíz de Starfield y activa [font=Courier New]ElSecretoDeVasco.esm[/font]), eligiendo [b]solo una edición de idioma[/b].[/*]
 [*]Verifica que tienes activa la carga de archivos sueltos en [font=Courier New]Documents\My Games\Starfield\StarfieldCustom.ini[/font] ([font=Courier New]bInvalidateOlderFiles=1[/font], [font=Courier New]sResourceDataDirsFinal=[/font]).[/*]
 [*][b]Compatible con partidas ya empezadas y NG+:[/b] Puedes instalarlo en una partida en curso sin empezar de cero; al cargar cualquier partida posterior a la misión inicial [b]«Un pequeño paso»[/b] (La Logia), el mod se activa automáticamente para hablar con Vasco. En [b]Nueva Partida+ (NG+)[/b] funciona con normalidad si eliges [b]repetir la historia principal[/b] (si omites la historia principal en NG+ o entras en un universo alternativo sin Vasco en La Logia, esta versión espera al cierre de «Un pequeño paso»).[/*]
 [/list]

@@ -493,9 +493,9 @@
     {
       "id": "msgA_071",
       "kind": "spriggit",
-      "es": "Capa 01 certificada. Vasco está disponible cuando desees descifrar la Capa 02 (La Línea de Suministro: viajes planetarios, Enlaces de cargamento entre Kurtz y Zamka, Fabricante simple y Almacén: pequeño).\n",
+      "es": "Capa 01 certificada. Vasco está disponible cuando desees descifrar la Capa 02 (La Línea de Suministro: viajes planetarios, Enlaces de cargamento entre Kurtz y Zamka, Fabricante simple y Almacén: pequeño).\n\nLista completa de materiales para la Capa 02 (Kurtz + Zamka + Construcción 1):\n- 68 Al (se extrae en Kurtz), 65 Fe (se extrae en Zamka; lleva ~31 a Kurtz)\n- 12 Marcos dinám. (9 si ya investigaste Construcción 1), 10 Be, 9 Cu\n- 9 Cable ingravidez (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1)\n",
       "context": "ElSecretoDeVasco_MsgAct2OfferMenu (Description)",
-      "en": "Layer 01 certified. Vasco is available whenever you wish to decrypt Layer 02 (The Supply Line: planetary travel, Cargo Links between Kurtz and Zamka, Simple Fabricator, and Storage - Warehouse).\n"
+      "en": "Layer 01 certified. Vasco is available whenever you wish to decrypt Layer 02 (The Supply Line: planetary travel, Cargo Links between Kurtz and Zamka, Simple Fabricator, and Storage - Warehouse).\n\nLayer 02 full shopping list (Kurtz + Zamka + Manufacturing 1):\n- 68 Al (mined on Kurtz), 65 Fe (mined on Zamka; bring ~31 to Kurtz)\n- 12 Adaptive Frames (9 if Manufacturing 1 done), 10 Be, 9 Cu\n- 9 Zero Wire (7 if Mfg 1 done), 8 W, 5 Ti, 5 Sealant (2 if Mfg 1 done)\n"
     },
     {
       "id": "msgA_072",
@@ -836,9 +836,9 @@
     {
       "id": "msgA_120",
       "kind": "spriggit",
-      "es": "- Aluminio (Al): %.0f | Hierro (Fe): %.0f\n- Berilio (Be): %.0f  | Tungsteno (W): %.0f\n- Cable de ingravidez: %.0f | Titanio (Ti): %.0f\n- Sellador: %.0f      | Marcos dinám.: %.0f\n",
+      "es": "- Aluminio (Al): %.0f | Hierro (Fe): %.0f\n- Berilio (Be): %.0f  | Tungsteno (W): %.0f\n- Cable de ingravidez: %.0f | Titanio (Ti): %.0f\n- Sellador: %.0f      | Marcos dinám.: %.0f\n\nTotal Capa 02: 68 Al (en Kurtz), 65 Fe (en Zamka; ~31 para Kurtz), 12 Marcos dinám. (9 con Constr. 1), 10 Be, 9 Cu, 9 Cable ingravidez (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1).\n",
       "context": "ElSecretoDeVasco_MsgAct2SupplyCheck (Description)",
-      "en": "- Aluminum (Al): %.0f | Iron (Fe): %.0f\n- Beryllium (Be): %.0f  | Tungsten (W): %.0f\n- Zero Wire: %.0f | Titanium (Ti): %.0f\n- Sealant: %.0f      | Adaptive Frames: %.0f\n"
+      "en": "- Aluminum (Al): %.0f | Iron (Fe): %.0f\n- Beryllium (Be): %.0f  | Tungsten (W): %.0f\n- Zero Wire: %.0f | Titanium (Ti): %.0f\n- Sealant: %.0f      | Adaptive Frames: %.0f\n\nAct II Full List: 68 Al (Kurtz), 65 Fe (Zamka; ~31 for Kurtz), 12 Adaptive Frames (9 w/ Mfg 1), 10 Be, 9 Cu, 9 Zero Wire (7 w/ Mfg 1), 8 W, 5 Ti, 5 Sealant (2 w/ Mfg 1).\n"
     },
     {
       "id": "msgA_121",
@@ -906,9 +906,9 @@
     {
       "id": "msgA_130",
       "kind": "spriggit",
-      "es": "La Capa 01 está completada. Puedes iniciar el Acto II ahora o consultar tu resumen anterior:\n",
+      "es": "La Capa 01 está completada. Puedes iniciar el Acto II ahora o consultar tu resumen anterior.\n\nLista completa Capa 02 (Kurtz + Zamka + Constr. 1):\n- 68 Al (extraído en Kurtz), 65 Fe (en Zamka; lleva ~31 a Kurtz)\n- 12 Marcos dinám. (9 con Constr. 1), 10 Be, 9 Cu, 9 Cable ingrav. (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1)\n",
       "context": "ElSecretoDeVasco_MsgAct2TransceiverReady (Description)",
-      "en": "Layer 01 is complete. You can start Act II now or review your previous summary:\n"
+      "en": "Layer 01 is complete. You can start Act II now or review your previous summary.\n\nLayer 02 full list (Kurtz + Zamka + Mfg 1):\n- 68 Al (mined on Kurtz), 65 Fe (mined on Zamka; bring ~31 to Kurtz)\n- 12 Adaptive Frames (9 w/ Mfg 1), 10 Be, 9 Cu, 9 Zero Wire (7 w/ Mfg 1), 8 W, 5 Ti, 5 Sealant (2 w/ Mfg 1)\n"
     },
     {
       "id": "msgA_131",

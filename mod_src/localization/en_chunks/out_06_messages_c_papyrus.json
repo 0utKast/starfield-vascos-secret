@@ -857,9 +857,9 @@
     {
       "id": "msgC_123",
       "kind": "spriggit",
-      "es": "- Plomo (Pb): %.0f   | Hierro (Fe): %.0f\n- Aluminio (Al): %.0f | Marcos Dinámicos: %.0f\n- Cobre (Cu): %.0f   | Berilio (Be): %.0f\n- Tungsteno (W): %.0f | Sellador: %.0f\n",
+      "es": "- Plomo (Pb): %.0f   | Hierro (Fe): %.0f\n- Aluminio (Al): %.0f | Marcos Dinámicos: %.0f\n- Cobre (Cu): %.0f   | Berilio (Be): %.0f\n- Tungsteno (W): %.0f | Sellador: %.0f\n\nTotal Capa 01 (Jemison): 28 Al, 14 Fe, 8 Pb (en Jemison), 7 Sellador, 3 Cu, 3 Marcos dinámicos, 2 Be, 2 W.\n",
       "context": "ElSecretoDeVasco_MsgSupplyCheck (Description)",
-      "en": "- Lead (Pb): %.0f     | Iron (Fe): %.0f\n- Aluminum (Al): %.0f | Adaptive Frames: %.0f\n- Copper (Cu): %.0f   | Beryllium (Be): %.0f\n- Tungsten (W): %.0f | Sealant: %.0f\n"
+      "en": "- Lead (Pb): %.0f     | Iron (Fe): %.0f\n- Aluminum (Al): %.0f | Adaptive Frames: %.0f\n- Copper (Cu): %.0f   | Beryllium (Be): %.0f\n- Tungsten (W): %.0f | Sealant: %.0f\n\nAct I Full List (Jemison): 28 Al, 14 Fe, 8 Pb (mined on Jemison), 7 Sealant, 3 Cu, 3 Adaptive Frames, 2 Be, 2 W.\n"
     },
     {
       "id": "msgC_124",
@@ -934,9 +934,9 @@
     {
       "id": "msgC_134",
       "kind": "spriggit",
-      "es": "Se ha detectado una subrutina encriptada de Constelación en el núcleo de memoria de Vasco.\nElige cómo proceder:\n",
+      "es": "Se ha detectado una subrutina encriptada de Constelación en el núcleo de memoria de Vasco.\n\nLista completa de materiales para la Capa 01 (Jemison):\n- 28 Aluminio (Al), 14 Hierro (Fe), 7 Sellador, 3 Cobre (Cu)\n- 3 Marcos dinámicos, 2 Berilio (Be), 2 Tungsteno (W) (+ 8 Plomo minado en Jemison)\n\nElige cómo proceder:\n",
       "context": "ElSecretoDeVasco_MsgVascoStartMenu (Description)",
-      "en": "An encrypted Constellation subroutine has been detected in Vasco's memory core.\nChoose how to proceed:\n"
+      "en": "An encrypted Constellation subroutine has been detected in Vasco's memory core.\n\nLayer 01 full shopping list (Jemison):\n- 28 Aluminum (Al), 14 Iron (Fe), 7 Sealant, 3 Copper (Cu)\n- 3 Adaptive Frames, 2 Beryllium (Be), 2 Tungsten (W) (+ 8 Lead mined on Jemison)\n\nChoose how to proceed:\n"
     },
     {
       "id": "msgC_135",

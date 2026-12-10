@@ -115,9 +115,9 @@
     {
       "id": "msgB_017",
       "kind": "spriggit",
-      "es": "Vasco ha descifrado la tercera y última capa de la directiva de Barrett y Walter Stroud:\n\nObjetivo: fundar la estación de Helio-3 en Andraphon (sistema Narion), conectar un Enlace de cargamento intersistema con Alfa Centauri, asignar tripulación real y defender la base frente a una incursión de la Flota Carmesí.\n\n¿Quieres iniciar ahora la Capa 03: Red Interestelar?\n",
+      "es": "Vasco ha descifrado la tercera y última capa de la directiva de Barrett y Walter Stroud:\n\nObjetivo: fundar la estación de Helio-3 en Andraphon (sistema Narion), conectar un Enlace intersistema con Zamka, asignar tripulación y defender la base frente a la Flota Carmesí.\n\nLista completa Capa 03 (Andraphon + Zamka + Defensa 1 + 2 Torretas + Minibot):\n- 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingravidez, 10 Ti\n- 7 Ni, 6 Pb, 6 Medidores reacción, 5 W, 5 Flúor, 3 Marcos dinám., 3 Baterías positr., 2 Repetidores com.\nTip: al recoger la Galileo III, el Transceptor desbloquea compra/venta por radio sin viajar (y munición + botiquines tras acabar el Acto III).\n\n¿Quieres iniciar ahora la Capa 03: Red Interestelar?\n",
       "context": "ElSecretoDeVasco_MsgAct3OfferMenu (Description)",
-      "en": "Vasco has decrypted the third and final layer of Barrett and Walter Stroud's directive:\n\nObjective: establish the Helium-3 station on Andraphon (Narion system), connect a Cargo Link - Inter-System to Alpha Centauri, assign actual crew, and defend the base against a Crimson Fleet raid.\n\nDo you want to start Layer 03: Interstellar Network now?\n"
+      "en": "Vasco has decrypted the third and final layer of Barrett and Walter Stroud's directive:\n\nObjective: establish the Helium-3 station on Andraphon (Narion), connect an Inter-System Cargo Link to Zamka, assign crew, and defend against a Crimson Fleet raid.\n\nLayer 03 full shopping list (Andraphon + Zamka + Defense 1 + 2 Turrets + Mini Bot):\n- 76 Al (46 if Defense 1 done), 50 Fe, 20 Cu, 11 Be, 10 Zero Wire, 10 Ti\n- 7 Ni, 6 Pb, 6 Reactive Gauges, 5 W, 5 F, 3 Adaptive Frames, 3 Positron Batteries, 2 Comm Relays\nTip: claiming Galileo III unlocks Transceiver radio trading anywhere (plus ammo & medpacks after Act III).\n\nDo you want to start Layer 03: Interstellar Network now?\n"
     },
     {
       "id": "msgB_018",
@@ -500,9 +500,9 @@
     {
       "id": "msgB_072",
       "kind": "spriggit",
-      "es": "- Hierro (Fe): %.0f       | Aluminio (Al): %.0f\n- Níquel (Ni): %.0f       | Cobre (Cu): %.0f\n- Titanio (Ti): %.0f      | Repetidores com.: %.0f\n- Med. reacción: %.0f     | Baterías positr.: %.0f\n- Cables ingravidez: %.0f\n",
+      "es": "- Hierro (Fe): %.0f       | Aluminio (Al): %.0f\n- Níquel (Ni): %.0f       | Cobre (Cu): %.0f\n- Titanio (Ti): %.0f      | Repetidores com.: %.0f\n- Med. reacción: %.0f     | Baterías positr.: %.0f\n- Cables ingravidez: %.0f\n\nTotal Capa 03: 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingrav., 10 Ti, 7 Ni, 6 Pb, 6 Med. reacción, 5 W, 5 F, 3 Marcos, 3 Bat. positr., 2 Repetidores. (Usa 'Logística comercial por radio' en el Transceptor para comprar lo que falte sin viajar).\n",
       "context": "ElSecretoDeVasco_MsgAct3SupplyCheck (Description)",
-      "en": "- Iron (Fe): %.0f         | Aluminum (Al): %.0f\n- Nickel (Ni): %.0f       | Copper (Cu): %.0f\n- Titanium (Ti): %.0f     | Comm Relays: %.0f\n- Reactive Gauges: %.0f  | Positron Batteries: %.0f\n- Zero Wire: %.0f\n"
+      "en": "- Iron (Fe): %.0f         | Aluminum (Al): %.0f\n- Nickel (Ni): %.0f       | Copper (Cu): %.0f\n- Titanium (Ti): %.0f     | Comm Relays: %.0f\n- Reactive Gauges: %.0f  | Positron Batteries: %.0f\n- Zero Wire: %.0f\n\nAct III Full List: 76 Al (46 w/ Defense 1), 50 Fe, 20 Cu, 11 Be, 10 Zero Wire, 10 Ti, 7 Ni, 6 Pb, 6 Reactive Gauges, 5 W, 5 F, 3 Adaptive Frames, 3 Positron Batteries, 2 Comm Relays. (Use 'Radio trade logistics' in the Transceiver to buy missing supplies anywhere).\n"
     },
     {
       "id": "msgB_073",
@@ -556,9 +556,9 @@
     {
       "id": "msgB_080",
       "kind": "spriggit",
-      "es": "Has completado la Capa 02 (Kurtz + Zamka). La Capa 03: Red Interestelar (Andraphon, Narion) está lista cuando quieras:\n",
+      "es": "Has completado la Capa 02 (Kurtz + Zamka). La Capa 03: Red Interestelar (Andraphon, Narion) está lista cuando quieras.\n\nLista completa Capa 03 (Andraphon + Defensa 1 + 2 Torretas + Minibot):\n- 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingrav., 10 Ti, 7 Ni, 6 Pb, 6 Med. reacción, 5 W, 5 F, 3 Marcos, 3 Bat. positrones, 2 Repetidores.\nTip: al recibir la Galileo III, este Transceptor abre tienda por radio sin viajar (y munición + botiquines al completar el Acto III).\n",
       "context": "ElSecretoDeVasco_MsgAct3TransceiverReady (Description)",
-      "en": "You have completed Layer 02 (Kurtz + Zamka). Layer 03: Interstellar Network (Andraphon, Narion) is ready whenever you are:\n"
+      "en": "You have completed Layer 02 (Kurtz + Zamka). Layer 03: Interstellar Network (Andraphon, Narion) is ready whenever you are.\n\nLayer 03 full list (Andraphon + Defense 1 + 2 Turrets + Mini Bot):\n- 76 Al (46 if Defense 1 done), 50 Fe, 20 Cu, 11 Be, 10 Zero Wire, 10 Ti, 7 Ni, 6 Pb, 6 Reactive Gauges, 5 W, 5 F, 3 Adaptive Frames, 3 Positron Batteries, 2 Comm Relays.\nTip: claiming Galileo III unlocks Transceiver radio shopping anywhere (plus ammo & medpacks after Act III).\n"
     },
     {
       "id": "msgB_081",

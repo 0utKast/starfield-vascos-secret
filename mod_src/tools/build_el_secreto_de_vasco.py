@@ -372,7 +372,13 @@ Effects:
         "000830",
         "ElSecretoDeVasco_MsgVascoStartMenu",
         "Vasco - Protocolo Pionero (Encriptado)",
-        "Se ha detectado una subrutina encriptada de Constelación en el núcleo de memoria de Vasco.\nElige cómo proceder:",
+        (
+            "Se ha detectado una subrutina encriptada de Constelación en el núcleo de memoria de Vasco.\n\n"
+            "Lista completa de materiales para la Capa 01 (Jemison):\n"
+            "- 28 Aluminio (Al), 14 Hierro (Fe), 7 Sellador, 3 Cobre (Cu)\n"
+            "- 3 Marcos dinámicos, 2 Berilio (Be), 2 Tungsteno (W) (+ 8 Plomo minado en Jemison)\n\n"
+            "Elige cómo proceder:"
+        ),
         is_box=True,
         buttons=[
             "Escuchar la directiva encriptada de Vasco",
@@ -436,7 +442,8 @@ Effects:
             "- Plomo (Pb): %.0f   | Hierro (Fe): %.0f\n"
             "- Aluminio (Al): %.0f | Marcos Dinámicos: %.0f\n"
             "- Cobre (Cu): %.0f   | Berilio (Be): %.0f\n"
-            "- Tungsteno (W): %.0f | Sellador: %.0f"
+            "- Tungsteno (W): %.0f | Sellador: %.0f\n\n"
+            "Total Capa 01 (Jemison): 28 Al, 14 Fe, 8 Pb (en Jemison), 7 Sellador, 3 Cu, 3 Marcos dinámicos, 2 Be, 2 W."
         ),
         is_box=True,
         buttons=["Cerrar", "Volver"],
@@ -531,7 +538,13 @@ Effects:
         "000A30",
         "ElSecretoDeVasco_MsgAct2OfferMenu",
         "Vasco - Protocolo Pionero (Capa 02)",
-        "Capa 01 certificada. Vasco está disponible cuando desees descifrar la Capa 02 (La Línea de Suministro: viajes planetarios, Enlaces de cargamento entre Kurtz y Zamka, Fabricante simple y Almacén: pequeño).",
+        (
+            "Capa 01 certificada. Vasco está disponible cuando desees descifrar la Capa 02 (La Línea de Suministro: viajes planetarios, Enlaces de cargamento entre Kurtz y Zamka, Fabricante simple y Almacén: pequeño).\n\n"
+            "Lista completa de materiales para la Capa 02 (Kurtz + Zamka + Construcción 1):\n"
+            "- 68 Al (se extrae en Kurtz), 65 Fe (se extrae en Zamka; lleva ~31 a Kurtz)\n"
+            "- 12 Marcos dinám. (9 si ya investigaste Construcción 1), 10 Be, 9 Cu\n"
+            "- 9 Cable ingravidez (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1)"
+        ),
         is_box=True,
         buttons=[
             "Iniciar Acto II: Capa 02 (La Línea de Suministro)",
@@ -543,7 +556,12 @@ Effects:
         "000A31",
         "ElSecretoDeVasco_MsgAct2TransceiverReady",
         "Transceptor - Capa 02 Lista",
-        "La Capa 01 está completada. Puedes iniciar el Acto II ahora o consultar tu resumen anterior:",
+        (
+            "La Capa 01 está completada. Puedes iniciar el Acto II ahora o consultar tu resumen anterior.\n\n"
+            "Lista completa Capa 02 (Kurtz + Zamka + Constr. 1):\n"
+            "- 68 Al (extraído en Kurtz), 65 Fe (en Zamka; lleva ~31 a Kurtz)\n"
+            "- 12 Marcos dinám. (9 con Constr. 1), 10 Be, 9 Cu, 9 Cable ingrav. (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1)"
+        ),
         is_box=True,
         buttons=[
             "Iniciar Acto II: Capa 02 (La Línea de Suministro)",
@@ -957,7 +975,8 @@ Effects:
             "- Aluminio (Al): %.0f | Hierro (Fe): %.0f\n"
             "- Berilio (Be): %.0f  | Tungsteno (W): %.0f\n"
             "- Cable de ingravidez: %.0f | Titanio (Ti): %.0f\n"
-            "- Sellador: %.0f      | Marcos dinám.: %.0f"
+            "- Sellador: %.0f      | Marcos dinám.: %.0f\n\n"
+            "Total Capa 02: 68 Al (en Kurtz), 65 Fe (en Zamka; ~31 para Kurtz), 12 Marcos dinám. (9 con Constr. 1), 10 Be, 9 Cu, 9 Cable ingravidez (7 con Constr. 1), 8 W, 5 Ti, 5 Sellador (2 con Constr. 1)."
         ),
         is_box=True,
         buttons=["Cerrar", "Volver"],
@@ -3203,7 +3222,11 @@ Description:
         "Capa 03 Desbloqueada: Red Interestelar",
         (
             "Vasco ha descifrado la tercera y última capa de la directiva de Barrett y Walter Stroud:\n\n"
-            "Objetivo: fundar la estación de Helio-3 en Andraphon (sistema Narion), conectar un Enlace de cargamento intersistema con Alfa Centauri, asignar tripulación real y defender la base frente a una incursión de la Flota Carmesí.\n\n"
+            "Objetivo: fundar la estación de Helio-3 en Andraphon (sistema Narion), conectar un Enlace intersistema con Zamka, asignar tripulación y defender la base frente a la Flota Carmesí.\n\n"
+            "Lista completa Capa 03 (Andraphon + Zamka + Defensa 1 + 2 Torretas + Minibot):\n"
+            "- 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingravidez, 10 Ti\n"
+            "- 7 Ni, 6 Pb, 6 Medidores reacción, 5 W, 5 Flúor, 3 Marcos dinám., 3 Baterías positr., 2 Repetidores com.\n"
+            "Tip: al recoger la Galileo III, el Transceptor desbloquea compra/venta por radio sin viajar (y munición + botiquines tras acabar el Acto III).\n\n"
             "¿Quieres iniciar ahora la Capa 03: Red Interestelar?"
         ),
         is_box=True,
@@ -3217,7 +3240,12 @@ Description:
         "000D01",
         "ElSecretoDeVasco_MsgAct3TransceiverReady",
         "Transceptor de Constelación — Capa 03 Lista",
-        "Has completado la Capa 02 (Kurtz + Zamka). La Capa 03: Red Interestelar (Andraphon, Narion) está lista cuando quieras:",
+        (
+            "Has completado la Capa 02 (Kurtz + Zamka). La Capa 03: Red Interestelar (Andraphon, Narion) está lista cuando quieras.\n\n"
+            "Lista completa Capa 03 (Andraphon + Defensa 1 + 2 Torretas + Minibot):\n"
+            "- 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingrav., 10 Ti, 7 Ni, 6 Pb, 6 Med. reacción, 5 W, 5 F, 3 Marcos, 3 Bat. positrones, 2 Repetidores.\n"
+            "Tip: al recibir la Galileo III, este Transceptor abre tienda por radio sin viajar (y munición + botiquines al completar el Acto III)."
+        ),
         is_box=True,
         buttons=[
             "Iniciar Capa 03: Red Interestelar (Vasco)",
@@ -3474,7 +3502,8 @@ Description:
             "- Níquel (Ni): %.0f       | Cobre (Cu): %.0f\n"
             "- Titanio (Ti): %.0f      | Repetidores com.: %.0f\n"
             "- Med. reacción: %.0f     | Baterías positr.: %.0f\n"
-            "- Cables ingravidez: %.0f"
+            "- Cables ingravidez: %.0f\n\n"
+            "Total Capa 03: 76 Al (46 con Defensa 1), 50 Fe, 20 Cu, 11 Be, 10 Cable ingrav., 10 Ti, 7 Ni, 6 Pb, 6 Med. reacción, 5 W, 5 F, 3 Marcos, 3 Bat. positr., 2 Repetidores. (Usa 'Logística comercial por radio' en el Transceptor para comprar lo que falte sin viajar)."
         ),
         is_box=True,
         buttons=["Cerrar", "Volver"],

@@ -1,10 +1,10 @@
-# Starfield — Vasco's Secret / El Secreto de Vasco (`v1.0.2`)
+# Starfield — Vasco's Secret / El Secreto de Vasco (`v1.0.3`)
 
 ### *3-Act Outpost Engineering & Story Campaign, Pioneer Academy I & II, Upgraded Galileo III Corvette, Radio Supply Network, Andraphon He-3 Inter-System Link & Crimson Fleet Raid* — **260 Studio Voice Lines (`130 EN + 130 ES`)** · **36-Page Bilingual Graphic Novel (`PDF & CBZ`)** · **12-Minute 4K Animated Short Film (`ES & EN`)** · **100% Base Game (`Zero SFSE · Zero Shattered Space`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
 [![Nexus Mods #19077](https://img.shields.io/badge/Nexus%20Mods-%2319077-da8e35.svg)](https://www.nexusmods.com/starfield/mods/19077)
-[![Release v1.0.2](https://img.shields.io/badge/Release-v1.0.2%20Latest-f0b93b.svg)](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.2)
+[![Release v1.0.3](https://img.shields.io/badge/Release-v1.0.3%20Latest-f0b93b.svg)](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.3)
 [![Central Hub](https://img.shields.io/badge/Portal-videotutoriales.com-38d9ff.svg)](https://videotutoriales.com/)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/xjc0WCQw45U)
 [![YouTube 4K Short Film EN](https://img.shields.io/badge/YouTube-4K%20Animated%20Short%20%28EN%29-c83e37.svg)](https://youtu.be/ILAREshz_t0)
@@ -17,15 +17,15 @@
   <img src="media/00_HEADER_NEXUS_1920x1080_EN.jpg" alt="Vasco's Secret Header" width="840" />
 </p>
 
-> **Navigation, Videos & Direct Downloads / Navegación, Vídeos y Descarga Directa (`v1.0.2`):**
+> **Navigation, Videos & Direct Downloads / Navegación, Vídeos y Descarga Directa (`v1.0.3`):**
 > - **Nexus Mods Page (`starfield/mods/19077`):** [nexusmods.com/starfield/mods/19077](https://www.nexusmods.com/starfield/mods/19077)
 > - **Official Central Hub / Portal Central:** [videotutoriales.com](https://videotutoriales.com/) · [0utkast.github.io](https://0utkast.github.io/)
 > - **Watch Official 4K Mod Trailer (`2:30`):** [youtu.be/xjc0WCQw45U](https://youtu.be/xjc0WCQw45U)
 > - **Watch Full 4K Animated Short Film — English (`12:01`):** [youtu.be/ILAREshz_t0](https://youtu.be/ILAREshz_t0) · [La Central 4K Room](https://0utkast.github.io/shorts/#watch/vascos-secret/en)
 > - **Ver Cortometraje Animado Completo 4K — Español (`12:01`):** [youtu.be/xG0sz-8B3Vg](https://youtu.be/xG0sz-8B3Vg) · [Sala 4K de La Central](https://0utkast.github.io/shorts/#watch/vascos-secret/es)
-> - **Download Starfield Mod Packages (`v1.0.2` · `ElSecretoDeVasco.esm`):**
->   - **English Edition (`VascosSecret_EN_v1.0.2.zip`, `23.7 MB`):** [GitHub Release `v1.0.2`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/VascosSecret_EN_v1.0.2.zip) *(Full English text, UI & 130 EN studio voices with FaceFX lip-sync)*
->   - **Edición Español (`ElSecretoDeVasco_ES_v1.0.2.zip`, `25.4 MB`):** [GitHub Release `v1.0.2`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/ElSecretoDeVasco_ES_v1.0.2.zip) *(Textos, interfaz y 130 voces completas en español con FaceFX lip-sync)*
+> - **Download Starfield Mod Packages (`v1.0.3` · `ElSecretoDeVasco.esm`):**
+>   - **English Edition (`VascosSecret_EN_v1.0.3.zip`, `23.7 MB`):** [GitHub Release `v1.0.3`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/VascosSecret_EN_v1.0.3.zip) *(Full English text, UI & 130 EN studio voices with FaceFX lip-sync)*
+>   - **Edición Español (`ElSecretoDeVasco_ES_v1.0.3.zip`, `25.4 MB`):** [GitHub Release `v1.0.3`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/ElSecretoDeVasco_ES_v1.0.3.zip) *(Textos, interfaz y 130 voces completas en español con FaceFX lip-sync)*
 > - **Read / Download Free 36-Page Full-Color Graphic Novel (EN & ES):**
 >   - **Online Web Reader:** [Read in English](https://0utkast.github.io/comics/#read/vascos-secret/en/1) · [Leer en Español](https://0utkast.github.io/comics/#read/vascos-secret/es/1)
 >   - **English PDF (`36.6 MB`) & CBZ (`111.7 MB`):** [PDF in Repo](comic/Vascos_Secret_Full_Comic_EN.pdf) · [Release PDF](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.0/Vascos_Secret_Full_Comic_EN.pdf) · [Release CBZ](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.0/Vascos_Secret_Full_Comic_EN.cbz)
@@ -72,6 +72,16 @@ Right after delivering the first Artifact at The Lodge during the opening main q
 | **Act III — The Helium-3 Corridor** | Gagarin Hangar → **Narion (`Andraphon`)** | Unlocks Constellation's upgraded **Galileo III** corvette; orbital combat drill vs. hostiles; **Radio Supply Network & Field Commerce**; **He-3** extraction + **Inter-System Cargo Link**; crew recruitment at **The Viewport** (**Gideon Aker**); Mark I Turrets + Security Mini Bot defense vs. **Crimson Fleet** raid. |
 | **Pioneer Academy II** | **Andraphon** Perimeter | Hands-on **5-module pressurized habitat** build and perimeter fortification qualifying **Outpost Engineering Rank 2** mastery before the final archive decryption. |
 
+<details>
+<summary><strong>Complete Materials Shopping List by Act (Also Shown In-Game in Vasco's Transceiver)</strong></summary>
+
+- **Act I — Layer 01 (Jemison Node Alpha):** `28 Al`, `14 Fe`, `8 Pb` (mined on Jemison), `7 Sealant`, `3 Cu`, `3 Adaptive Frames`, `2 Be`, `2 W`.
+- **Act II — Layer 02 (Kurtz + Zamka + Manufacturing 1):** `68 Al` (mined on Kurtz), `65 Fe` (mined on Zamka; bring ~`31` to Kurtz), `12 Adaptive Frames` (`9` if Manufacturing 1 done), `10 Be`, `9 Cu`, `9 Zero Wire` (`7` w/ Mfg 1), `8 W`, `5 Ti`, `5 Sealant` (`2` w/ Mfg 1).
+- **Act III — Layer 03 (Andraphon + Zamka + Defense 1 + 2 Ballistic Turrets + Mini Bot):** `76 Al` (`46` if Outpost Defense 1 done), `50 Fe`, `20 Cu`, `11 Be`, `10 Zero Wire`, `10 Ti`, `7 Ni`, `6 Pb`, `6 Reactive Gauges`, `5 W`, `5 F`, `3 Adaptive Frames`, `3 Positron Batteries`, `2 Comm Relays`.
+- **Radio Trade Link Shortcut (Act III+):** Right after claiming the **Galileo III** in Act III, the **Constellation Transceiver** unlocks orbital radio trading to buy missing resources anywhere — and after Act III it expands to **all ammo calibers & medical supplies**.
+
+</details>
+
 ---
 
 ## 4. Gameplay & Technical Highlights
@@ -86,7 +96,7 @@ Right after delivering the first Artifact at The Lodge during the opening main q
 ## 5. Companion 36-Page Graphic Novel & 4K Animated Short Films
 
 Included 100% free with every download:
-- **36-Page Full-Color Graphic Novel (`EN` & `ES` · `Online Reader`, `PDF`, `CBZ`):** Read directly in your browser ([EN](https://0utkast.github.io/comics/#read/vascos-secret/en/1) | [ES](https://0utkast.github.io/comics/#read/vascos-secret/es/1)) or download `PDF` & `CBZ` from [`comic/`](comic/README.md) and [GitHub Release `v1.0.0`](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.2).
+- **36-Page Full-Color Graphic Novel (`EN` & `ES` · `Online Reader`, `PDF`, `CBZ`):** Read directly in your browser ([EN](https://0utkast.github.io/comics/#read/vascos-secret/en/1) | [ES](https://0utkast.github.io/comics/#read/vascos-secret/es/1)) or download `PDF` & `CBZ` from [`comic/`](comic/README.md) and [GitHub Release `v1.0.0`](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.3).
 - **12-Minute 4K UHD Animated Short Film (`3840×2160`, 4 Chapters):**
   - **English Edition (`12:01`):** [Watch on YouTube](https://youtu.be/ILAREshz_t0) · [La Central 4K Room](https://0utkast.github.io/shorts/#watch/vascos-secret/en)
   - **Spanish Edition (`12:01`):** [Ver en YouTube](https://youtu.be/xG0sz-8B3Vg) · [Sala 4K de La Central](https://0utkast.github.io/shorts/#watch/vascos-secret/es)
@@ -101,9 +111,9 @@ Included 100% free with every download:
   - **Zero SFSE** required.
   - **Zero *Shattered Space*** required.
   - **Zero paid Creations** or external mod dependencies.
-- **Choose ONE Language Package (`v1.0.2`):**
-  - English players: [`VascosSecret_EN_v1.0.2.zip`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/VascosSecret_EN_v1.0.2.zip)
-  - Spanish players / Jugadores en español: [`ElSecretoDeVasco_ES_v1.0.2.zip`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/ElSecretoDeVasco_ES_v1.0.2.zip)
+- **Choose ONE Language Package (`v1.0.3`):**
+  - English players: [`VascosSecret_EN_v1.0.3.zip`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/VascosSecret_EN_v1.0.3.zip)
+  - Spanish players / Jugadores en español: [`ElSecretoDeVasco_ES_v1.0.3.zip`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/ElSecretoDeVasco_ES_v1.0.3.zip)
 - **Install Steps:**
   1. Install via **Mod Organizer 2 (MO2)** or **Vortex**, or extract the `Data/` folder into your Starfield game directory and enable `ElSecretoDeVasco.esm` in *Creations / Load Order* (or `Plugins.txt`).
   2. Ensure loose asset / archive invalidation is enabled in `Documents\My Games\Starfield\StarfieldCustom.ini` (`[Archive]` `bInvalidateOlderFiles=1`, `sResourceDataDirsFinal=`).
@@ -135,8 +145,8 @@ Justo al completar la entrega del primer Artefacto en La Logia durante la misió
   - **Corto Animado Completo 4K en Español (`12:01`):** [youtu.be/xG0sz-8B3Vg](https://youtu.be/xG0sz-8B3Vg) · [Ver en Sala 4K de La Central](https://0utkast.github.io/shorts/#watch/vascos-secret/es)
   - **Corto Animado Completo 4K en Inglés (`12:01`):** [youtu.be/ILAREshz_t0](https://youtu.be/ILAREshz_t0)
   - **Tráiler Oficial 4K en Inglés (`2:30`):** [youtu.be/xjc0WCQw45U](https://youtu.be/xjc0WCQw45U)
-  - **Descarga directa Mod Español (`ElSecretoDeVasco_ES_v1.0.2.zip`, `25,4 MB`):** [GitHub Release `v1.0.2`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/ElSecretoDeVasco_ES_v1.0.2.zip)
-  - **Descarga directa Mod Inglés (`VascosSecret_EN_v1.0.2.zip`, `23,7 MB`):** [GitHub Release `v1.0.2`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.2/VascosSecret_EN_v1.0.2.zip)
+  - **Descarga directa Mod Español (`ElSecretoDeVasco_ES_v1.0.3.zip`, `25,4 MB`):** [GitHub Release `v1.0.3`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/ElSecretoDeVasco_ES_v1.0.3.zip)
+  - **Descarga directa Mod Inglés (`VascosSecret_EN_v1.0.3.zip`, `23,7 MB`):** [GitHub Release `v1.0.3`](https://github.com/0utKast/starfield-vascos-secret/releases/download/v1.0.3/VascosSecret_EN_v1.0.3.zip)
 
 ## 2. Novela Gráfica Bilingüe de 36 Páginas (`Online`, `PDF` y `CBZ`)
 
@@ -169,7 +179,7 @@ starfield-vascos-secret/
 
 ## 4. Instalación y Permisos 100 % Abiertos (*Open Permissions*)
 
-1. Descarga el `.zip` de tu idioma desde [GitHub Release `v1.0.2`](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.2) (`ElSecretoDeVasco_ES_v1.0.2.zip` o `VascosSecret_EN_v1.0.2.zip`).
+1. Descarga el `.zip` de tu idioma desde [GitHub Release `v1.0.3`](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.3) (`ElSecretoDeVasco_ES_v1.0.3.zip` o `VascosSecret_EN_v1.0.3.zip`).
 2. Instálalo con **Mod Organizer 2 (MO2)** o **Vortex**, o extrae la carpeta `Data/` en la raíz de **Starfield** activando `ElSecretoDeVasco.esm` y habilitando la carga de archivos sueltos en `StarfieldCustom.ini` (`bInvalidateOlderFiles=1`, `sResourceDataDirsFinal=`).
 3. **Compatible con partidas ya empezadas y NG+:** Puedes instalarlo en una partida en curso sin empezar de cero (al cargar cualquier partida posterior a *«Un pequeño paso»* se activa automáticamente). En **Nueva Partida+ (NG+)** funciona con normalidad eligiendo **repetir la historia principal**; si omites la historia principal en NG+ o entras en un universo alternativo sin Vasco en La Logia, esta versión espera a completar *«Un pequeño paso»*.
 4. **Permisos 100 % Abiertos (`MIT`):** Eres libre de estudiar, modificar, reutilizar activos, traducir y redistribuir este proyecto citando a **0utKast** y a los autores de herramientas open-source recogidos en [`CREDITS.md`](CREDITS.md).
