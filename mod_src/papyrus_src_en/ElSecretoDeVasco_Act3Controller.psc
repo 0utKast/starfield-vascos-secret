@@ -188,6 +188,9 @@ ActorBase RaiderBaseTier6 = None
 Event OnInit()
 	CurrentVersion = ModVersion
 	RegisterEvents()
+	If GetStage() >= 120 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	SyncAct3State()
 EndEvent
 
@@ -212,6 +215,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 		vSafe.EvaluatePackage(True)
 	EndIf
 	RegisterEvents()
+	If GetStage() >= 120 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	If prevVer < 1010 && IsTacticalSupplyRewardUnlocked()
 		RefreshDailyVendorCycleIfNeeded()
 		Debug.Notification("Tactical supply unlocked on the Transceiver: ammo and healing now available.")
@@ -568,15 +574,7 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abWait = False)
 	LastSpokenTime = Utility.GetCurrentRealTime()
 	akSpeaker.Say(akTopic, None, True)
 	If isVasco
-		If IsPlayerInSpaceNow() || !akSpeaker.Is3DLoaded()
-			Utility.Wait(0.25)
-			If !akSpeaker.IsTalking()
-				SpaceshipReference ship = Game.GetPlayerHomeSpaceShip()
-				If ship
-					ship.Say(akTopic, akSpeaker, True)
-				EndIf
-			EndIf
-		ElseIf p && !p.IsInInterior()
+		If !IsPlayerInSpaceNow() && akSpeaker.Is3DLoaded() && p && !p.IsInInterior()
 			StartTimer(0.6, TimerVascoVoiceEscort)
 		EndIf
 	EndIf
@@ -745,12 +743,14 @@ Function OnShipSubbranchCompleted()
 	bWaitingShipPrep = False
 	bNotifiedNarionSystem = False
 	RegisterEvents()
+	If GetStage() >= 120 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	SyncVascoFollowAlias()
 	If GetStage() == 20
 		SetObjectiveDisplayed(20, True, True)
 		Self.SetActive(True)
-		StartTimer(2.0, TimerLocationPoll)
-		CheckLocationProgression()
+		StartTimer(3.5, TimerLocationPoll)
 	EndIf
 EndFunction
 
@@ -2536,6 +2536,9 @@ EndEvent
 
 Event Actor.OnHomeShipSet(Actor akSender, SpaceshipReference akShip, SpaceshipReference akPrevious)
 	RegisterEvents()
+	If GetStage() >= 120 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	CheckLocationProgression()
 EndEvent
 

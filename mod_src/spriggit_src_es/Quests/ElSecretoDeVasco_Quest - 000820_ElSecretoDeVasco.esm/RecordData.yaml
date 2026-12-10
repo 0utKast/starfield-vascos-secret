@@ -414,7 +414,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Abre el Mapa Estelar en órbita y escanea Jemison [LB]
+    Value: 'Abre el Mapa Estelar en órbita y escanea Jemison [LB] (si ya está escaneado, aterriza en Plomo)'
 - Index: 35
   Flags: []
   DisplayText:

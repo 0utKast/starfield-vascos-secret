@@ -406,7 +406,7 @@ Effects:
     )
     _write_message("000833", "ElSecretoDeVasco_MsgStep10Detail", "Paso actual: La Logia", "Habla con Vasco en La Logia para iniciar la directiva encriptada Protocolo Pionero.", is_box=True, buttons=["Cerrar", "Volver"])
     _write_message("000834", "ElSecretoDeVasco_MsgStep20Detail", "Paso actual: Despegar a órbita", "Sube a tu nave en el Espaciopuerto, siéntate al mando [A] y despega [X] a la órbita de Jemison.\n(Marca el Transceptor de Constelación en Favoritos [Y] para abrirlo con la Cruceta).", is_box=True, buttons=["Cerrar", "Volver"])
-    _write_message("000835", "ElSecretoDeVasco_MsgStep30Detail", "Paso actual: Escanear Jemison", "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).", is_box=True, buttons=["Cerrar", "Volver"])
+    _write_message("000835", "ElSecretoDeVasco_MsgStep30Detail", "Paso actual: Escanear Jemison", "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\nSi ya habías escaneado Jemison antes, elige una zona con Plomo (Pb) y aterriza directamente.", is_box=True, buttons=["Cerrar", "Volver"])
     _write_message("000836", "ElSecretoDeVasco_MsgStep35Detail", "Paso actual: Aterrizar en Plomo", "En el mapa escaneado de Jemison, selecciona con [A] una zona con PLOMO (Pb) fuera de Nueva Atlántida y pulsa [X] para aterrizar.", is_box=True, buttons=["Cerrar", "Volver"])
     _write_message("000837", "ElSecretoDeVasco_MsgStep40Detail", "Paso actual: Plantar la Baliza", "Sal de la nave, aléjate de la rampa y abre el escáner [LB].\n\nIMPORTANTE: NO hace falta buscar rocas sueltas (esas solo son para picar a mano). Los extractores usan las manchas grandes de color subterráneas del suelo.\n\nTruco infalible: pulsa [X] para llevar la baliza en la mano y camina mirando la lista de recursos disponibles arriba a la izquierda. En cuanto aparezca Plomo (Pb), pulsa [A] para fundar el puesto.", is_box=True, buttons=["Cerrar", "Volver"])
     _write_message("000838", "ElSecretoDeVasco_MsgStep50Detail", "Paso actual: Extractor de Plomo", "Pestaña Extractores ([LB]/[RB]) -> coloca un Extractor de Plomo sobre la veta con [A].\nCoste: 5 Hierro + 4 Aluminio + 2 Tungsteno.\nPulsa [Vista] para usar cámara aérea.", is_box=True, buttons=["Cerrar", "Volver"])
@@ -1786,7 +1786,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Abre el Mapa Estelar en órbita y escanea Jemison [LB]
+    Value: 'Abre el Mapa Estelar en órbita y escanea Jemison [LB] (si ya está escaneado, aterriza en Plomo)'
 - Index: 35
   Flags: []
   DisplayText:
@@ -4526,7 +4526,7 @@ Aliases:
             "- Escudos reforzados (+50 % capacidad)\n"
             "- Armamento potenciado (+35 % daño)\n"
             "- 10 Piezas de nave cargadas en bodega\n\n"
-            "Tu nave actual (Frontier) quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?"
+            "Tu nave actual quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?"
         ),
         is_box=True,
         buttons=[
@@ -4542,7 +4542,7 @@ Aliases:
         (
             "Traspaso completado en la plataforma de Gagarin Landing:\n"
             "- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n"
-            "- Bodega: 10 Piezas de nave cargadas (tu Frontier sigue guardada en tu flota)\n"
+            "- Bodega: 10 Piezas de nave cargadas (tu nave anterior sigue guardada en tu flota)\n"
             "- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\n"
             "Sube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco."
         ),

@@ -1,7 +1,7 @@
 Scriptname ElSecretoDeVasco_QuestController extends Quest
 {Controlador principal Acto I de El secreto de Vasco: puerta MQ101 1800, enlace exclusivo con Vasco, progresion imperativa de puestos, sub-misiones de recursos y recompensa Opción A.}
 
-Int Property ModVersion = 980 AutoReadOnly
+Int Property ModVersion = 990 AutoReadOnly
 Int CurrentVersion = 0
 
 Group Aliases
@@ -138,6 +138,9 @@ Bool bWorkshopTalking = False
 Bool bNeedsUpgradeRefresh = False
 Bool bOutpostBriefingBusy = False
 Bool bReplayBusy = False
+Bool bSpeechBusy = False
+Topic LastSpokenTopic = None
+Float LastSpokenTime = 0.0
 Bool bShowHotkeyTipOnUpgrade = False
 Bool bReachedOrbit = False
 Bool bAct1RewardGranted = False
@@ -179,6 +182,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	bVanillaDialogueTemp = False
 	bMenuBusy = False
 	bIntroBusy = False
+	bSpeechBusy = False
+	LastSpokenTopic = None
+	LastSpokenTime = 0.0
 	Actor vSafe = GetVascoActor()
 	If vSafe
 		vSafe.SetRestrained(False)
@@ -286,6 +292,9 @@ Function ApplyUpgradeIfNeeded()
 		ElseIf prevVer < 220 && GetStage() == 70 && HasMaterialsForStage(70) && !HasPlacedSolidStorageAtOutpost()
 			PendingReturnBriefStage = 70
 		EndIf
+	EndIf
+	If GetStage() >= 100 && !IsCompleted()
+		CompleteQuest()
 	EndIf
 EndFunction
 
@@ -580,6 +589,16 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If !akSpeaker || !akTopic
 		Return
 	EndIf
+	Float nowReal = Utility.GetCurrentRealTime()
+	If akTopic == LastSpokenTopic && (nowReal - LastSpokenTime) >= 0.0 && (nowReal - LastSpokenTime) < 8.0
+		Return
+	EndIf
+	Int lw = 0
+	While bSpeechBusy && lw < 120
+		Utility.Wait(0.25)
+		lw += 1
+	EndWhile
+	bSpeechBusy = True
 	Actor p = Game.GetPlayer()
 	SpaceshipReference shipSpeak = Game.GetPlayerHomeSpaceShip()
 	Bool inSpace = shipSpeak && !shipSpeak.IsLanded() && (shipSpeak.IsInSpace() || (p && p.IsInSpace()))
@@ -615,19 +634,18 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If w > 0
 		Utility.Wait(0.15)
 	EndIf
+	LastSpokenTopic = akTopic
+	LastSpokenTime = Utility.GetCurrentRealTime()
 	If isVasco
 		akSpeaker.Say(akTopic, None, True)
-		If inSpace || !akSpeaker.Is3DLoaded()
-			Utility.Wait(0.25)
-			If !akSpeaker.IsTalking() && shipSpeak
-				shipSpeak.Say(akTopic, akSpeaker, True)
-			EndIf
-		ElseIf p && !p.IsInInterior()
+		If !inSpace && akSpeaker.Is3DLoaded() && p && !p.IsInInterior()
 			StartTimer(0.6, TimerVascoVoiceEscort)
 		EndIf
 	Else
 		akSpeaker.Say(akTopic, None, abInHead)
 	EndIf
+	Utility.Wait(0.35)
+	bSpeechBusy = False
 EndFunction
 
 Function SpeakPlayerAndVasco(Topic akPlayerTop, Float afDelay, Topic akVascoTop)
@@ -1454,6 +1472,7 @@ Function AdvanceToStage(Int aiNewStage)
 		EndIf
 		GrantAct1Reward()
 		MsgAct1Complete.Show()
+		CompleteQuest()
 	EndIf
 	bAdvancingStage = False
 EndFunction

@@ -681,8 +681,8 @@
     {
       "id": "cq_114",
       "kind": "spriggit",
-      "es": "Abre el Mapa Estelar en órbita y escanea Jemison [LB]",
-      "en": "Open the Star Map in orbit and scan Jemison [LB]"
+      "es": "Abre el Mapa Estelar en órbita y escanea Jemison [LB] (si ya está escaneado, aterriza en Plomo)",
+      "en": "Open the Star Map in orbit and scan Jemison [LB] (if already scanned, land in a Lead zone)"
     },
     {
       "id": "cq_115",

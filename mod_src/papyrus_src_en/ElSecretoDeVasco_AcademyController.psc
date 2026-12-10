@@ -114,6 +114,9 @@ EndEvent
 Event Actor.OnPlayerLoadGame(Actor akSender)
 	RegisterAcademyEvents()
 	EnsureMarkersFilled()
+	If GetStage() >= 100 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	If IsAcademyActive()
 		SyncObjectivesForCurrentStage()
 		StartTimer(2.0, TimerSkillPoll)
@@ -854,6 +857,7 @@ Function GraduateAcademy()
 	EndIf
 	EnsureMarkersFilled()
 	Self.SetActive(False)
+	CompleteQuest()
 
 	Actor p = Game.GetPlayer()
 	If p && ItemCredits

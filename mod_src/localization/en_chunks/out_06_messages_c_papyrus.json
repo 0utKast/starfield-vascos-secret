@@ -535,9 +535,9 @@
     {
       "id": "msgC_077",
       "kind": "spriggit",
-      "es": "Traspaso completado en la plataforma de Gagarin Landing:\n- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n- Bodega: 10 Piezas de nave cargadas (tu Frontier sigue guardada en tu flota)\n- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\nSube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco.\n",
+      "es": "Traspaso completado en la plataforma de Gagarin Landing:\n- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n- Bodega: 10 Piezas de nave cargadas (tu nave anterior sigue guardada en tu flota)\n- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\nSube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco.\n",
       "context": "ElSecretoDeVasco_MsgShipDelivered (Description)",
-      "en": "Handover complete on the Gagarin Landing pad:\n- Active ship: Galileo III (Class A, reinforced armor and weapons)\n- Cargo hold: 10 Ship Parts loaded (your Frontier remains stored in your fleet)\n- Stroud-Eklund radio trade link activated in your Transceiver (automatic missing-item orders and daily-limit buy/sell store)\n\nBoard the Galileo III and travel to the uninhabited orbit of Olivas (Alpha Centauri, no UC patrols) to complete the 3 Vasco-guided combat drills.\n"
+      "en": "Handover complete on the Gagarin Landing pad:\n- Active ship: Galileo III (Class A, reinforced armor and weapons)\n- Cargo hold: 10 Ship Parts loaded (your previous ship remains stored in your fleet)\n- Stroud-Eklund radio trade link activated in your Transceiver (automatic missing-item orders and daily-limit buy/sell store)\n\nBoard the Galileo III and travel to the uninhabited orbit of Olivas (Alpha Centauri, no UC patrols) to complete the 3 Vasco-guided combat drills.\n"
     },
     {
       "id": "msgC_078",
@@ -556,9 +556,9 @@
     {
       "id": "msgC_080",
       "kind": "spriggit",
-      "es": "Walter Stroud y Barrett dejaron reservada en Gagarin Landing una corbeta comercial blindada Galileo III (Clase A, sin requisito de Pilotaje) para las rutas interestelares.\n\nIncluye el Refuerzo Táctico de Constelación:\n- Escudos reforzados (+50 % capacidad)\n- Armamento potenciado (+35 % daño)\n- 10 Piezas de nave cargadas en bodega\n\nTu nave actual (Frontier) quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?\n",
+      "es": "Walter Stroud y Barrett dejaron reservada en Gagarin Landing una corbeta comercial blindada Galileo III (Clase A, sin requisito de Pilotaje) para las rutas interestelares.\n\nIncluye el Refuerzo Táctico de Constelación:\n- Escudos reforzados (+50 % capacidad)\n- Armamento potenciado (+35 % daño)\n- 10 Piezas de nave cargadas en bodega\n\nTu nave actual quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?\n",
       "context": "ElSecretoDeVasco_MsgShipHandoverPrompt (Description)",
-      "en": "Walter Stroud and Barrett reserved an armored commercial Galileo III Corvette (Class A, no Piloting requirement) at Gagarin Landing for interstellar routes.\n\nIncludes Constellation Tactical Reinforcement:\n- Reinforced shields (+50% capacity)\n- Boosted weaponry (+35% damage)\n- 10 Ship Parts loaded in cargo\n\nYour current ship (Frontier) will remain safely stored in your fleet. Confirm delivery on the landing pad now?\n"
+      "en": "Walter Stroud and Barrett reserved an armored commercial Galileo III Corvette (Class A, no Piloting requirement) at Gagarin Landing for interstellar routes.\n\nIncludes Constellation Tactical Reinforcement:\n- Reinforced shields (+50% capacity)\n- Boosted weaponry (+35% damage)\n- 10 Ship Parts loaded in cargo\n\nYour current ship will remain safely stored in your fleet. Confirm delivery on the landing pad now?\n"
     },
     {
       "id": "msgC_081",
@@ -745,9 +745,9 @@
     {
       "id": "msgC_107",
       "kind": "spriggit",
-      "es": "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\n",
+      "es": "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\nSi ya habías escaneado Jemison antes, elige una zona con Plomo (Pb) y aterriza directamente.\n",
       "context": "ElSecretoDeVasco_MsgStep30Detail (Description)",
-      "en": "From Jemison orbit, open the Star Map and press [LB] to scan its mineral deposits.\n(On foot inside a city, the game does not show minerals or let you land in new areas).\n"
+      "en": "From Jemison orbit, open the Star Map and press [LB] to scan its mineral deposits.\n(On foot inside a city, the game does not show minerals or let you land in new areas).\nIf Jemison is already scanned, select a Lead (Pb) zone and land directly.\n"
     },
     {
       "id": "msgC_108",

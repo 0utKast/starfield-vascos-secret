@@ -99,6 +99,9 @@ Bool bPendingSkillLesson = False
 Bool bIntroBusy = False
 Bool bAdvancingStage = False
 Bool bReplayBusy = False
+Bool bSpeechBusy = False
+Topic LastSpokenTopic = None
+Float LastSpokenTime = 0.0
 Bool bAct2RewardGranted = False
 Bool bAnnouncedZamkaOrbit = False
 Bool bKurtzHasExtractor = False
@@ -218,6 +221,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	bInWorkshopMode = False
 	bMenuBusy = False
 	bIntroBusy = False
+	bSpeechBusy = False
+	LastSpokenTopic = None
+	LastSpokenTime = 0.0
 	bPendingSkillLesson = False
 	bPowerAlertActive = False
 	iStage115StallTicks = 0
@@ -231,6 +237,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	EndIf
 	RegisterEvents()
 	MigrateAcademyAliasesIfNeeded()
+	If GetStage() >= 120 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	SyncAct2State()
 EndEvent
 
@@ -618,6 +627,16 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If !akSpeaker || !akTopic
 		Return
 	EndIf
+	Float nowReal = Utility.GetCurrentRealTime()
+	If akTopic == LastSpokenTopic && (nowReal - LastSpokenTime) >= 0.0 && (nowReal - LastSpokenTime) < 8.0
+		Return
+	EndIf
+	Int lw = 0
+	While bSpeechBusy && lw < 120
+		Utility.Wait(0.25)
+		lw += 1
+	EndWhile
+	bSpeechBusy = True
 	Actor p = Game.GetPlayer()
 	SpaceshipReference shipSpeak = Game.GetPlayerHomeSpaceShip()
 	Bool inSpace = shipSpeak && !shipSpeak.IsLanded() && (shipSpeak.IsInSpace() || (p && p.IsInSpace()))
@@ -653,19 +672,18 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If w > 0
 		Utility.Wait(0.15)
 	EndIf
+	LastSpokenTopic = akTopic
+	LastSpokenTime = Utility.GetCurrentRealTime()
 	If isVasco
 		akSpeaker.Say(akTopic, None, True)
-		If inSpace || !akSpeaker.Is3DLoaded()
-			Utility.Wait(0.25)
-			If !akSpeaker.IsTalking() && shipSpeak
-				shipSpeak.Say(akTopic, akSpeaker, True)
-			EndIf
-		ElseIf p && !p.IsInInterior()
+		If !inSpace && akSpeaker.Is3DLoaded() && p && !p.IsInInterior()
 			StartTimer(0.6, TimerVascoVoiceEscort)
 		EndIf
 	Else
 		akSpeaker.Say(akTopic, None, abInHead)
 	EndIf
+	Utility.Wait(0.35)
+	bSpeechBusy = False
 EndFunction
 
 Bool Function WaitForVascoLineInStage(Actor akVasco, Int aiExpectedStage, Float afMaxSec)
@@ -1938,6 +1956,7 @@ Function AdvanceToStage(Int aiNewStage)
 		EndIf
 		GrantAct2Reward()
 		MsgAct2Complete.Show()
+		CompleteQuest()
 	EndIf
 
 	bAdvancingStage = False

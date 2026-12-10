@@ -414,7 +414,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Open the Star Map in orbit and scan Jemison [LB]
+    Value: Open the Star Map in orbit and scan Jemison [LB] (if already scanned, land in a Lead zone)
 - Index: 35
   Flags: []
   DisplayText:

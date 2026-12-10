@@ -38,6 +38,9 @@ Bool bCloseTransceiverNow = False
 Bool bClosePromptedDone = False
 Bool bAdvancing = False
 Bool bReplayBusy = False
+Bool bSpeechBusy = False
+Topic LastSpokenTopic = None
+Float LastSpokenTime = 0.0
 Bool bWaveActive = False
 Bool bSpawningWave = False
 Bool bOrbitWavePrompted = False
@@ -56,6 +59,9 @@ Int TimerVascoVoiceEscort = 82
 
 Event OnInit()
 	RegisterEvents()
+	If GetStage() >= 100 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	SyncShipState()
 EndEvent
 
@@ -63,6 +69,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	bMenuBusy = False
 	bAdvancing = False
 	bReplayBusy = False
+	bSpeechBusy = False
+	LastSpokenTopic = None
+	LastSpokenTime = 0.0
 	bSpawningWave = False
 	bOrbitWavePrompted = False
 	bWarnedUCOrbit = False
@@ -73,6 +82,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 		vSafe.EvaluatePackage(True)
 	EndIf
 	RegisterEvents()
+	If GetStage() >= 100 && !IsCompleted()
+		CompleteQuest()
+	EndIf
 	SyncShipState()
 	ClearAccidentalUCDrillBountyOnce()
 EndEvent
@@ -246,6 +258,16 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If !akSpeaker || !akTopic
 		Return
 	EndIf
+	Float nowReal = Utility.GetCurrentRealTime()
+	If akTopic == LastSpokenTopic && (nowReal - LastSpokenTime) >= 0.0 && (nowReal - LastSpokenTime) < 8.0
+		Return
+	EndIf
+	Int lw = 0
+	While bSpeechBusy && lw < 120
+		Utility.Wait(0.25)
+		lw += 1
+	EndWhile
+	bSpeechBusy = True
 	Actor p = Game.GetPlayer()
 	Bool inSpace = IsPlayerInSpaceNow()
 	If akSpeaker == GetVascoActor()
@@ -279,22 +301,18 @@ Function SpeakLine(Actor akSpeaker, Topic akTopic, Bool abInHead = True)
 	If w > 0
 		Utility.Wait(0.15)
 	EndIf
+	LastSpokenTopic = akTopic
+	LastSpokenTime = Utility.GetCurrentRealTime()
 	If akSpeaker == GetVascoActor()
 		akSpeaker.Say(akTopic, None, True)
-		If inSpace || !akSpeaker.Is3DLoaded()
-			Utility.Wait(0.25)
-			If !akSpeaker.IsTalking()
-				SpaceshipReference shipSpeak = Game.GetPlayerHomeSpaceShip()
-				If shipSpeak
-					shipSpeak.Say(akTopic, akSpeaker, True)
-				EndIf
-			EndIf
-		ElseIf p && !p.IsInInterior()
+		If !inSpace && akSpeaker.Is3DLoaded() && p && !p.IsInInterior()
 			StartTimer(0.6, TimerVascoVoiceEscort)
 		EndIf
 	Else
 		akSpeaker.Say(akTopic, None, abInHead)
 	EndIf
+	Utility.Wait(0.35)
+	bSpeechBusy = False
 EndFunction
 
 Function WaitForVascoSilence(Actor akVasco, Float afMaxSec)
@@ -987,6 +1005,7 @@ Function CompleteShipSubbranch(Bool abSkippedDrills = False)
 	HideAllObjectives()
 	SetStage(100)
 	Self.SetActive(False)
+	CompleteQuest()
 
 	SpeakLine(GetVascoActor(), GetShipTopic(0x00000F36), True)
 	If !abSkippedDrills

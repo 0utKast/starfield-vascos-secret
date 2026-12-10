@@ -4135,7 +4135,7 @@
         {
           "yaml_path": "Description",
           "target_language": "English",
-          "text": "Traspaso completado en la plataforma de Gagarin Landing:\n- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n- Bodega: 10 Piezas de nave cargadas (tu Frontier sigue guardada en tu flota)\n- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\nSube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco.\n"
+          "text": "Traspaso completado en la plataforma de Gagarin Landing:\n- Nave activa: Galileo III (Clase A, blindaje y armas reforzados)\n- Bodega: 10 Piezas de nave cargadas (tu nave anterior sigue guardada en tu flota)\n- Enlace comercial por radio Stroud-Eklund activado en tu Transceptor (pedido automático de lo que falte y tienda de compra/venta con límite diario)\n\nSube a la Galileo III y viaja a la órbita despoblada de Olivas (Alfa Centauri, sin patrullas de la CU) para completar las 3 prácticas de combate guiadas por Vasco.\n"
         },
         {
           "yaml_path": "Name",
@@ -4163,7 +4163,7 @@
         {
           "yaml_path": "Description",
           "target_language": "English",
-          "text": "Walter Stroud y Barrett dejaron reservada en Gagarin Landing una corbeta comercial blindada Galileo III (Clase A, sin requisito de Pilotaje) para las rutas interestelares.\n\nIncluye el Refuerzo Táctico de Constelación:\n- Escudos reforzados (+50 % capacidad)\n- Armamento potenciado (+35 % daño)\n- 10 Piezas de nave cargadas en bodega\n\nTu nave actual (Frontier) quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?\n"
+          "text": "Walter Stroud y Barrett dejaron reservada en Gagarin Landing una corbeta comercial blindada Galileo III (Clase A, sin requisito de Pilotaje) para las rutas interestelares.\n\nIncluye el Refuerzo Táctico de Constelación:\n- Escudos reforzados (+50 % capacidad)\n- Armamento potenciado (+35 % daño)\n- 10 Piezas de nave cargadas en bodega\n\nTu nave actual quedará guardada intacta en tu flota. ¿Confirmar la entrega en la plataforma ahora?\n"
         },
         {
           "yaml_path": "Name",
@@ -4430,7 +4430,7 @@
         {
           "yaml_path": "Description",
           "target_language": "English",
-          "text": "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\n"
+          "text": "Desde la órbita de Jemison, abre el Mapa Estelar y pulsa [LB] para escanear sus depósitos minerales.\n(Desde una ciudad a pie el juego no muestra los minerales ni deja aterrizar en zonas nuevas).\nSi ya habías escaneado Jemison antes, elige una zona con Plomo (Pb) y aterriza directamente.\n"
         },
         {
           "yaml_path": "Name",
@@ -6833,7 +6833,7 @@
         {
           "yaml_path": "Objectives[2].DisplayText",
           "target_language": "English",
-          "text": "Abre el Mapa Estelar en órbita y escanea Jemison [LB]"
+          "text": "Abre el Mapa Estelar en órbita y escanea Jemison [LB] (si ya está escaneado, aterriza en Plomo)"
         },
         {
           "yaml_path": "Objectives[3].DisplayText",
