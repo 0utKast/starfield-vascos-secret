@@ -1,6 +1,20 @@
 Scriptname ElSecretoDeVasco_VascoAlias extends ReferenceAlias
 {Alias no destructivo sobre Vasco (000057BB): gestiona ofertas, menús exclusivos de misión y aislamiento de diálogos.}
 
+Event OnLoad()
+	ElSecretoDeVasco_QuestController ctrl = GetOwningQuest() as ElSecretoDeVasco_QuestController
+	If ctrl
+		ctrl.SyncAllVascoIsolation()
+	EndIf
+EndEvent
+
+Event OnCellAttach()
+	ElSecretoDeVasco_QuestController ctrl = GetOwningQuest() as ElSecretoDeVasco_QuestController
+	If ctrl
+		ctrl.SyncAllVascoIsolation()
+	EndIf
+EndEvent
+
 Event OnActivate(ObjectReference akActionRef)
 	If akActionRef == Game.GetPlayer()
 		ElSecretoDeVasco_QuestController ctrl = GetOwningQuest() as ElSecretoDeVasco_QuestController

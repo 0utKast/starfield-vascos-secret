@@ -297,7 +297,13 @@ Function ClearRefAlias(Int aiAliasId)
 EndFunction
 
 Function EnsureMarkersFilled()
-	Actor v = Game.GetFormFromFile(0x000057BB, "Starfield.esm") as Actor
+	Actor v = Alias_Vasco.GetActorReference()
+	If !v
+		ActorBase vb = Game.GetFormFromFile(0x000057BB, "Starfield.esm") as ActorBase
+		If vb
+			v = vb.GetUniqueActor()
+		EndIf
+	EndIf
 	If Alias_Vasco && !Alias_Vasco.GetReference() && v
 		Alias_Vasco.ForceRefTo(v)
 	EndIf

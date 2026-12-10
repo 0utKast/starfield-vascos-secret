@@ -105,7 +105,10 @@ Actor Function GetVascoActor()
 		EndIf
 	EndIf
 	If !v
-		v = Game.GetFormFromFile(0x000057BB, "Starfield.esm") as Actor
+		ActorBase vb = Game.GetFormFromFile(0x000057BB, "Starfield.esm") as ActorBase
+		If vb
+			v = vb.GetUniqueActor()
+		EndIf
 	EndIf
 	If v && Alias_Vasco && Alias_Vasco.GetActorReference() != v
 		Alias_Vasco.ForceRefTo(v)

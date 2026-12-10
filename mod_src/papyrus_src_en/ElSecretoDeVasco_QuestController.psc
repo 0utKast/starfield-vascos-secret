@@ -1,7 +1,7 @@
 Scriptname ElSecretoDeVasco_QuestController extends Quest
 {Controlador principal Acto I de El secreto de Vasco: puerta MQ101 1800, enlace exclusivo con Vasco, progresion imperativa de puestos, sub-misiones de recursos y recompensa Opción A.}
 
-Int Property ModVersion = 970 AutoReadOnly
+Int Property ModVersion = 980 AutoReadOnly
 Int CurrentVersion = 0
 
 Group Aliases
@@ -289,8 +289,23 @@ Function ApplyUpgradeIfNeeded()
 	EndIf
 EndFunction
 
+Actor Function ResolveUniqueVasco()
+	ActorBase vascoBase = Game.GetFormFromFile(0x000057BB, "Starfield.esm") as ActorBase
+	If vascoBase
+		Return vascoBase.GetUniqueActor()
+	EndIf
+	Return None
+EndFunction
+
 Actor Function GetVascoActor()
-	Return Alias_Vasco.GetActorReference()
+	Actor v = Alias_Vasco.GetActorReference()
+	If !v && Alias_Vasco
+		v = ResolveUniqueVasco()
+		If v
+			Alias_Vasco.ForceRefTo(v)
+		EndIf
+	EndIf
+	Return v
 EndFunction
 
 ElSecretoDeVasco_Act2Controller Function GetAct2Controller()
@@ -324,6 +339,9 @@ Function CheckMQ101AndSyncState()
 		SetStage(10)
 		st = 10
 	EndIf
+	If st >= 10
+		EnsureTransceiverInInventory()
+	EndIf
 
 	CheckExistingOutpostBuildings()
 	st = GetStage()
@@ -347,6 +365,13 @@ EndFunction
 
 Function RepairAliases()
 	ResolveUpgradedProperties()
+	If Alias_Vasco
+		Actor vCur = Alias_Vasco.GetActorReference()
+		Actor vUniq = ResolveUniqueVasco()
+		If vUniq && vCur != vUniq
+			Alias_Vasco.ForceRefTo(vUniq)
+		EndIf
+	EndIf
 	If AmoliRef && !Alias_Amoli.GetRef()
 		Alias_Amoli.ForceRefTo(AmoliRef)
 	EndIf
@@ -443,6 +468,7 @@ Function HandleVascoInteract()
 	If bMenuBusy || bIntroBusy || GetStage() != 10
 		Return
 	EndIf
+	RepairAliases()
 	Actor vasco = GetVascoActor()
 	If !vasco
 		Return
@@ -475,6 +501,7 @@ Function StartAct1WithVasco()
 
 	Actor vasco = GetVascoActor()
 	If vasco
+		BringVascoCloseToPlayer(12.0)
 		ApplyVascoMissionSilence(True, True, True)
 		Alias_VascoFollow.ForceRefTo(vasco)
 		vasco.EvaluatePackage(True)
@@ -1752,6 +1779,12 @@ Function OpenTransceiverMenu()
 	ElSecretoDeVasco_Act2Controller act2 = GetAct2Controller()
 	If act2 && act2.GetStage() >= 20
 		act2.OpenAct2TransceiverMenu()
+		Return
+	EndIf
+	If GetStage() == 10
+		RepairAliases()
+		SyncAllVascoIsolation()
+		HandleVascoInteract()
 		Return
 	EndIf
 	bMenuBusy = True
