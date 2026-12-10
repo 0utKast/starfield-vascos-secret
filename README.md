@@ -42,7 +42,7 @@
 
 **Vasco's Secret (`v1.0.0`)** is a standalone, fully voiced **3-Act Campaign + Outpost Engineering Academy** expansion for **Starfield (Base Game — zero SFSE, zero *Shattered Space*, and zero paid Creations required)**.
 
-Right after delivering the first Artifact at The Lodge (`MQ101`), **Vasco** unlocks an encrypted three-layer contingency directive sealed by **Barrett** and **Walter Stroud** before Barrett's departure to Vectera: the **Pioneer Protocol**. Because its decryption locks only open when Vasco's field sensors verify **real physical infrastructure on the ground**, you progress step-by-step from scanning your first Lead vein on **Jemison**, to linking **Kurtz & Zamka** factories via automated freighters, to claiming Constellation's upgraded **Galileo III** corvette and defending an **Andraphon Helium-3** inter-system hub against a **Crimson Fleet** night raid.
+Right after delivering the first Artifact at The Lodge during the opening main quest **"One Small Step"** (when your initial conversation with Sarah Morgan finishes), **Vasco** unlocks an encrypted three-layer contingency directive sealed by **Barrett** and **Walter Stroud** before Barrett's departure to Vectera: the **Pioneer Protocol**. Because its decryption locks only open when Vasco's field sensors verify **real physical infrastructure on the ground**, you progress step-by-step from scanning your first Lead vein on **Jemison**, to linking **Kurtz & Zamka** factories via automated freighters, to claiming Constellation's upgraded **Galileo III** corvette and defending an **Andraphon Helium-3** inter-system hub against a **Crimson Fleet** night raid.
 
 ---
 
@@ -66,7 +66,7 @@ Right after delivering the first Artifact at The Lodge (`MQ101`), **Vasco** unlo
 
 | Chapter / Trial | System & Worlds | Key Gameplay Milestones & Verified Engine Mechanics |
 | :--- | :--- | :--- |
-| **Act I — Node Alpha** | Alpha Centauri → **Jemison** & The Lodge | Unlocks after `MQ101`; Vasco locks in cleanly (respecting main-quest companions); orbital scan `[LB]`, wild surface landing, Lead extractor, Solar Array, Solid Storage (or Lodge basement craft), Output Link, Airlock + Hab + Industrial Workbench. |
+| **Act I — Node Alpha** | Alpha Centauri → **Jemison** & The Lodge | Unlocks right after **"One Small Step"** at The Lodge; Vasco locks in cleanly (respecting main-quest companions); orbital scan `[LB]`, wild surface landing, Lead extractor, Solar Array, Solid Storage (or Lodge basement craft), Output Link, Airlock + Hab + Industrial Workbench. |
 | **Act II — The Supply Line** | Alpha Centauri → **Kurtz** & **Zamka** | Dual off-world nodes; builds Aluminum + Iron supply chain; live **Intra-System Cargo Link** freighter flights; wires storage to **Simple Fabricator** for automated **Adaptive Frames** warehouse output. |
 | **Pioneer Academy I** | Alpha Centauri → **Gagarin**, Sol, Narion | Live guided certification trials for **Outpost Engineering Rank 1** challenges, planetary geology scanning, and Astrodynamics grav-range jumps. |
 | **Act III — The Helium-3 Corridor** | Gagarin Hangar → **Narion (`Andraphon`)** | Unlocks Constellation's upgraded **Galileo III** corvette; orbital combat drill vs. hostiles; **Radio Supply Network & Field Commerce**; **He-3** extraction + **Inter-System Cargo Link**; crew recruitment at **The Viewport** (**Gideon Aker**); Mark I Turrets + Security Mini Bot defense vs. **Crimson Fleet** raid. |
@@ -107,7 +107,9 @@ Included 100% free with every download:
 - **Install Steps:**
   1. Install via **Mod Organizer 2 (MO2)** or **Vortex**, or extract the `Data/` folder into your Starfield game directory and enable `ElSecretoDeVasco.esm` in *Creations / Load Order* (or `Plugins.txt`).
   2. Ensure loose asset / archive invalidation is enabled in `Documents\My Games\Starfield\StarfieldCustom.ini` (`[Archive]` `bInvalidateOlderFiles=1`, `sResourceDataDirsFinal=`).
-  3. On a new game, complete `MQ101` at The Lodge and speak with **Vasco**. On an existing post-`MQ101` save, simply load your save (`OnPlayerLoadGame()` automatically activates the quest).
+  3. On a new game, complete the opening main quest **"One Small Step"** at The Lodge (deliver the first Artifact and finish speaking with Sarah Morgan), then talk to **Vasco**.
+  4. **Mid-Playthrough Safe (No New Save Required):** Installing mid-save on any playthrough that has already finished **"One Small Step"** automatically activates the quest when you load your save (`OnPlayerLoadGame()`), while respecting any active main-quest companion lock.
+  5. **New Game Plus (NG+) Compatibility:** Works normally when you **Replay the Main Story** in NG+ after finishing **"One Small Step"**. If you choose **Skip Main Quest** in NG+ or enter an alternate universe without Vasco/Constellation at The Lodge, the current `v1.0.0` trigger waits on completion of *"One Small Step"* (explicit NG+ Skip support is planned for a future patch if requested).
 
 ---
 
@@ -126,7 +128,7 @@ To strictly respect copyright and Starfield's original voice cast, **zero vanill
 
 **El Secreto de Vasco (`v1.0.0`)** es una expansión narrativa y **Academia de Ingeniería de Puestos Avanzados en 3 Actos**, completamente doblada al **español y al inglés** para el **Juego Base de Starfield (sin SFSE, sin *Shattered Space* y sin Creations de pago)**.
 
-Justo al completar la primera entrega del Artefacto en La Logia (`MQ101`), **Vasco** desbloquea el **Protocolo Pionero**: una directiva secreta en 3 capas que solo se descifra cuando sus sensores verifican en el mundo real cada infraestructura construida — desde el primer extractor de Plomo en **Jemison**, pasando por las cadenas automatizadas entre **Kurtz y Zamka**, la **Academia Pionero I y II**, la corbeta **Galileo III** y el corredor interestelar de **Helio-3 en Andraphon** bajo ataque de la **Flota Carmesí**.
+Justo al completar la entrega del primer Artefacto en La Logia durante la misión principal inicial **«Un pequeño paso»** (al terminar la charla inicial con Sarah Morgan), **Vasco** desbloquea el **Protocolo Pionero**: una directiva secreta en 3 capas que solo se descifra cuando sus sensores verifican en el mundo real cada infraestructura construida — desde el primer extractor de Plomo en **Jemison**, pasando por las cadenas automatizadas entre **Kurtz y Zamka**, la **Academia Pionero I y II**, la corbeta **Galileo III** y el corredor interestelar de **Helio-3 en Andraphon** bajo ataque de la **Flota Carmesí**.
 
 - **Portal Central y Enlaces Oficiales (`v1.0.0`):**
   - **Portal Central ([videotutoriales.com](https://videotutoriales.com/)):** [videotutoriales.com](https://videotutoriales.com/)
@@ -169,4 +171,5 @@ starfield-vascos-secret/
 
 1. Descarga el `.zip` de tu idioma desde [GitHub Release `v1.0.0`](https://github.com/0utKast/starfield-vascos-secret/releases/tag/v1.0.0) (`ElSecretoDeVasco_ES_v1.0.0.zip` o `VascosSecret_EN_v1.0.0.zip`).
 2. Instálalo con **Mod Organizer 2 (MO2)** o **Vortex**, o extrae la carpeta `Data/` en la raíz de **Starfield** activando `ElSecretoDeVasco.esm` y habilitando la carga de archivos sueltos en `StarfieldCustom.ini` (`bInvalidateOlderFiles=1`, `sResourceDataDirsFinal=`).
-3. **Permisos 100 % Abiertos (`MIT`):** Eres libre de estudiar, modificar, reutilizar activos, traducir y redistribuir este proyecto citando a **0utKast** y a los autores de herramientas open-source recogidos en [`CREDITS.md`](CREDITS.md).
+3. **Compatible con partidas ya empezadas y NG+:** Puedes instalarlo en una partida en curso sin empezar de cero (al cargar cualquier partida posterior a *«Un pequeño paso»* se activa automáticamente). En **Nueva Partida+ (NG+)** funciona con normalidad eligiendo **repetir la historia principal**; si omites la historia principal en NG+ o entras en un universo alternativo sin Vasco en La Logia, esta versión espera a completar *«Un pequeño paso»*.
+4. **Permisos 100 % Abiertos (`MIT`):** Eres libre de estudiar, modificar, reutilizar activos, traducir y redistribuir este proyecto citando a **0utKast** y a los autores de herramientas open-source recogidos en [`CREDITS.md`](CREDITS.md).
