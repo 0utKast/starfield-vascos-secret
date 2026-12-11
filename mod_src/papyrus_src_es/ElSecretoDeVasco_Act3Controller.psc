@@ -1761,7 +1761,8 @@ EndFunction
 
 Function CheckReactiveAct3Shortage()
 	Int st = GetStage()
-	If bInWorkshopMode || bWaitingSupply || bAdvancingStage || bIntroBusy || bMenuBusy
+	Actor pShort = Game.GetPlayer()
+	If bInWorkshopMode || bWaitingSupply || bWaitingResearch || bAdvancingStage || bIntroBusy || bMenuBusy || Utility.IsGameMenuPaused() || (pShort && pShort.GetSitState() != 0)
 		Return
 	EndIf
 	If st == 50 || st == 55 || st == 60 || st == 70 || st == 80 || st == 95
@@ -2139,7 +2140,7 @@ Function EvaluateDefenseResearchGate(Bool abSpeak = True)
 	Bool wasWaitingSkill = bWaitingSkillRank2
 	Bool shouldNotify = abSpeak || wasWaitingSkill
 	bWaitingSkillRank2 = False
-	If !HasMaterialsForAct3Stage(90)
+	If !bWaitingResearch && !HasMaterialsForAct3Stage(90)
 		bWaitingResearch = False
 		If ResearchQuest
 			ResearchQuest.SetObjectiveDisplayed(30, False)
@@ -2805,7 +2806,7 @@ Event ObjectReference.OnItemAdded(ObjectReference akSender, Form akBaseItem, int
 EndEvent
 
 Event ObjectReference.OnItemRemoved(ObjectReference akSender, Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akDestContainer, int aiTransferReason)
-	If !bInWorkshopMode && !bWaitingSupply && !bAdvancingStage && IsTrackedAct3Resource(akBaseItem)
+	If !bInWorkshopMode && !bWaitingSupply && !bWaitingResearch && !bAdvancingStage && IsTrackedAct3Resource(akBaseItem)
 		ScheduleReactiveShortageCheck(1.2)
 	EndIf
 EndEvent

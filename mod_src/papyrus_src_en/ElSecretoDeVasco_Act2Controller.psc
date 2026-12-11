@@ -3159,9 +3159,6 @@ Function CheckAct2ResearchResolved()
 		bEvaluatingSupply = False
 		Return
 	EndIf
-	If !HasMaterialsForResearch1()
-		ActivateResearchSupplySubbranch(True, True)
-	EndIf
 	bEvaluatingSupply = False
 EndFunction
 
@@ -3193,6 +3190,10 @@ EndFunction
 
 Function CheckReactiveAct2Shortage()
 	If bAdvancingStage || bMenuBusy || bIntroBusy || bWaitingSupply || bWaitingResearch || bEvaluatingSupply
+		Return
+	EndIf
+	Actor pShort = Game.GetPlayer()
+	If Utility.IsGameMenuPaused() || (pShort && pShort.GetSitState() != 0)
 		Return
 	EndIf
 	Int st = GetStage()

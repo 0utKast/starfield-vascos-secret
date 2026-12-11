@@ -1,7 +1,7 @@
 Scriptname ElSecretoDeVasco_QuestController extends Quest
 {Controlador principal Acto I de El secreto de Vasco: puerta MQ101 1800, enlace exclusivo con Vasco, progresion imperativa de puestos, sub-misiones de recursos y recompensa Opción A.}
 
-Int Property ModVersion = 1000 AutoReadOnly
+Int Property ModVersion = 1010 AutoReadOnly
 Int CurrentVersion = 0
 
 Group Aliases
