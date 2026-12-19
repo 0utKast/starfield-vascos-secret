@@ -367,6 +367,48 @@ Effects:
 """,
     )
 
+    # 2b. Passive non-stackable Carry Weight Abilities (Protocolo de Vasco I-III)
+    for ab_fid, ab_edid, ab_name, ab_desc in (
+        (
+            "00081A",
+            "ElSecretoDeVasco_AbProtocolo1",
+            "Protocolo de Vasco I",
+            "Aumenta permanentemente la capacidad de carga en +25 kg (no acumulable entre universos NG+).",
+        ),
+        (
+            "00081B",
+            "ElSecretoDeVasco_AbProtocolo2",
+            "Protocolo de Vasco II",
+            "Aumenta permanentemente la capacidad de carga en +25 kg adicionales (no acumulable entre universos NG+).",
+        ),
+        (
+            "00081C",
+            "ElSecretoDeVasco_AbProtocolo3",
+            "Protocolo de Vasco III",
+            "Aumenta permanentemente la capacidad de carga en +25 kg adicionales, hasta un máximo de +75 kg en total (no acumulable entre universos NG+).",
+        ),
+    ):
+        _write_yaml(
+            SPRIGGIT_SRC / "Spells" / f"{ab_edid} - {ab_fid}_{MOD_KEY}.yaml",
+            f"""
+FormKey: {ab_fid}:{MOD_KEY}
+EditorID: {ab_edid}
+FormVersion: 582
+Name:
+  TargetLanguage: English
+  Value: '{ab_name}'
+Description:
+  TargetLanguage: English
+  Value: '{ab_desc}'
+Type:
+- Ability
+Effects:
+- BaseEffect: 04B24F:Starfield.esm
+  Data:
+    Magnitude: 25
+""",
+        )
+
     # 3. Messages 000830..000848
     _write_message(
         "000830",
@@ -4991,6 +5033,7 @@ STRING_SUBS_BY_REC: dict[bytes, set[bytes]] = {
     b"ALCH": {b"FULL", b"DESC"},
     b"BOOK": {b"FULL", b"CNAM"},
     b"MGEF": {b"FULL", b"DNAM"},
+    b"SPEL": {b"FULL", b"DESC"},
     b"MESG": {b"FULL", b"DESC", b"ITXT"},
     b"QUST": {b"FULL", b"CNAM", b"NNAM"},
     b"INFO": {b"NAM1"},

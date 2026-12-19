@@ -103,6 +103,7 @@ Bool bSpeechBusy = False
 Topic LastSpokenTopic = None
 Float LastSpokenTime = 0.0
 Bool bAct2RewardGranted = False
+Bool bLegacyCarryWeightMigrated = False
 Bool bAnnouncedZamkaOrbit = False
 Bool bKurtzHasExtractor = False
 Bool bKurtzHasPower = False
@@ -239,6 +240,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	MigrateAcademyAliasesIfNeeded()
 	If GetStage() >= 120 && !IsCompleted()
 		CompleteQuest()
+	EndIf
+	If bAct2RewardGranted && !bLegacyCarryWeightMigrated
+		GrantOrMigrateAct2CarryBonus(True)
 	EndIf
 	SyncAct2State()
 EndEvent
@@ -1808,6 +1812,24 @@ Function CheckZamkaProduction()
 	EndIf
 EndFunction
 
+Function GrantOrMigrateAct2CarryBonus(Bool abIsLegacyMigration)
+	Actor p = Game.GetPlayer()
+	If !p
+		Return
+	EndIf
+	Spell ab2 = Game.GetFormFromFile(0x0000081B, "ElSecretoDeVasco.esm") as Spell
+	If !ab2
+		Return
+	EndIf
+	If !p.HasSpell(ab2)
+		If abIsLegacyMigration && AVCarryWeight
+			p.ModValue(AVCarryWeight, -25.0)
+		EndIf
+		p.AddSpell(ab2, False)
+	EndIf
+	bLegacyCarryWeightMigrated = True
+EndFunction
+
 Function GrantAct2Reward()
 	If bAct2RewardGranted
 		Return
@@ -1817,7 +1839,7 @@ Function GrantAct2Reward()
 	Actor p = Game.GetPlayer()
 	SyncVascoFollowAlias()
 	If p
-		p.ModValue(AVCarryWeight, 25.0)
+		GrantOrMigrateAct2CarryBonus(False)
 		p.AddItem(ItemCredits, 9000, False)
 	EndIf
 	ObjectReference kRef = Alias_KurtzOutpost.GetRef()

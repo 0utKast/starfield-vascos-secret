@@ -1,16 +1,17 @@
 {
-  "source_version": "0.12.8",
+  "source_version": "1.0.5",
   "source_lang": "es",
   "stats": {
-    "spriggit_records_with_text": 292,
-    "spriggit_text_fields": 1007,
+    "spriggit_records_with_text": 295,
+    "spriggit_text_fields": 1013,
     "spriggit_by_category": {
       "Books": 1,
       "Ingestibles": 1,
       "Keywords": 1,
       "MagicEffects": 1,
       "Messages": 158,
-      "Quests": 130
+      "Quests": 130,
+      "Spells": 3
     },
     "voice_lines": 130,
     "voice_chars_es": 34976,
@@ -7392,6 +7393,60 @@
           "text": "(Opción Extraer) Mina o extrae Hierro (Fe) o Cobre (Cu) en la luna Zamka"
         }
       ]
+    },
+    {
+      "file": "Spells/ElSecretoDeVasco_AbProtocolo1 - 00081A_ElSecretoDeVasco.esm.yaml",
+      "category": "Spells",
+      "form_key": "00081A:ElSecretoDeVasco.esm",
+      "editor_id": "ElSecretoDeVasco_AbProtocolo1",
+      "fields": [
+        {
+          "yaml_path": "Name",
+          "target_language": "English",
+          "text": "Protocolo de Vasco I"
+        },
+        {
+          "yaml_path": "Description",
+          "target_language": "English",
+          "text": "Aumenta permanentemente la capacidad de carga en +25 kg (no acumulable entre universos NG+)."
+        }
+      ]
+    },
+    {
+      "file": "Spells/ElSecretoDeVasco_AbProtocolo2 - 00081B_ElSecretoDeVasco.esm.yaml",
+      "category": "Spells",
+      "form_key": "00081B:ElSecretoDeVasco.esm",
+      "editor_id": "ElSecretoDeVasco_AbProtocolo2",
+      "fields": [
+        {
+          "yaml_path": "Name",
+          "target_language": "English",
+          "text": "Protocolo de Vasco II"
+        },
+        {
+          "yaml_path": "Description",
+          "target_language": "English",
+          "text": "Aumenta permanentemente la capacidad de carga en +25 kg adicionales (no acumulable entre universos NG+)."
+        }
+      ]
+    },
+    {
+      "file": "Spells/ElSecretoDeVasco_AbProtocolo3 - 00081C_ElSecretoDeVasco.esm.yaml",
+      "category": "Spells",
+      "form_key": "00081C:ElSecretoDeVasco.esm",
+      "editor_id": "ElSecretoDeVasco_AbProtocolo3",
+      "fields": [
+        {
+          "yaml_path": "Name",
+          "target_language": "English",
+          "text": "Protocolo de Vasco III"
+        },
+        {
+          "yaml_path": "Description",
+          "target_language": "English",
+          "text": "Aumenta permanentemente la capacidad de carga en +25 kg adicionales, hasta un máximo de +75 kg en total (no acumulable entre universos NG+)."
+        }
+      ]
     }
   ],
   "voice_lines": [
@@ -8959,262 +9014,262 @@
   "papyrus_notifications": [
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 406,
+      "line": 415,
       "expression": "\"Vasco: Marcadores estelares de la Academia actualizados.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1077,
+      "line": 1087,
       "expression": "\"Gagarin (Geologia): \" + shownG + \" / 10 minerales\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1098,
+      "line": 1108,
       "expression": "\"Encargo Titan (Mineria): \" + iContractProg + \" / 10\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1191,
+      "line": 1201,
       "expression": "\"Vasco te entrega una pistola Eon de practicas para el taller.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1218,
+      "line": 1228,
       "expression": "\"Materiales de taller completos: regresa al sotano de La Logia.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1254,
+      "line": 1264,
       "expression": "\"Hierro y Aluminio listos: fabrica los Marcos dinamicos en La Logia o tu puesto.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1282,
+      "line": 1292,
       "expression": "\"Gagarin: escanea 6 muestras (flora/fauna/vetas) y mina 10 minerales.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1286,
+      "line": 1296,
       "expression": "\"Sistema Sol: abre el Mapa Estelar y escanea 3 cuerpos (Luna, Marte, Titan) [LB].\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1289,
+      "line": 1299,
       "expression": "\"Sistema Narion: escanea 2 cuerpos desde orbita (Andraphon, Kreet) [LB].\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1296,
+      "line": 1306,
       "expression": "\"Sistema Cheyenne: escanea 3 cuerpos desde orbita (Akila, Montara Luna, Codos).\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1299,
+      "line": 1309,
       "expression": "\"Luna Titan: extrae 10 minerales (Ti, W, Pb, Agua) o escanea vetas.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1310,
+      "line": 1320,
       "expression": "\"Gagarin (Sondeo): \" + iScanCount + \" / 6 muestras\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1319,
+      "line": 1329,
       "expression": "\"Vasco: La Practica 1 esta marcada en Gagarin (Alfa Centauri).\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1327,
+      "line": 1337,
       "expression": "\"Encargo Titan (Sondeo): \" + iContractProg + \" / 10\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1333,
+      "line": 1343,
       "expression": "\"Vasco: Este encargo esta marcado en la luna Titan (Sistema Sol).\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1352,
+      "line": 1362,
       "expression": "\"Gagarin (Geologia): \" + shown + \" / 10 minerales\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1361,
+      "line": 1371,
       "expression": "\"Gagarin (Muestra organica): \" + iScanCount + \" / 6\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1378,
+      "line": 1388,
       "expression": "\"Lote industrial (Marcos dinamicos): \" + shownBatch + \" / 20\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1392,
+      "line": 1402,
       "expression": "\"Encargo Titan (Mineria): \" + iContractProg + \" / 10\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1402,
+      "line": 1412,
       "expression": "\"Encargo Taller (La Logia): \" + iContractProg + \" / 15\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1418,
+      "line": 1428,
       "expression": "\"Sistema Sol: escanea 3 cuerpos desde orbita (Luna, Marte, Titan) [LB].\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1421,
+      "line": 1431,
       "expression": "\"Sistema Narion: escanea 2 cuerpos desde orbita (Andraphon, Kreet) [LB].\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1425,
+      "line": 1435,
       "expression": "\"Sistema Cheyenne: escanea 3 cuerpos (Akila, Montara Luna, Codos) [LB].\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1445,
+      "line": 1455,
       "expression": "\"Sistema Sol (Escaneo orbital): \" + iSolScans + \" / 3 cuerpos\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1456,
+      "line": 1466,
       "expression": "\"Sistema Narion (Escaneo orbital): \" + iNarionScans + \" / 2 cuerpos\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1467,
+      "line": 1477,
       "expression": "\"Vasco: Practica 2 requiere escanear 3 cuerpos en Sol y 2 en Narion.\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1472,
+      "line": 1482,
       "expression": "\"Encargo Cheyenne (Orbital): \" + iContractProg + \" / 3\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1478,
+      "line": 1488,
       "expression": "\"Vasco: Este encargo orbital esta marcado en el sistema Cheyenne (Akila).\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1504,
+      "line": 1514,
       "expression": "\"Talleres (Armas/Equipo): \" + iWeaponModCount + \" / 2\""
-    },
-    {
-      "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1512,
-      "expression": "\"Talleres (Traje/Farmacia): 1 / 1\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
       "line": 1522,
-      "expression": "\"Encargo Taller (La Logia): \" + iContractProg + \" / 15\""
-    },
-    {
-      "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1534,
       "expression": "\"Talleres (Traje/Farmacia): 1 / 1\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1540,
+      "line": 1532,
+      "expression": "\"Encargo Taller (La Logia): \" + iContractProg + \" / 15\""
+    },
+    {
+      "file": "ElSecretoDeVasco_AcademyController.psc",
+      "line": 1544,
+      "expression": "\"Talleres (Traje/Farmacia): 1 / 1\""
+    },
+    {
+      "file": "ElSecretoDeVasco_AcademyController.psc",
+      "line": 1550,
       "expression": "\"Talleres (Armas/Equipo): \" + iWeaponModCount + \" / 2\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1552,
+      "line": 1562,
       "expression": "\"Lote industrial (Marcos dinamicos): \" + iBatchCraftCount + \" / 20\""
     },
     {
       "file": "ElSecretoDeVasco_AcademyController.psc",
-      "line": 1558,
+      "line": 1568,
       "expression": "\"Encargo Taller (La Logia): \" + iContractProg + \" / 15\""
     },
     {
       "file": "ElSecretoDeVasco_Act3Controller.psc",
-      "line": 217,
+      "line": 223,
       "expression": "\"Suministro táctico desbloqueado en el Transceptor: munición y curación disponibles.\""
     },
     {
       "file": "ElSecretoDeVasco_Act3Controller.psc",
-      "line": 824,
+      "line": 827,
       "expression": "\"Defensas detectadas, pero falta energía en Andraphon: añade un generador para activar las torretas.\""
     },
     {
       "file": "ElSecretoDeVasco_Act3Controller.psc",
-      "line": 920,
+      "line": 923,
       "expression": "\"Sistema Narion: abre el Mapa Estelar -> planeta Sumati -> luna Andraphon.\""
     },
     {
       "file": "ElSecretoDeVasco_Act3Controller.psc",
-      "line": 2581,
+      "line": 2588,
       "expression": "\"Defensas detectadas, pero falta energía en Andraphon: añade un generador para activar las torretas.\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 448,
+      "line": 451,
       "expression": "\"Esa estructura ya está contada (\" + PlacedStructureBases.Length + \" / 5): elige otro modelo de la pestaña Estructuras.\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 455,
+      "line": 458,
       "expression": "\"Hábitat Andraphon (Desafío Rango 2): \" + countNow + \" / 5 estructuras distintas (+75 EXP)\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 579,
+      "line": 582,
       "expression": "\"Consejo: te faltan materiales del kit de hábitat; abre el Transceptor para pedirlos por radio.\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 846,
+      "line": 849,
       "expression": "\"Ese módulo no es de la pestaña 'Estructuras' (progreso: \" + countNow + \" / 5).\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 855,
+      "line": 858,
       "expression": "\"Encargo EXP 1/3 (Industria): \" + iContractProg + \" / 10\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 869,
+      "line": 872,
       "expression": "\"Encargo EXP 1/3 (Taller): \" + iContractProg + \" / 10\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 880,
+      "line": 883,
       "expression": "\"Encargo EXP 2/3 (Escaneo): \" + iContractProg + \" / 4\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 891,
+      "line": 894,
       "expression": "\"Encargo EXP 2/3 (Escaneo estelar): \" + iContractProg + \" / 4\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 919,
+      "line": 922,
       "expression": "\"Encargo EXP 3/3 (Extracción): \" + iContractProg + \" / 12\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 934,
+      "line": 937,
       "expression": "\"Encargo EXP 3/3 (Combate): \" + iContractProg + \" / 12\""
     },
     {
       "file": "ElSecretoDeVasco_Rank2Controller.psc",
-      "line": 1108,
+      "line": 1111,
       "expression": "\"Ya estás en la Fase 2 (encargos EXP y Rango 2).\""
     },
     {
       "file": "ElSecretoDeVasco_ShipController.psc",
-      "line": 131,
+      "line": 143,
       "expression": "\"Vasco: Incidente de prácticas en órbita anulado — recompensa y alerta de la CU eliminadas.\""
     },
     {
       "file": "ElSecretoDeVasco_ShipController.psc",
-      "line": 1160,
+      "line": 1179,
       "expression": "\"Viaja a la órbita de Olivas (Alfa Centauri) para iniciar la práctica de combate.\""
     }
   ]

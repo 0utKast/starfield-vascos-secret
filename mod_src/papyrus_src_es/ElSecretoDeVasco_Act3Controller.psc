@@ -1,7 +1,7 @@
 Scriptname ElSecretoDeVasco_Act3Controller extends Quest
 {Controlador Acto III de El secreto de Vasco (Capa 03: Red Interestelar - Andraphon He-3 -> Enlace intersistema con Alfa Centauri -> Puesto de tripulacion -> Defensa de puestos 1 + Torretas/MiniBot -> Incursion Flota Carmesi -> Epilogo).}
 
-Int Property ModVersion = 1010 AutoReadOnly
+Int Property ModVersion = 1020 AutoReadOnly
 Int CurrentVersion = 0
 
 Group Act2AndAliases
@@ -57,6 +57,7 @@ Bool bIntroBusy = False
 Bool bAdvancingStage = False
 Bool bReplayBusy = False
 Bool bAct3RewardGranted = False
+Bool bLegacyCarryWeightMigrated = False
 Bool bAnnouncedAndraphonOrbit = False
 Bool bNotifiedNarionSystem = False
 Bool bInWorkshopMode = False
@@ -217,6 +218,9 @@ Event Actor.OnPlayerLoadGame(Actor akSender)
 	RegisterEvents()
 	If GetStage() >= 120 && !IsCompleted()
 		CompleteQuest()
+	EndIf
+	If bAct3RewardGranted && !bLegacyCarryWeightMigrated
+		GrantOrMigrateAct3CarryBonus(True)
 	EndIf
 	If prevVer < 1010 && IsTacticalSupplyRewardUnlocked()
 		RefreshDailyVendorCycleIfNeeded()
@@ -2307,6 +2311,24 @@ Function PlayAct3StageBriefing(Int aiStage)
 	EndIf
 EndFunction
 
+Function GrantOrMigrateAct3CarryBonus(Bool abIsLegacyMigration)
+	Actor p = Game.GetPlayer()
+	If !p
+		Return
+	EndIf
+	Spell ab3 = Game.GetFormFromFile(0x0000081C, "ElSecretoDeVasco.esm") as Spell
+	If !ab3
+		Return
+	EndIf
+	If !p.HasSpell(ab3)
+		If abIsLegacyMigration && AVCarryWeight
+			p.ModValue(AVCarryWeight, -25.0)
+		EndIf
+		p.AddSpell(ab3, False)
+	EndIf
+	bLegacyCarryWeightMigrated = True
+EndFunction
+
 Function GrantAct3Reward()
 	If bAct3RewardGranted
 		Return
@@ -2329,9 +2351,7 @@ Function GrantAct3Reward()
 		andRef.ModValue(AVHarvesterRateMult, 0.15)
 	EndIf
 	If p
-		If AVCarryWeight
-			p.ModValue(AVCarryWeight, 25.0)
-		EndIf
+		GrantOrMigrateAct3CarryBonus(False)
 		If ItemCredits
 			p.AddItem(ItemCredits, 18000, False)
 		EndIf

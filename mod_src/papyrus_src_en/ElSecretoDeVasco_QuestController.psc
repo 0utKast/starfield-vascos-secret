@@ -1,7 +1,7 @@
 Scriptname ElSecretoDeVasco_QuestController extends Quest
 {Controlador principal Acto I de El secreto de Vasco: puerta MQ101 1800, enlace exclusivo con Vasco, progresion imperativa de puestos, sub-misiones de recursos y recompensa Opción A.}
 
-Int Property ModVersion = 1010 AutoReadOnly
+Int Property ModVersion = 1020 AutoReadOnly
 Int CurrentVersion = 0
 
 Group Aliases
@@ -144,6 +144,7 @@ Float LastSpokenTime = 0.0
 Bool bShowHotkeyTipOnUpgrade = False
 Bool bReachedOrbit = False
 Bool bAct1RewardGranted = False
+Bool bLegacyCarryWeightMigrated = False
 Bool bIdleChatterSilenced = False
 Float SavedIdleChatterMin = 15.0
 Float SavedIdleChatterMax = 30.0
@@ -295,6 +296,9 @@ Function ApplyUpgradeIfNeeded()
 	EndIf
 	If GetStage() >= 100 && !IsCompleted()
 		CompleteQuest()
+	EndIf
+	If bAct1RewardGranted && !bLegacyCarryWeightMigrated
+		GrantOrMigrateAct1CarryBonus(True)
 	EndIf
 EndFunction
 
@@ -1372,6 +1376,24 @@ Function BringVascoCloseToPlayer(Float afMaxDist = 5.0)
 	vasco.EvaluatePackage()
 EndFunction
 
+Function GrantOrMigrateAct1CarryBonus(Bool abIsLegacyMigration)
+	Actor p = Game.GetPlayer()
+	If !p
+		Return
+	EndIf
+	Spell ab1 = Game.GetFormFromFile(0x0000081A, "ElSecretoDeVasco.esm") as Spell
+	If !ab1
+		Return
+	EndIf
+	If !p.HasSpell(ab1)
+		If abIsLegacyMigration && AVCarryWeight
+			p.ModValue(AVCarryWeight, -25.0)
+		EndIf
+		p.AddSpell(ab1, False)
+	EndIf
+	bLegacyCarryWeightMigrated = True
+EndFunction
+
 Function GrantAct1Reward()
 	If bAct1RewardGranted
 		Return
@@ -1381,7 +1403,7 @@ Function GrantAct1Reward()
 	Actor p = Game.GetPlayer()
 	SyncAllVascoIsolation()
 	If p
-		p.ModValue(AVCarryWeight, 25.0)
+		GrantOrMigrateAct1CarryBonus(False)
 		p.AddItem(ItemCredits, 4500, False)
 	EndIf
 	ObjectReference outpostRef = Alias_Outpost.GetRef()

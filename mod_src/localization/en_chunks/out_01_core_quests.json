@@ -1109,6 +1109,42 @@
       "kind": "spriggit",
       "es": "(Opción Extraer) Mina o extrae Hierro (Fe) o Cobre (Cu) en la luna Zamka",
       "en": "(Extract Option) Mine or extract Iron (Fe) or Copper (Cu) on the moon Zamka"
+    },
+    {
+      "id": "cq_186",
+      "kind": "spriggit",
+      "es": "Protocolo de Vasco I",
+      "en": "Vasco Protocol I"
+    },
+    {
+      "id": "cq_187",
+      "kind": "spriggit",
+      "es": "Aumenta permanentemente la capacidad de carga en +25 kg (no acumulable entre universos NG+).",
+      "en": "Permanently increases carry capacity by +25 kg (non-stacking across NG+ universes)."
+    },
+    {
+      "id": "cq_188",
+      "kind": "spriggit",
+      "es": "Protocolo de Vasco II",
+      "en": "Vasco Protocol II"
+    },
+    {
+      "id": "cq_189",
+      "kind": "spriggit",
+      "es": "Aumenta permanentemente la capacidad de carga en +25 kg adicionales (no acumulable entre universos NG+).",
+      "en": "Permanently increases carry capacity by an additional +25 kg (non-stacking across NG+ universes)."
+    },
+    {
+      "id": "cq_190",
+      "kind": "spriggit",
+      "es": "Protocolo de Vasco III",
+      "en": "Vasco Protocol III"
+    },
+    {
+      "id": "cq_191",
+      "kind": "spriggit",
+      "es": "Aumenta permanentemente la capacidad de carga en +25 kg adicionales, hasta un máximo de +75 kg en total (no acumulable entre universos NG+).",
+      "en": "Permanently increases carry capacity by an additional +25 kg, capped at +75 kg total (non-stacking across NG+ universes)."
     }
   ]
 }
